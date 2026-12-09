@@ -1,0 +1,32 @@
+[2026-12-10] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 삼성, AI 냉각에 역대급 베팅
+무슨 일? 삼성전자가 미국 데이터센터 냉각 기업 Modexus를 145억 달러에 인수하기로 합의했다.
+왜 중요? AI 데이터센터는 연산칩만큼 냉각 설비도 중요해지고 있다.
+다음엔? 2027년 인수 승인과 냉각 사업 성장률·수익성을 보자.
+
+2. AI가 로봇과 폭풍을 배운다
+무슨 일? NVIDIA가 휴머노이드 조작 모델과 5km급 기후 시뮬레이션 모델 등 공개 연구 도구를 선보였다.
+왜 중요? AI가 디지털 작업을 넘어 현실의 움직임과 과학 연구로 확장된다.
+다음엔? 공개 모델의 외부 재현성과 실제 로봇·기후 예측 성능을 확인하자.
+
+3. 관측소 없는 강도 AI가 읽는다
+무슨 일? Google과 WMO가 4개국에서 글로벌 홍수 예측 모델을 현지 기관 시스템과 함께 평가했다.
+왜 중요? 관측망이 부족한 지역의 조기 경보 공백을 줄일 가능성이 있다.
+다음엔? 실시간 데이터·댐 반영과 더 많은 국가의 현장 검증이 관건이다.
+
+오늘 한 줄: AI 경쟁은 칩을 넘어 냉각·현장 적용·안전으로 번진다.
+
+출처
+- Reuters: https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/
+- NVIDIA Blog: https://blogs.nvidia.com/blog/neurips-open-models-research/
+- Google Research: https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/
+- Reuters: https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/
+- Google Developers Blog: https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/
+- Chrome for Developers: https://developer.chrome.com/blog/new-in-devtools-december-2026
+- VALORANT Esports (한국어): https://valorantesports.com/ko-KR/news/the-full-2027-vct-season-format
+- Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+- NVIDIA Blog: https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/
+- Microsoft Official Blog: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
