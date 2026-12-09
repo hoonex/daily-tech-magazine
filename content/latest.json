@@ -1,204 +1,204 @@
 {
-  "date": "2026-11-23",
-  "edition": 69,
+  "date": "2026-12-10",
+  "edition": 70,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "코딩 AI 성능 39→55%, 칩 설계도 AI가 바꾼다",
-  "deckSubtitle": "에이전트·GPU·신약 연구·로봇 최신 뉴스 10선",
+  "deckTitle": "AI 경쟁의 다음 병목은 냉각·현장·안전",
+  "deckSubtitle": "삼성의 145억 달러 베팅부터 홍수 예측 AI와 VCT 개편까지",
   "top3": [
-    "harness-adapters-rl",
-    "amd-ai-chip-design",
-    "medchembench-drug-ai"
+    "samsung-data-center-cooling-deal",
+    "nvidia-open-models-physical-ai",
+    "google-wmo-flood-forecasting"
   ],
-  "dailyAnalysis": "AI는 단순한 대화형 도구에서 특정 개발 환경에 맞춰 최적화되는 작업 도구로 바뀌고 있다. 하네스 어댑터는 코딩 에이전트의 효율을, 칩 설계 사례는 실제 하드웨어 개발 생산성을, MedChemBench는 과학적 판단의 검증을 강조한다. 발표 기업의 자체 성능 수치는 독립 검증이 필요하다.",
-  "recap": "AI는 코드를 넘어 칩을 설계하고, 과학 실험까지 평가받는다.",
+  "dailyAnalysis": "오늘의 흐름은 AI 모델 자체의 성능 경쟁을 넘어 인프라와 현장 적용으로 확장된다. 삼성의 대형 냉각 기업 인수는 데이터센터의 열 관리가 전략 자산이 됐음을 보여주고, NVIDIA의 공개 모델과 Google의 홍수 예측 파일럿은 AI가 로봇·기후 문제에 투입되는 구체적 경로를 제시한다. 동시에 NVIDIA의 공시·수출통제 조사와 Microsoft의 안전 규제 제안은 기술 확산에 거버넌스가 함께 따라야 함을 드러낸다.",
+  "recap": "AI 경쟁은 칩을 넘어 냉각·현장 적용·안전으로 번진다.",
   "cover": {
-    "stat": "39% → 55%",
-    "title": "코딩 AI가 더 정확해졌다\n칩 설계도 바꾼다",
-    "subtitle": "하네스 최적화·AMD 회로·신약 AI 평가"
+    "stat": "AI 인프라의 확장",
+    "title": "AI의 다음 전쟁터는\n데이터센터와 현실 세계",
+    "subtitle": "삼성의 냉각 인수·NVIDIA의 로봇 모델·홍수 예측 AI"
   },
   "stories": [
     {
-      "id": "harness-adapters-rl",
-      "category": "AI AGENTS",
-      "headline": "Hugging Face, 코딩 에이전트 성능 39%→55%",
-      "facts": "Hugging Face가 11월 20일 모델과 에이전트 실행 환경을 함께 최적화하는 harness adapter 연구를 발표했다. Qwen3.8-27B와 pi 조합의 Terminal-Bench 2.1 점수가 39%에서 55%로 상승했다고 보고했다. 평균 작업 토큰은 2,900개에서 1,500개로 줄었다. 모두 연구진의 특정 실험 조건 결과다.",
-      "whyItMatters": "기존 모델을 교체하지 않고 작은 LoRA 어댑터로 코딩 성능과 비용을 개선할 가능성을 보여준다.",
-      "analysis": "다른 저장소·작업에서도 재현되는지, 학습 비용을 포함해 경제적인지 검증해야 한다.",
-      "outlook": "6~24개월: OpenCode·Codex 같은 하네스별 최적화와 독립 벤치마크.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/harness-adapters-at-scale"
-        }
-      ],
-      "card": {
-        "stat": "39% → 55%",
-        "headline": "코딩 AI, 모델 그대로 더 똑똑해졌다",
-        "what": "Hugging Face가 11월 20일 모델과 에이전트 실행 환경을 함께 최적화하는 harness adapter 연구를 발표했다. Qwen3.8-27B와 pi 조합의 Terminal-Ben",
-        "why": "기존 모델을 교체하지 않고 작은 LoRA 어댑터로 코딩 성능과 비용을 개선할 가능성을 보여준다.",
-        "next": "6~24개월: OpenCode·Codex 같은 하네스별 최적화와 독립 벤치마크.",
-        "hook": "작은 어댑터, 큰 성능 변화"
-      }
-    },
-    {
-      "id": "amd-ai-chip-design",
-      "category": "CHIPS",
-      "headline": "AI가 AMD 차세대 GPU 회로를 최적화",
-      "facts": "OpenAI가 AMD와의 칩 설계 협력 성과를 공개했다. AI 모델이 SystemVerilog RTL을 개선해 일부 GPU 회로의 전력·성능·면적(PPA) 지표를 최대 14% 향상했다고 설명했다. CPU 회로에서도 한 자릿수 개선을 보고했다. 설계 작업 기간 단축 수치는 기업 측 추정이다.",
-      "whyItMatters": "AI가 소프트웨어뿐 아니라 실제 반도체 설계 생산성에도 영향을 주기 시작했다.",
-      "analysis": "최대 개선치가 모든 칩에 적용되는 것은 아니며 물리 설계 검증이 필수다.",
-      "outlook": "6~24개월: 실제 양산 칩 적용과 전력·성능 검증.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models/"
-        }
-      ],
-      "card": {
-        "stat": "최대 14%",
-        "headline": "AI가 AMD GPU 회로를 고쳤다",
-        "what": "OpenAI가 AMD와의 칩 설계 협력 성과를 공개했다. AI 모델이 SystemVerilog RTL을 개선해 일부 GPU 회로의 전력·성능·면적(PPA) 지표를 최대 14% 향상했다고 설",
-        "why": "AI가 소프트웨어뿐 아니라 실제 반도체 설계 생산성에도 영향을 주기 시작했다.",
-        "next": "6~24개월: 실제 양산 칩 적용과 전력·성능 검증.",
-        "hook": "반도체 설계도 AI가 한다"
-      }
-    },
-    {
-      "id": "medchembench-drug-ai",
-      "category": "AI SCIENCE",
-      "headline": "신약 후보 판단하는 AI, 새 시험대에",
-      "facts": "OpenAI가 11월 20일 의약화학 추론 평가 MedChemBench를 공개했다. 분자 구조와 실험 결과를 연결해 후보 물질의 성질을 비교하고 다음 실험을 선택하는 능력을 평가한다. 논문과 특허에서 도출한 99개 문제와 761개 분자 구조가 포함됐다. 공개 점수는 개발사 자체 평가다.",
-      "whyItMatters": "AI가 과학적 판단을 돕는지 단순 지식 암기를 넘어 측정하려는 시도다.",
-      "analysis": "벤치마크 점수가 실제 신약 개발 성공이나 임상 효능을 뜻하지 않는다.",
-      "outlook": "6~24개월: 외부 연구실 재현과 실험 설계 성과 비교.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-medchembench/"
-        }
-      ],
-      "card": {
-        "stat": "99문항",
-        "headline": "신약 후보 고르는 AI 시험 등장",
-        "what": "OpenAI가 11월 20일 의약화학 추론 평가 MedChemBench를 공개했다. 분자 구조와 실험 결과를 연결해 후보 물질의 성질을 비교하고 다음 실험을 선택하는 능력을 평가한다. 논문",
-        "why": "AI가 과학적 판단을 돕는지 단순 지식 암기를 넘어 측정하려는 시도다.",
-        "next": "6~24개월: 외부 연구실 재현과 실험 설계 성과 비교.",
-        "hook": "과학 AI의 실력 검증"
-      }
-    },
-    {
-      "id": "databricks-zeroops-beta",
-      "category": "AI AGENTS",
-      "headline": "데이터 장애를 찾아 PR 만드는 AI 공개 베타",
-      "facts": "Databricks가 11월 19일 Genie ZeroOps 공개 베타를 발표했다. 8만 건 이상 고객 파이프라인 문제를 분석한 경험을 바탕으로 장애를 탐지하고 원인을 추적한다. 공유 받은 편지함과 사용자 지침, 원클릭 PR 기능을 제공한다. 운영 환경 변경에는 담당자 승인이 필요하다.",
-      "whyItMatters": "에이전트가 개발뿐 아니라 서비스 운영 중 발생하는 장애 대응까지 확장된다.",
-      "analysis": "자동 진단은 유용하지만 잘못된 수정 제안과 권한 설정을 관리해야 한다.",
-      "outlook": "6~24개월: 실제 장애 복구 시간과 승인 후 수정 성공률.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Databricks",
-          "url": "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer"
-        }
-      ]
-    },
-    {
-      "id": "laptop-blower-cooling",
-      "category": "PC HARDWARE",
-      "headline": "게임 노트북에 대형 송풍기, GPU 35도 하락",
-      "facts": "한 하드웨어 실험자가 게임 노트북 냉각 방법을 비교했다. 기본 GPU 온도 약 84도에서 공기 주입용 대형 송풍기를 사용하자 약 48.8도로 내려갔다. Cyberpunk 프레임은 47에서 56FPS로 증가했다. 매우 시끄럽고 노트북이 들릴 정도의 풍량이 필요해 실용적인 제품 추천은 아니다.",
-      "whyItMatters": "냉각 개선이 노트북 게임 성능에 어느 정도 영향을 주는지 보여주는 극단적인 실험이다.",
-      "analysis": "온도 개선이 일정 수준을 넘으면 다른 병목 때문에 FPS 상승폭이 작아진다.",
-      "outlook": "6~24개월: 저소음 냉각 받침대의 실측 성능과 노트북 설계 개선.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/air-cooling/laptop-cooled-by-bounce-house-blower-gets-35-degree-drop-in-temperatures-modder-compares-laptop-cooler-with-increasingly-powerful-fan-setups"
-        }
-      ]
-    },
-    {
-      "id": "nestle-autonomous-factory",
-      "category": "ROBOTICS",
-      "headline": "네슬레, 식품 공장 자율 운영에 도전",
-      "facts": "네슬레가 스위스 Orbe의 기술 시설에서 AI·센서·로봇을 결합한 자율 생산 공정을 추진하고 있다. Microsoft와 Boston Dynamics와 협력하며 Google과도 협력을 논의 중이다. 먼저 핵심 제조 공정 10개를 대상으로 단계적으로 자동화할 계획이다. 원재료 품질이 매번 달라지는 식품 생산 특성 때문에 사람의 판단도 유지한다.",
-      "whyItMatters": "AI 로봇이 반복 조립을 넘어 변수가 많은 식품 제조에 도입되는 사례다.",
-      "analysis": "완전 무인 공장 완성 발표가 아니라 단계적 연구·도입 계획이다.",
-      "outlook": "6~24개월: 실제 공정별 생산성·불량률·안전성 결과.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Wall Street Journal",
-          "url": "https://www.wsj.com/tech/ai/nestle-teams-up-with-microsoft-boston-dynamics-on-ai-in-factories-and-products-05bfb028"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-china-hopper-shipment",
+      "id": "samsung-data-center-cooling-deal",
       "category": "AI MARKET",
-      "headline": "NVIDIA, 중국행 허가 GPU 출하 중단",
-      "facts": "Reuters는 NVIDIA가 미국 허가를 받은 Hopper 계열 데이터센터 칩의 중국 출하를 중단했다고 11월 18일 보도했다. 직전 분기에 H200 등을 포함해 24억 달러어치를 판매했다. 회사는 현재 전망에 추가 출하를 반영하지 않았다. 중단이 영구적인지와 정확한 이유는 공개되지 않았다.",
-      "whyItMatters": "AI GPU의 공급은 제품 성능만큼 국가별 정책과 수입 승인에 좌우된다.",
-      "analysis": "중단 원인을 단일 규제로 확정해서는 안 된다.",
-      "outlook": "6~24개월: 양국 허가 정책과 대체 GPU 채택.",
+      "headline": "삼성, 데이터센터 냉각 기업 145억 달러에 인수",
+      "facts": "Reuters에 따르면 삼성전자는 미국 냉각 시스템 기업 Modexus Solutions를 145억 달러에 인수하기로 합의했다. 한국 기업의 해외 인수로는 역대 최대 규모다. 이번 거래는 2025년 독일 FläktGroup 인수에 이어 데이터센터 냉각 사업을 북미와 유럽으로 넓히는 움직임이다. 거래는 주주 승인과 미국의 규제 심사를 거쳐 2027년 중반 완료될 것으로 예상된다.",
+      "whyItMatters": "AI 데이터센터의 전력뿐 아니라 열을 빼내는 냉각 설비가 핵심 공급망이 되고 있음을 보여준다.",
+      "analysis": "삼성은 메모리 경기 변동에 덜 의존하는 인프라 사업을 키우려는 것으로 보인다. 다만 높은 인수 배수와 데이터센터 투자 둔화 가능성은 부담이다.",
+      "outlook": "향후 6~24개월: 인수 승인, 냉각 사업 수주·마진, AI 데이터센터 투자 증가율과 전력·물 사용 규제를 확인해야 한다.",
       "status": "confirmed",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/world/china/nvidia-stops-shipping-us-approved-ai-chips-china-2026-11-18/"
+          "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/"
         }
-      ]
+      ],
+      "card": {
+        "stat": "$14.5B",
+        "headline": "삼성, AI 냉각에 역대급 베팅",
+        "what": "삼성전자가 미국 데이터센터 냉각 기업 Modexus를 145억 달러에 인수하기로 합의했다.",
+        "why": "AI 데이터센터는 연산칩만큼 냉각 설비도 중요해지고 있다.",
+        "next": "2027년 인수 승인과 냉각 사업 성장률·수익성을 보자.",
+        "hook": "AI의 열을 잡아라"
+      }
     },
     {
-      "id": "gigabyte-ai-top-aero",
-      "category": "PC HARDWARE",
-      "headline": "128GB 메모리 초소형 AI PC 등장",
-      "facts": "GIGABYTE가 NVIDIA RTX Spark 기반 AI TOP AERO 소형 워크스테이션을 공개했다. Grace 20코어 CPU와 Blackwell GPU, 최대 128GB 통합 메모리를 결합한다. LM Studio·Ollama 같은 로컬 AI 도구를 겨냥한다. 판매 가격과 실제 구매 가능 시점은 아직 발표되지 않았다.",
-      "whyItMatters": "큰 모델을 로컬에서 실행할 수 있는 소형 PC 선택지가 확대된다.",
-      "analysis": "메모리 용량이 크더라도 실제 추론 속도와 가격 대비 성능은 별도 평가해야 한다.",
-      "outlook": "6~24개월: 판매 가격·냉각·로컬 모델 처리량 검증.",
+      "id": "nvidia-open-models-physical-ai",
+      "category": "AI & ROBOTICS",
+      "headline": "NVIDIA, 로봇·기후용 공개 AI 모델 전면에",
+      "facts": "NVIDIA는 NeurIPS 2026에서 에이전트, 로봇, 기후 연구를 위한 공개 모델과 도구를 소개했다. Alpamayo 2 Edge는 산업 차량과 로봇의 내비게이션을 겨냥한 20억 매개변수 비전·언어·행동 모델이며, GR00T 2는 휴머노이드의 다단계 조작 능력을 다룬다. STRATA는 Lawrence Berkeley·Pacific Northwest 국립연구소와 개발한 기후 모델로, 약 5km 해상도의 24시간 전 지구 대기 시뮬레이션을 기존 방식보다 약 50배 적은 에너지로 수행한다고 NVIDIA는 밝혔다. 관련 코드·가중치·데이터 일부가 공개됐다.",
+      "whyItMatters": "AI가 화면 속 챗봇에서 물리적 행동과 과학 시뮬레이션으로 이동하며, 공개 모델이 연구 진입 장벽을 낮출 수 있다.",
+      "analysis": "50배 에너지 절감은 특정 비교 조건에서의 발표 수치다. 실제 현장 성능은 독립 재현과 기존 물리 모델과의 결합 방식이 관건이다.",
+      "outlook": "6~24개월: 공개 체크포인트의 재현성, 로봇 작업 성공률, 기후 예측의 지역별 정확도와 에너지 사용량을 살펴볼 만하다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "TechRadar",
-          "url": "https://www.techradar.com/pro/gigabyte-unveils-its-nvidia-spark-powered-ai-workstation-ai-top-aero-combines-blackwell-architecture-gpu-and-up-to-128-gb-memory-if-you-can-get-one"
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
         }
-      ]
+      ],
+      "card": {
+        "stat": "약 50배 적은 에너지",
+        "headline": "AI가 로봇과 폭풍을 배운다",
+        "what": "NVIDIA가 휴머노이드 조작 모델과 5km급 기후 시뮬레이션 모델 등 공개 연구 도구를 선보였다.",
+        "why": "AI가 디지털 작업을 넘어 현실의 움직임과 과학 연구로 확장된다.",
+        "next": "공개 모델의 외부 재현성과 실제 로봇·기후 예측 성능을 확인하자.",
+        "hook": "AI가 현실 세계로"
+      }
     },
     {
-      "id": "nvidia-cmp-80gb-unlock",
-      "category": "GPU SECURITY",
-      "headline": "채굴 GPU에서 80GB 메모리 잠금 해제",
-      "facts": "연구자가 NVIDIA CMP 170HX의 부팅 중 전압 오류 주입을 이용해 비활성화된 기능을 일부 활성화했다. 최대 80GB HBM2e 메모리 접근을 보고했다. 한 OpenCL 시험에서는 A100보다 높은 FP16 수치가 나왔다. 하지만 텐서 코어와 안정성 등은 검증되지 않았고 물리적 개조 위험이 크다.",
-      "whyItMatters": "GPU 하드웨어 기능 제한과 칩 보안의 취약점을 보여준다.",
-      "analysis": "단일 벤치마크로 A100보다 빠른 범용 AI GPU라고 판단할 수 없다.",
-      "outlook": "6~24개월: 칩 제조사의 결함 대응과 재현성 검증.",
+      "id": "google-wmo-flood-forecasting",
+      "category": "SCIENCE & CLIMATE AI",
+      "headline": "Google·WMO, 관측소 부족한 강도 AI로 예측",
+      "facts": "Google Research는 세계기상기구(WMO), 체코·나이지리아·우루과이·베트남의 수문 기관과 홍수 예측 파일럿 결과를 공개했다. 모델은 전 세계 약 1만5천 개 유역의 공개 관측 자료로 학습했고, 국가 기관이 제공한 279개 하천 관측소 기록을 이용해 운영 환경에서 평가됐다. 지역 관측 자료를 추가했을 때 중앙값 KGE가 0.57에서 0.73으로, NSE가 0.51에서 0.64로 개선됐다고 보고했다. Google은 자사 홍수 예보를 150개국, 약 20억 명 규모의 지역에 제공한다고 설명했다.",
+      "whyItMatters": "하천 관측소가 부족한 지역에서도 조기 경보를 보완할 수 있고, 현지 기관 데이터와 글로벌 모델의 결합 효과를 보여준다.",
+      "analysis": "AI 예보가 국가 공식 경보를 대체하는 것은 아니다. 댐 운영·돌발 홍수·실시간 관측 반영은 여전히 해결해야 할 과제다.",
+      "outlook": "향후 6~24개월: 더 많은 국가에서의 운영 평가, 실시간 관측 동화, 댐·저수지 반영과 경보 리드타임을 주목하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "TechRadar",
-          "url": "https://www.techradar.com/pro/voltage-glitch-unlocks-80gb-on-nvidias-cmp-170hx-but-faster-than-an-a100-rests-on-a-single-benchmark"
+          "name": "Google Research",
+          "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+        }
+      ],
+      "card": {
+        "stat": "279개 관측소",
+        "headline": "관측소 없는 강도 AI가 읽는다",
+        "what": "Google과 WMO가 4개국에서 글로벌 홍수 예측 모델을 현지 기관 시스템과 함께 평가했다.",
+        "why": "관측망이 부족한 지역의 조기 경보 공백을 줄일 가능성이 있다.",
+        "next": "실시간 데이터·댐 반영과 더 많은 국가의 현장 검증이 관건이다.",
+        "hook": "강을 읽는 글로벌 AI"
+      }
+    },
+    {
+      "id": "nvidia-governance-export-scrutiny",
+      "category": "AI INDUSTRY",
+      "headline": "NVIDIA, 중국 칩 유출 의혹 속 공시 통제 조사",
+      "facts": "Reuters는 NVIDIA가 내부 회계·공시 통제의 약점을 공개한 뒤 연장 기한 내 분기 보고서를 SEC에 제출했다고 보도했다. 회사는 특정 고객을 통한 첨단 AI 칩의 중국 우회 이전 가능성과 관련 공시를 검토하고 있다. 싱가포르 클라우드 업체 Megaspeed는 미국과 싱가포르 당국의 조사를 받고 있으며, 해당 업체는 사업이 합법적이었다고 밝혔다. NVIDIA 경영진은 우회 이전을 인지하지 못했다고 말했고, 의혹과 조사 결과는 아직 확정되지 않았다.",
+      "whyItMatters": "AI 반도체 시장은 성능·수요뿐 아니라 고객 실사, 수출 통제, 기업 지배구조 리스크에도 크게 좌우된다.",
+      "analysis": "현재 단계에서 불법 이전이 입증된 것으로 받아들이면 안 된다. 조사 결과와 내부통제 개선의 실효성을 구분해 볼 필요가 있다.",
+      "outlook": "향후 6~24개월: SEC 공시, 의회·당국 조사 결과, 고객 추적 체계와 수출 허가 정책 변화를 확인해야 한다.",
+      "status": "unconfirmed",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
         }
       ]
     },
     {
-      "id": "genie4-world-model-card",
-      "category": "GAME DEV",
-      "headline": "Genie 4, 소리까지 만드는 가상 세계 모델",
-      "facts": "Google DeepMind가 11월 18일 Genie 4 모델 카드를 공개했다. 이 시스템은 실시간 상호작용 세계를 생성하면서 환경음·음악·대화 등 오디오를 함께 생성한다. 로봇 및 AI 에이전트의 시뮬레이션 환경으로도 활용을 연구한다. 일반 사용자가 자유롭게 이용하는 공개 모델은 아니다.",
-      "whyItMatters": "게임 개발과 로봇 훈련에서 동적 가상 환경 생성 기술의 잠재력을 보여준다.",
-      "analysis": "영상의 사실감과 물리 법칙의 정확성은 별개다.",
-      "outlook": "6~24개월: 개발자 접근 범위와 시뮬레이션 정확도 검증.",
+      "id": "medgemma-2-on-device-health-ai",
+      "category": "AI & MOBILE",
+      "headline": "MedGemma 2, 스마트폰에서도 의료 AI 실행 겨냥",
+      "facts": "Google은 MedGemma 2를 공개하고 E4B 모델의 온디바이스 실행 지원을 Google AI Edge에 추가했다. Google 설명에 따르면 4비트·8비트 양자화 환경에서 활성 메모리 약 4~5GB로 동작할 수 있다. 총 시스템 메모리 12GB 이상인 스마트폰·노트북 또는 전용 GPU 8GB 이상 환경을 대상으로 제시했다. 의료 영상·텍스트를 활용한 개발자용 모델이며, 임상 진단을 독립적으로 대체하는 제품으로 발표된 것은 아니다.",
+      "whyItMatters": "민감한 의료 데이터를 기기 안에서 처리하거나 연결이 불안정한 환경에서 의료 AI 앱을 만들 가능성이 커진다.",
+      "analysis": "메모리 요구량은 실행 조건에 따라 달라지고, 의료 현장 배포에는 별도의 임상 검증과 규제 준수가 필요하다.",
+      "outlook": "6~24개월: 실제 기기별 속도·발열·정확도, 병원 파일럿, 의료기기 규제 경로를 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/"
+        }
+      ]
+    },
+    {
+      "id": "chrome-devtools-mcp-agent-debugging",
+      "category": "DEVELOPER TOOLS",
+      "headline": "Chrome DevTools MCP, 에이전트 디버깅 기능 강화",
+      "facts": "Chrome for Developers는 12월 DevTools 업데이트에서 Chrome DevTools MCP의 기능을 소개했다. 최근 버전에는 로그포인트, 가상 WebAuthn 인증기, 설정 자동 재로딩, 오프라인 힙 스냅샷 분석, 병렬 도구 실행이 포함됐다. AI 지원 기능은 Lighthouse의 여러 카테고리 감사와 에이전트 브라우징 감사를 실행하고 실패 항목을 구조화해 보여준다. 개발 에이전트가 브라우저 상태와 성능 문제를 더 직접적으로 조사할 수 있도록 하는 방향이다.",
+      "whyItMatters": "코딩 에이전트가 코드 작성뿐 아니라 실제 브라우저에서 재현·검증·디버깅하는 루프에 가까워진다.",
+      "analysis": "도구가 많아져도 잘못된 페이지 상태나 테스트 데이터에 기반한 진단은 가능하다. 사람의 검토와 재현 가능한 테스트가 여전히 필요하다.",
+      "outlook": "6~24개월: Codex·Claude Code·OpenCode 같은 에이전트와의 연동, MCP 도구 안정성, 실제 수정 성공률이 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Chrome for Developers",
+          "url": "https://developer.chrome.com/blog/new-in-devtools-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "vct-2027-open-tournament-format",
+      "category": "VALORANT",
+      "headline": "VCT 2027, 리그 중심에서 공개 토너먼트 중심으로",
+      "facts": "Riot은 2027 VCT의 전체 대회 구조를 공개했다. 시즌은 공개 예선, 오픈 플레이-인·플레이오프, 킥오프, 컵스, 마스터스, 챔피언스로 이어지는 토너먼트 중심 체계로 운영된다. 각 권역 킥오프는 파트너팀 8개와 공개 예선 통과팀 4개 등 12개 팀으로 구성되고, 상위 3개 팀이 마스터스 서울에 진출한다. 공개 팀이 마스터스에 진출하면 20만 달러의 일회성 지원금을 받는다고 Riot은 밝혔다.",
+      "whyItMatters": "파트너팀 외 팀에도 국제 무대로 향하는 경로와 재정 인센티브가 생겨 경쟁 생태계가 달라질 수 있다.",
+      "analysis": "진입 경로 확대가 곧 공정한 기회 보장을 뜻하지는 않는다. 지역별 예선 일정·운영비·팀 지원의 차이가 실제 접근성을 좌우한다.",
+      "outlook": "6~24개월: 공개 예선 참가 규모, 비파트너 팀의 국제 대회 진출, 상금·지원금이 팀 운영 지속성에 미치는 영향을 보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "VALORANT Esports (한국어)",
+          "url": "https://valorantesports.com/ko-KR/news/the-full-2027-vct-season-format"
+        }
+      ]
+    },
+    {
+      "id": "cellgemma-cancer-research-model",
+      "category": "AI SCIENCE",
+      "headline": "CellGemma, 암세포 치료 반응 예측을 연구실에서 검증",
+      "facts": "Google DeepMind는 인간 세포가 후보 치료법에 어떻게 반응하는지 예측하는 공개 모델 CellGemma를 소개했다. 연구진은 모델로 수천 개 약물·유전자 표적을 가상 선별하고 유망한 치료 전략을 우선순위화할 수 있다고 설명했다. 학계 파트너와의 연구에서 기존 CAR T 면역치료에 저항성을 보이던 종양 세포를 치료에 더 민감하게 만드는 후보 약물을 찾았으며, 해당 예측은 실험실에서 검증됐다고 밝혔다. 이는 초기 연구 결과이지 환자 대상 치료 효과가 입증됐다는 뜻은 아니다.",
+      "whyItMatters": "AI가 생물학적 반응을 예측하는 데서 멈추지 않고 실험 후보를 좁혀 실제 연구 속도를 높일 수 있다.",
+      "analysis": "세포·실험 조건에서 확인된 결과가 동물·임상 단계에서도 재현될지는 별개의 문제다.",
+      "outlook": "6~24개월: 독립 연구실 재현, 공개 모델의 활용성, 후속 전임상 연구와 임상 진입 여부를 지켜보자.",
       "status": "confirmed",
       "sources": [
         {
           "name": "Google DeepMind",
-          "url": "https://deepmind.google/models/model-cards/genie-4/"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        }
+      ]
+    },
+    {
+      "id": "perplexity-computer-local-agent",
+      "category": "AI AGENTS",
+      "headline": "Perplexity Computer, 클라우드에서 로컬 PC까지 확장",
+      "facts": "NVIDIA는 12월 8일 Perplexity Computer가 자사 가속 컴퓨팅과 Nemotron 공개 모델을 활용한다고 발표했다. 에이전트는 클라우드 NVIDIA GPU뿐 아니라 DGX Spark, RTX Spark PC, RTX GPU가 장착된 로컬 머신에서도 실행될 수 있다고 설명했다. NVIDIA 내부에서는 지식 검색, 조사, 운영 자동화 등에 이 플랫폼을 활용하고 있으며, 전사 공개 후 4일 동안 수천 명이 가입했다고 밝혔다. 가입 수와 생산성 효과는 NVIDIA가 공개한 내부 사례 수치다.",
+      "whyItMatters": "에이전트가 클라우드 서비스에만 머물지 않고 개인·기업의 로컬 컴퓨터로 내려오는 흐름을 보여준다.",
+      "analysis": "로컬 실행은 데이터 통제와 지연 시간 측면에서 장점이 있지만, 모델 크기·GPU 메모리·권한 관리가 실제 사용성을 제한한다.",
+      "outlook": "6~24개월: 지원 하드웨어 확대, 오프라인 처리 범위, 기업 내부 데이터 보안과 작업 성공률을 확인해야 한다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-frontier-ai-safety-proposal",
+      "category": "AI POLICY",
+      "headline": "Microsoft, 프런티어 AI 정부 평가·안전 규제 제안",
+      "facts": "Microsoft 사장 Brad Smith는 AI 안전 백서와 함께 5개 정책 제안을 공개했다. 위험한 AI 역량의 법적 제한, 프런티어 모델에 대한 정부 평가, 클라우드 사업자의 고객 확인, AI 사고 대응 역량, 국제 협력을 제안했다. 특히 AI 에이전트에 개별 신원과 명시적 권한을 부여하고, 모델 바깥의 시스템이 데이터·도구 접근과 중대한 행동을 통제해야 한다고 주장했다. 이는 기업의 정책 제안이며 법률이나 정부가 채택한 규칙은 아니다.",
+      "whyItMatters": "에이전트가 실제 계정·도구·시스템에 접근할수록 안전은 모델 성능보다 권한 분리와 외부 통제에 달려 있다.",
+      "analysis": "플랫폼 사업자의 고객 확인 의무는 악용 억제에 도움을 줄 수 있지만 개인정보·오픈 모델 접근성·중소기업 부담을 함께 따져야 한다.",
+      "outlook": "6~24개월: 2027년 미국 의회 논의, 국제 공통 평가 기준, 클라우드 KYC와 에이전트 권한 표준이 실제 정책으로 이어지는지 보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Microsoft Official Blog",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
         }
       ]
     }
