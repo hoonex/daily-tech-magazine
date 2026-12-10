@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-11",
+  "edition": 71,
+  "brand": "DAILY TECH",
+  "handle": "@daily_tech_magazine",
+  "deckTitle": "AI 에이전트가 일터와 PC로 내려온다",
+  "deckSubtitle": "구글의 업무 에이전트·한국 출판권 거래·AI의 실제 자원 비용",
+  "top3": [
+    "korean-publishers-ai-pubdata",
+    "google-gemini-business-agent",
+    "openai-ai-inference-footprint"
+  ],
+  "dailyAnalysis": "오늘은 AI가 실제 업무를 수행하는 에이전트로 확장되는 동시에, 그 기반이 되는 데이터·저작권·전력·물 사용의 비용을 구체적으로 드러낸다. 한국 출판계의 공동 라이선스 플랫폼은 학습 데이터 거래를 제도화하려는 움직임이고, Google과 IBM의 에이전트 도구는 프롬프트 대기형에서 업무 흐름 상시 실행형으로의 전환을 보여준다. 로컬 AI GPU와 개발 프레임워크의 발전은 이런 기능이 클라우드 밖으로 퍼질 기반을 넓힌다.",
+  "recap": "AI는 일을 맡기 시작했고, 데이터와 전력의 값도 드러났다.",
+  "cover": {
+    "stat": "AGENT SHIFT",
+    "title": "AI가 답하는 시대에서\n일하는 시대로",
+    "subtitle": "구글 에이전트·한국 AI 저작권 거래·질의당 자원 비용"
+  },
+  "stories": [
+    {
+      "id": "korean-publishers-ai-pubdata",
+      "category": "AI & COPYRIGHT",
+      "headline": "한국 출판계, AI 학습용 책 거래 플랫폼 만든다",
+      "facts": "대한출판문화협회는 AI 기업에 도서를 라이선스하는 공동 플랫폼 ‘AI PubData’의 시범 서비스를 12월 14일 3만 종 이상으로 시작할 계획이라고 Reuters가 12월 10일 보도했다. 도서 가격은 정가의 약 30~50배를 기준으로 제시됐으며, 판매 전 저자 동의를 받도록 설계됐다. 300곳이 넘는 출판사가 양해각서에 참여했고 50곳은 계약을 맺었으며, 기술기업 6곳이 관심을 보인 것으로 전해졌다. 협회는 2028년 연간 거래액 600억 원을 목표로 한다.",
+      "whyItMatters": "AI 학습 데이터의 저작권 협상이 개별 출판사에서 공동 라이선스·표준 가격 체계로 이동할 수 있다.",
+      "analysis": "책을 대량 확보하는 방식에서 권리자와의 정식 거래가 경쟁력 요소가 될 수 있다. 다만 실제 거래량과 저자 동의 절차가 플랫폼의 신뢰를 결정한다.",
+      "outlook": "시범 서비스의 실제 계약 건수, 저자 동의율, AI 기업 참여 규모와 해외 라이선스 확장 여부를 6~24개월간 지켜볼 만하다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/worried-by-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-2026-12-10/"
+        }
+      ],
+      "card": {
+        "stat": "3만 종+",
+        "headline": "한국 책, AI에 정식 판매된다",
+        "what": "출판계가 3만 종 이상으로 AI 학습용 도서 공동 라이선스 플랫폼을 12월 14일 시범 공개한다.",
+        "why": "AI 학습 데이터의 저작권 거래가 표준화될 수 있다.",
+        "next": "저자 동의율과 실제 계약, AI 기업 참여 규모가 관건이다.",
+        "hook": "AI 학습 데이터에도 가격표가"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Stack_of_books.jpg",
+        "credit": "Nipunbayas",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stack_of_books.jpg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "google-gemini-business-agent",
+      "category": "AI AGENTS",
+      "headline": "구글, 기업용 Gemini 에이전트 전 세계 확대",
+      "facts": "Google은 12월 9일 기업용 Gemini 에이전트의 글로벌 제공을 확대한다고 발표했다. 사용자는 단계별 지시 대신 목표를 주고, 에이전트는 Workspace와 연결된 기업 데이터·외부 서비스에서 조사·분석·코드·미디어 작업을 이어 수행할 수 있다. 반복 업무를 맡는 전문 에이전트 ‘Minis’도 미리보기로 공개됐으며, Databricks와 Snowflake 데이터를 자연어로 조회하는 기능도 소개됐다. Google은 일부 내부 평가에서 Knowledge Catalog 적용 시 답변 정확도와 지연 시간·토큰 사용량이 개선됐다고 주장했다.",
+      "whyItMatters": "챗봇이 문장 생성 도구에서 여러 앱과 데이터에 걸친 업무 실행 플랫폼으로 진화한다.",
+      "analysis": "핵심 경쟁력은 모델 점수보다 기업 권한을 정확히 지키면서 실제 업무를 끝내는지에 달릴 가능성이 크다.",
+      "outlook": "6~24개월: 외부 모델 선택 폭, Workspace 밖 연동, 권한 오류율, 업무 완료율과 과금 단위를 확인해야 한다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        },
+        {
+          "name": "Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+        }
+      ],
+      "card": {
+        "stat": "GLOBAL ROLLOUT",
+        "headline": "Gemini가 팀의 동료가 된다",
+        "what": "Google이 기업용 Gemini 에이전트와 반복 업무를 맡는 전문 에이전트 ‘Minis’를 전 세계로 확대한다.",
+        "why": "AI가 문서 작성에서 여러 앱을 넘나드는 업무 실행으로 이동한다.",
+        "next": "권한 관리·실제 완료율·외부 모델 연동을 보자.",
+        "hook": "목표만 말하면 팀 업무를 수행"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Google-gemini-icon.svg",
+        "credit": "Rolexsyntax",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "openai-ai-inference-footprint",
+      "category": "AI & SUSTAINABILITY",
+      "headline": "OpenAI, ChatGPT·Codex 한 번의 질의 자원 사용량 공개",
+      "facts": "OpenAI는 12월 9일 2026년 7월 실제 요청과 데이터센터 기록을 바탕으로 ChatGPT·Codex 추론의 전력·물·배출량을 추산한 보고서를 공개했다. 중앙값 질의의 전력 사용량은 0.33Wh, 데이터센터 현장 물 사용량은 0.002mL로 추산됐다. 미국 전력 생산에 간접적으로 쓰인 물의 중앙값은 0.91mL, 관련 배출량 중앙값은 0.15g CO₂e였다. 표본은 전체 추론 용량의 4분의 1 이상을 포함하지만, 모델 훈련·칩 제조·데이터센터 건설은 수치에 포함되지 않는다.",
+      "whyItMatters": "AI의 환경 비용을 막연한 추정치가 아니라 실제 서비스 요청과 인프라 기록으로 비교할 출발점이 생겼다.",
+      "analysis": "회사 자체 연구이므로 독립 검증이 필요하고, 중앙값만 보면 긴 코딩·멀티모달 작업의 상위 사용량을 놓칠 수 있다.",
+      "outlook": "향후 6~24개월: 독립 연구의 재현, 평균·상위 10% 질의 비용, 모델 효율 개선과 전체 데이터센터 전력 수요를 함께 봐야 한다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        },
+        {
+          "name": "OpenAI Technical Report",
+          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+        }
+      ],
+      "card": {
+        "stat": "0.33 Wh",
+        "headline": "AI 질문 한 번의 전력은?",
+        "what": "OpenAI가 실제 ChatGPT·Codex 요청을 분석해 중앙값 질의 전력을 0.33Wh로 추산했다.",
+        "why": "AI 환경 비용 논쟁을 측정 가능한 데이터로 바꾼다.",
+        "next": "독립 재현과 긴 작업·훈련까지 포함한 전체 비용이 관건이다.",
+        "hook": "AI 한 번의 질문, 얼마나 쓸까?"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/OpenAI_logo_2025_%28wordmark%29.svg",
+        "credit": "OpenAI",
+        "license": "Public Domain (PD-textlogo)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "anthropic-cryptanalysis-safeguards",
+      "category": "AI SECURITY",
+      "headline": "Anthropic, Claude의 암호 해독 연구 사용 제한",
+      "facts": "Anthropic은 12월 8일 Claude 사용 정책을 바꿔 널리 쓰이는 암호를 깨는 새롭거나 개선된 방법 개발, 또는 그 보안에 의존하는 수학 문제 해결에 모델을 쓰는 것을 금지했다. 회사는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 관련 보호장치를 적용했다고 밝혔다. Anthropic은 Opus 세션 중 영향을 받는 비율이 0.006% 미만일 것으로 추산했다. 암호화 코드의 일반적인 취약점 수정 등은 허용하지만, 암호학·수론 연구를 오탐할 가능성도 인정했다.",
+      "whyItMatters": "AI 모델의 수학·보안 능력이 커지면서 연구 지원과 악용 방지의 경계가 제품 정책에 직접 반영되기 시작했다.",
+      "analysis": "정책만으로 위험을 통제할 수 있는지, 정당한 보안 연구를 과도하게 막지 않는지가 쟁점이다.",
+      "outlook": "6~24개월: 오탐률, 보안 연구자 접근 절차, 다른 모델사의 유사 정책과 암호 전환 권고를 관찰하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-break-encryption-5074418"
+        }
+      ]
+    },
+    {
+      "id": "google-adk-kotlin-20",
+      "category": "DEVELOPER TOOLS",
+      "headline": "Google ADK Kotlin 2.0, 에이전트 워크플로를 그래프로",
+      "facts": "Google은 12월 9일 JVM 개발자를 위한 Agent Development Kit(ADK) for Kotlin 2.0을 공개했다. 핵심은 Kotlin DSL로 에이전트·함수·도구를 그래프 형태로 연결하는 워크플로 기능이다. 병렬 단계, 라우팅, 재시도, 사람 검토를 위한 일시 중단 등 결정론적 제어를 지원한다고 Google은 설명했다. 라이브 스트리밍, 모델 지원 확대, 환경과 OpenTelemetry 추적도 추가됐다.",
+      "whyItMatters": "Kotlin·Java 백엔드와 Android 앱에서도 단순 프롬프트 체인을 넘어 테스트·관측 가능한 에이전트 흐름을 구성하기 쉬워진다.",
+      "analysis": "그래프 구조가 복잡해질수록 상태 관리와 실패 복구 설계가 중요하다. 프레임워크가 안정적이어도 모델 출력의 비결정성은 남는다.",
+      "outlook": "6~24개월: 실제 운영 사례, 모델 간 호환성, 관측 도구와 배포 환경별 안정성을 지켜보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"
+        }
+      ]
+    },
+    {
+      "id": "asus-arc-pro-b65-super",
+      "category": "PC HARDWARE",
+      "headline": "ASUS, 32GB VRAM 인텔 Arc Pro B65 Super 출시",
+      "facts": "ASUS는 12월 9일 로컬 AI 작업을 겨냥한 UGen Intel Arc Pro B65 Super 32GB를 발표했다. 카드에는 ECC가 적용된 32GB GDDR6 메모리와 최대 225 TOPS(INT8) 연산 성능이 탑재됐다. 한 시스템에 최대 4장을 구성해 128GB VRAM으로 확장할 수 있다고 ASUS는 설명한다. ASUS 내부 테스트에서는 표준 B65보다 최대 14% 빠르다고 주장했으며, 가격과 실제 성능은 모델·워크로드별 검증이 필요하다.",
+      "whyItMatters": "고가의 최상위 GPU만이 아니라 상대적으로 다양한 워크스테이션 구성으로 대형 로컬 모델을 돌리려는 시장이 커지고 있다.",
+      "analysis": "32GB 메모리는 매력적이지만 소프트웨어 생태계, 멀티 GPU 분산, 전력·발열과 가격이 실사용 가치를 결정한다.",
+      "outlook": "6~24개월: 독립 LLM 벤치마크, llama.cpp·PyTorch 지원, 국내 판매가와 4-GPU 확장 안정성을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "ASUS Pressroom",
+          "url": "https://press.asus.com/news/press-releases/asus-ugen-intel-arc-pro-b65-super-32gb-local-ai-gpu-meta-title-58-chars/"
+        },
+        {
+          "name": "Intel",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+        }
+      ]
+    },
+    {
+      "id": "amd-comfyui-radeon-int8",
+      "category": "GPU & CREATIVE AI",
+      "headline": "AMD·ComfyUI, Radeon AI PRO 영상 생성 최대 84% 단축",
+      "facts": "AMD는 ComfyUI 개발자·커뮤니티와 Radeon AI PRO R9700의 INT8 생성 워크로드를 최적화했다고 12월 9일 공개했다. AMD 테스트에서 MiniMax H3 영상 생성은 5분 20초에서 2분 54초로 줄었다. 같은 32GB GPU로 ComfyUI 0.37.0과 0.44.2 구성을 비교했으며, 영상 최대 84%, 이미지 최대 66%, 음악 최대 54%의 속도 향상을 보고했다. 최대 수치는 특정 모델·설정과 ComfyKitchen Attention 옵션을 사용한 AMD 자체 테스트 결과다.",
+      "whyItMatters": "GPU 성능은 하드웨어뿐 아니라 프레임워크·커널 최적화로도 크게 달라질 수 있음을 보여준다.",
+      "analysis": "새 카드 구매 전에 기존 GPU에서 소프트웨어 업데이트만으로 얻을 수 있는 성능 개선을 확인할 가치가 있다.",
+      "outlook": "6~24개월: 다른 모델·운영체제에서의 재현, 기본 설정 성능, NVIDIA와의 가격 대비 생성 속도 비교가 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "AMD",
+          "url": "https://www.amd.com/en/blogs/2026/generative-ai-comfyui-84-faster-radeon-ai-pro-r9700.html"
+        }
+      ]
+    },
+    {
+      "id": "valorant-na-opens-2027",
+      "category": "VALORANT ESPORTS",
+      "headline": "VALORANT 북미, 2027년 파트너팀도 예선 치른다",
+      "facts": "Riot은 12월 10일 VCT Americas 진출 경로인 NA Opens 2027 세부 구조를 공개했다. 파트너팀도 컵스 진출권을 자동 보장받지 않고 경기로 자리를 따내야 한다. 여러 차례 오픈 예선과 플레이인·플레이오프·라스트 찬스 예선을 거쳐 각 VCT Americas Cup에 북미 팀 5곳이 진출한다. 비파트너 팀이 컵 또는 킥오프에 진출하면 대회당 10만 달러의 지원금을 받으며, 첫 예선 등록은 12월 17일 시작된다.",
+      "whyItMatters": "파트너십 중심의 폐쇄성을 낮추고 신생 팀이 상위 무대로 올라갈 제도적 경로를 넓힌다.",
+      "analysis": "진입 문턱은 낮아져도 장거리 이동·선수 유지·운영비 부담이 남아 있어 지원금이 실질적인 지속 가능성을 만들지가 중요하다.",
+      "outlook": "2027년 초 예선 참가 팀 수, 비파트너 팀의 컵 진출, 지역별 지원금 집행과 대회 일정 밀도를 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "VALORANT Esports",
+          "url": "https://valorantesports.com/en-US/news/introducing-na-opens-2027-your-path-to-vct-americas"
+        }
+      ]
+    },
+    {
+      "id": "epfl-compliant-robot-gripper",
+      "category": "ROBOTICS RESEARCH",
+      "headline": "로봇 집게에 ‘유연함’을 더하자 현실 작업 성공률 상승",
+      "facts": "EPFL 연구진은 12월 8일 Frontiers in Robotics and AI에 시뮬레이션에서 학습한 조작 정책을 실제 로봇에 옮길 때 기계적 유연성을 활용하는 연구를 발표했다. 정책은 단단한 물체를 가정한 시뮬레이션에서 학습하고, 실제 배치 단계에서 유연한 그리퍼를 적용하는 방식이다. 탁자 높이가 6mm 달라진 실험에서 물체를 들어 올리는 성공률은 36.7%에서 63.3%로 높아졌고 안전 정지 발생은 53.3%에서 16.7%로 줄었다. 연구진은 유연성이 기존 sim-to-real 기법을 보완한다고 설명했다.",
+      "whyItMatters": "로봇의 현실 적응 문제를 더 큰 모델이나 데이터만으로 해결하지 않고 물리적 설계로 줄이는 접근이다.",
+      "analysis": "실험은 특정 집기 작업과 조건에 한정된다. 다양한 물체·속도·하중에서 같은 이점이 유지되는지 확인해야 한다.",
+      "outlook": "6~24개월: 다양한 로봇 팔·그리퍼 재현, 작업 종류 확대, 내구성과 정밀도 간 절충을 주목하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Frontiers in Robotics and AI",
+          "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1942059/full"
+        }
+      ]
+    },
+    {
+      "id": "ibm-cuga-proactive-agents",
+      "category": "AI AGENTS",
+      "headline": "IBM CUGA, 프롬프트 없이 일정·웹훅으로 깨어난다",
+      "facts": "IBM Research는 12월 9일 오픈소스 에이전트 프레임워크 CUGA의 Events와 Channels 구성을 소개했다. 에이전트는 CRON 일정, 42개 내장 이벤트 트리거 또는 임의 웹훅, 도구 상태 폴링으로 실행을 시작할 수 있다. 예시 GitHub Watcher는 매일 오전 보고서를 Discord에 올리고, 새 이벤트는 웹훅으로 감지해 약 1분 안에 알리며 Slack·WhatsApp·Telegram도 지원한다. 데모는 읽기 전용이며, 이벤트가 없으면 모델 호출 없이 대기한다.",
+      "whyItMatters": "에이전트가 사람이 질문할 때만 반응하는 구조에서 시스템 이벤트를 감시하고 먼저 보고하는 구조로 바뀐다.",
+      "analysis": "항상 켜진 에이전트의 실용성은 모델보다 트리거 검증, 중복 실행 방지, 권한 격리와 감사 로그에 달려 있다.",
+      "outlook": "6~24개월: 여러 이벤트를 이어 붙이는 장기 워크플로, 승인 단계, 중복 실행 방지와 운영 비용을 살펴보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "IBM Research on Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+        }
+      ]
+    }
+  ]
+}
