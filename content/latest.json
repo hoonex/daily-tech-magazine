@@ -1,204 +1,244 @@
 {
-  "date": "2026-12-10",
-  "edition": 70,
+  "date": "2026-12-11",
+  "edition": 71,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "AI 경쟁의 다음 병목은 냉각·현장·안전",
-  "deckSubtitle": "삼성의 145억 달러 베팅부터 홍수 예측 AI와 VCT 개편까지",
+  "deckTitle": "AI 에이전트가 일터와 PC로 내려온다",
+  "deckSubtitle": "구글의 업무 에이전트·한국 출판권 거래·AI의 실제 자원 비용",
   "top3": [
-    "samsung-data-center-cooling-deal",
-    "nvidia-open-models-physical-ai",
-    "google-wmo-flood-forecasting"
+    "korean-publishers-ai-pubdata",
+    "google-gemini-business-agent",
+    "openai-ai-inference-footprint"
   ],
-  "dailyAnalysis": "오늘의 흐름은 AI 모델 자체의 성능 경쟁을 넘어 인프라와 현장 적용으로 확장된다. 삼성의 대형 냉각 기업 인수는 데이터센터의 열 관리가 전략 자산이 됐음을 보여주고, NVIDIA의 공개 모델과 Google의 홍수 예측 파일럿은 AI가 로봇·기후 문제에 투입되는 구체적 경로를 제시한다. 동시에 NVIDIA의 공시·수출통제 조사와 Microsoft의 안전 규제 제안은 기술 확산에 거버넌스가 함께 따라야 함을 드러낸다.",
-  "recap": "AI 경쟁은 칩을 넘어 냉각·현장 적용·안전으로 번진다.",
+  "dailyAnalysis": "오늘은 AI가 실제 업무를 수행하는 에이전트로 확장되는 동시에, 그 기반이 되는 데이터·저작권·전력·물 사용의 비용을 구체적으로 드러낸다. 한국 출판계의 공동 라이선스 플랫폼은 학습 데이터 거래를 제도화하려는 움직임이고, Google과 IBM의 에이전트 도구는 프롬프트 대기형에서 업무 흐름 상시 실행형으로의 전환을 보여준다. 로컬 AI GPU와 개발 프레임워크의 발전은 이런 기능이 클라우드 밖으로 퍼질 기반을 넓힌다.",
+  "recap": "AI는 일을 맡기 시작했고, 데이터와 전력의 값도 드러났다.",
   "cover": {
-    "stat": "AI 인프라의 확장",
-    "title": "AI의 다음 전쟁터는\n데이터센터와 현실 세계",
-    "subtitle": "삼성의 냉각 인수·NVIDIA의 로봇 모델·홍수 예측 AI"
+    "stat": "AGENT SHIFT",
+    "title": "AI가 답하는 시대에서\n일하는 시대로",
+    "subtitle": "구글 에이전트·한국 AI 저작권 거래·질의당 자원 비용"
   },
   "stories": [
     {
-      "id": "samsung-data-center-cooling-deal",
-      "category": "AI MARKET",
-      "headline": "삼성, 데이터센터 냉각 기업 145억 달러에 인수",
-      "facts": "Reuters에 따르면 삼성전자는 미국 냉각 시스템 기업 Modexus Solutions를 145억 달러에 인수하기로 합의했다. 한국 기업의 해외 인수로는 역대 최대 규모다. 이번 거래는 2025년 독일 FläktGroup 인수에 이어 데이터센터 냉각 사업을 북미와 유럽으로 넓히는 움직임이다. 거래는 주주 승인과 미국의 규제 심사를 거쳐 2027년 중반 완료될 것으로 예상된다.",
-      "whyItMatters": "AI 데이터센터의 전력뿐 아니라 열을 빼내는 냉각 설비가 핵심 공급망이 되고 있음을 보여준다.",
-      "analysis": "삼성은 메모리 경기 변동에 덜 의존하는 인프라 사업을 키우려는 것으로 보인다. 다만 높은 인수 배수와 데이터센터 투자 둔화 가능성은 부담이다.",
-      "outlook": "향후 6~24개월: 인수 승인, 냉각 사업 수주·마진, AI 데이터센터 투자 증가율과 전력·물 사용 규제를 확인해야 한다.",
+      "id": "korean-publishers-ai-pubdata",
+      "category": "AI & COPYRIGHT",
+      "headline": "한국 출판계, AI 학습용 책 거래 플랫폼 만든다",
+      "facts": "대한출판문화협회는 AI 기업에 도서를 라이선스하는 공동 플랫폼 ‘AI PubData’의 시범 서비스를 12월 14일 3만 종 이상으로 시작할 계획이라고 Reuters가 12월 10일 보도했다. 도서 가격은 정가의 약 30~50배를 기준으로 제시됐으며, 판매 전 저자 동의를 받도록 설계됐다. 300곳이 넘는 출판사가 양해각서에 참여했고 50곳은 계약을 맺었으며, 기술기업 6곳이 관심을 보인 것으로 전해졌다. 협회는 2028년 연간 거래액 600억 원을 목표로 한다.",
+      "whyItMatters": "AI 학습 데이터의 저작권 협상이 개별 출판사에서 공동 라이선스·표준 가격 체계로 이동할 수 있다.",
+      "analysis": "책을 대량 확보하는 방식에서 권리자와의 정식 거래가 경쟁력 요소가 될 수 있다. 다만 실제 거래량과 저자 동의 절차가 플랫폼의 신뢰를 결정한다.",
+      "outlook": "시범 서비스의 실제 계약 건수, 저자 동의율, AI 기업 참여 규모와 해외 라이선스 확장 여부를 6~24개월간 지켜볼 만하다.",
       "status": "confirmed",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/"
+          "url": "https://www.reuters.com/legal/litigation/worried-by-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-2026-12-10/"
         }
       ],
       "card": {
-        "stat": "$14.5B",
-        "headline": "삼성, AI 냉각에 역대급 베팅",
-        "what": "삼성전자가 미국 데이터센터 냉각 기업 Modexus를 145억 달러에 인수하기로 합의했다.",
-        "why": "AI 데이터센터는 연산칩만큼 냉각 설비도 중요해지고 있다.",
-        "next": "2027년 인수 승인과 냉각 사업 성장률·수익성을 보자.",
-        "hook": "AI의 열을 잡아라"
+        "stat": "3만 종+",
+        "headline": "한국 책, AI에 정식 판매된다",
+        "what": "출판계가 3만 종 이상으로 AI 학습용 도서 공동 라이선스 플랫폼을 12월 14일 시범 공개한다.",
+        "why": "AI 학습 데이터의 저작권 거래가 표준화될 수 있다.",
+        "next": "저자 동의율과 실제 계약, AI 기업 참여 규모가 관건이다.",
+        "hook": "AI 학습 데이터에도 가격표가"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Stack_of_books.jpg",
+        "credit": "Nipunbayas",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stack_of_books.jpg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
       }
     },
     {
-      "id": "nvidia-open-models-physical-ai",
-      "category": "AI & ROBOTICS",
-      "headline": "NVIDIA, 로봇·기후용 공개 AI 모델 전면에",
-      "facts": "NVIDIA는 NeurIPS 2026에서 에이전트, 로봇, 기후 연구를 위한 공개 모델과 도구를 소개했다. Alpamayo 2 Edge는 산업 차량과 로봇의 내비게이션을 겨냥한 20억 매개변수 비전·언어·행동 모델이며, GR00T 2는 휴머노이드의 다단계 조작 능력을 다룬다. STRATA는 Lawrence Berkeley·Pacific Northwest 국립연구소와 개발한 기후 모델로, 약 5km 해상도의 24시간 전 지구 대기 시뮬레이션을 기존 방식보다 약 50배 적은 에너지로 수행한다고 NVIDIA는 밝혔다. 관련 코드·가중치·데이터 일부가 공개됐다.",
-      "whyItMatters": "AI가 화면 속 챗봇에서 물리적 행동과 과학 시뮬레이션으로 이동하며, 공개 모델이 연구 진입 장벽을 낮출 수 있다.",
-      "analysis": "50배 에너지 절감은 특정 비교 조건에서의 발표 수치다. 실제 현장 성능은 독립 재현과 기존 물리 모델과의 결합 방식이 관건이다.",
-      "outlook": "6~24개월: 공개 체크포인트의 재현성, 로봇 작업 성공률, 기후 예측의 지역별 정확도와 에너지 사용량을 살펴볼 만하다.",
+      "id": "google-gemini-business-agent",
+      "category": "AI AGENTS",
+      "headline": "구글, 기업용 Gemini 에이전트 전 세계 확대",
+      "facts": "Google은 12월 9일 기업용 Gemini 에이전트의 글로벌 제공을 확대한다고 발표했다. 사용자는 단계별 지시 대신 목표를 주고, 에이전트는 Workspace와 연결된 기업 데이터·외부 서비스에서 조사·분석·코드·미디어 작업을 이어 수행할 수 있다. 반복 업무를 맡는 전문 에이전트 ‘Minis’도 미리보기로 공개됐으며, Databricks와 Snowflake 데이터를 자연어로 조회하는 기능도 소개됐다. Google은 일부 내부 평가에서 Knowledge Catalog 적용 시 답변 정확도와 지연 시간·토큰 사용량이 개선됐다고 주장했다.",
+      "whyItMatters": "챗봇이 문장 생성 도구에서 여러 앱과 데이터에 걸친 업무 실행 플랫폼으로 진화한다.",
+      "analysis": "핵심 경쟁력은 모델 점수보다 기업 권한을 정확히 지키면서 실제 업무를 끝내는지에 달릴 가능성이 크다.",
+      "outlook": "6~24개월: 외부 모델 선택 폭, Workspace 밖 연동, 권한 오류율, 업무 완료율과 과금 단위를 확인해야 한다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+          "name": "Google Blog",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        },
+        {
+          "name": "Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
         }
       ],
       "card": {
-        "stat": "약 50배 적은 에너지",
-        "headline": "AI가 로봇과 폭풍을 배운다",
-        "what": "NVIDIA가 휴머노이드 조작 모델과 5km급 기후 시뮬레이션 모델 등 공개 연구 도구를 선보였다.",
-        "why": "AI가 디지털 작업을 넘어 현실의 움직임과 과학 연구로 확장된다.",
-        "next": "공개 모델의 외부 재현성과 실제 로봇·기후 예측 성능을 확인하자.",
-        "hook": "AI가 현실 세계로"
+        "stat": "GLOBAL ROLLOUT",
+        "headline": "Gemini가 팀의 동료가 된다",
+        "what": "Google이 기업용 Gemini 에이전트와 반복 업무를 맡는 전문 에이전트 ‘Minis’를 전 세계로 확대한다.",
+        "why": "AI가 문서 작성에서 여러 앱을 넘나드는 업무 실행으로 이동한다.",
+        "next": "권한 관리·실제 완료율·외부 모델 연동을 보자.",
+        "hook": "목표만 말하면 팀 업무를 수행"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Google-gemini-icon.svg",
+        "credit": "Rolexsyntax",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
       }
     },
     {
-      "id": "google-wmo-flood-forecasting",
-      "category": "SCIENCE & CLIMATE AI",
-      "headline": "Google·WMO, 관측소 부족한 강도 AI로 예측",
-      "facts": "Google Research는 세계기상기구(WMO), 체코·나이지리아·우루과이·베트남의 수문 기관과 홍수 예측 파일럿 결과를 공개했다. 모델은 전 세계 약 1만5천 개 유역의 공개 관측 자료로 학습했고, 국가 기관이 제공한 279개 하천 관측소 기록을 이용해 운영 환경에서 평가됐다. 지역 관측 자료를 추가했을 때 중앙값 KGE가 0.57에서 0.73으로, NSE가 0.51에서 0.64로 개선됐다고 보고했다. Google은 자사 홍수 예보를 150개국, 약 20억 명 규모의 지역에 제공한다고 설명했다.",
-      "whyItMatters": "하천 관측소가 부족한 지역에서도 조기 경보를 보완할 수 있고, 현지 기관 데이터와 글로벌 모델의 결합 효과를 보여준다.",
-      "analysis": "AI 예보가 국가 공식 경보를 대체하는 것은 아니다. 댐 운영·돌발 홍수·실시간 관측 반영은 여전히 해결해야 할 과제다.",
-      "outlook": "향후 6~24개월: 더 많은 국가에서의 운영 평가, 실시간 관측 동화, 댐·저수지 반영과 경보 리드타임을 주목하자.",
+      "id": "openai-ai-inference-footprint",
+      "category": "AI & SUSTAINABILITY",
+      "headline": "OpenAI, ChatGPT·Codex 한 번의 질의 자원 사용량 공개",
+      "facts": "OpenAI는 12월 9일 2026년 7월 실제 요청과 데이터센터 기록을 바탕으로 ChatGPT·Codex 추론의 전력·물·배출량을 추산한 보고서를 공개했다. 중앙값 질의의 전력 사용량은 0.33Wh, 데이터센터 현장 물 사용량은 0.002mL로 추산됐다. 미국 전력 생산에 간접적으로 쓰인 물의 중앙값은 0.91mL, 관련 배출량 중앙값은 0.15g CO₂e였다. 표본은 전체 추론 용량의 4분의 1 이상을 포함하지만, 모델 훈련·칩 제조·데이터센터 건설은 수치에 포함되지 않는다.",
+      "whyItMatters": "AI의 환경 비용을 막연한 추정치가 아니라 실제 서비스 요청과 인프라 기록으로 비교할 출발점이 생겼다.",
+      "analysis": "회사 자체 연구이므로 독립 검증이 필요하고, 중앙값만 보면 긴 코딩·멀티모달 작업의 상위 사용량을 놓칠 수 있다.",
+      "outlook": "향후 6~24개월: 독립 연구의 재현, 평균·상위 10% 질의 비용, 모델 효율 개선과 전체 데이터센터 전력 수요를 함께 봐야 한다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Google Research",
-          "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        },
+        {
+          "name": "OpenAI Technical Report",
+          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
         }
       ],
       "card": {
-        "stat": "279개 관측소",
-        "headline": "관측소 없는 강도 AI가 읽는다",
-        "what": "Google과 WMO가 4개국에서 글로벌 홍수 예측 모델을 현지 기관 시스템과 함께 평가했다.",
-        "why": "관측망이 부족한 지역의 조기 경보 공백을 줄일 가능성이 있다.",
-        "next": "실시간 데이터·댐 반영과 더 많은 국가의 현장 검증이 관건이다.",
-        "hook": "강을 읽는 글로벌 AI"
+        "stat": "0.33 Wh",
+        "headline": "AI 질문 한 번의 전력은?",
+        "what": "OpenAI가 실제 ChatGPT·Codex 요청을 분석해 중앙값 질의 전력을 0.33Wh로 추산했다.",
+        "why": "AI 환경 비용 논쟁을 측정 가능한 데이터로 바꾼다.",
+        "next": "독립 재현과 긴 작업·훈련까지 포함한 전체 비용이 관건이다.",
+        "hook": "AI 한 번의 질문, 얼마나 쓸까?"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/OpenAI_logo_2025_%28wordmark%29.svg",
+        "credit": "OpenAI",
+        "license": "Public Domain (PD-textlogo)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
       }
     },
     {
-      "id": "nvidia-governance-export-scrutiny",
-      "category": "AI INDUSTRY",
-      "headline": "NVIDIA, 중국 칩 유출 의혹 속 공시 통제 조사",
-      "facts": "Reuters는 NVIDIA가 내부 회계·공시 통제의 약점을 공개한 뒤 연장 기한 내 분기 보고서를 SEC에 제출했다고 보도했다. 회사는 특정 고객을 통한 첨단 AI 칩의 중국 우회 이전 가능성과 관련 공시를 검토하고 있다. 싱가포르 클라우드 업체 Megaspeed는 미국과 싱가포르 당국의 조사를 받고 있으며, 해당 업체는 사업이 합법적이었다고 밝혔다. NVIDIA 경영진은 우회 이전을 인지하지 못했다고 말했고, 의혹과 조사 결과는 아직 확정되지 않았다.",
-      "whyItMatters": "AI 반도체 시장은 성능·수요뿐 아니라 고객 실사, 수출 통제, 기업 지배구조 리스크에도 크게 좌우된다.",
-      "analysis": "현재 단계에서 불법 이전이 입증된 것으로 받아들이면 안 된다. 조사 결과와 내부통제 개선의 실효성을 구분해 볼 필요가 있다.",
-      "outlook": "향후 6~24개월: SEC 공시, 의회·당국 조사 결과, 고객 추적 체계와 수출 허가 정책 변화를 확인해야 한다.",
-      "status": "unconfirmed",
+      "id": "anthropic-cryptanalysis-safeguards",
+      "category": "AI SECURITY",
+      "headline": "Anthropic, Claude의 암호 해독 연구 사용 제한",
+      "facts": "Anthropic은 12월 8일 Claude 사용 정책을 바꿔 널리 쓰이는 암호를 깨는 새롭거나 개선된 방법 개발, 또는 그 보안에 의존하는 수학 문제 해결에 모델을 쓰는 것을 금지했다. 회사는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 관련 보호장치를 적용했다고 밝혔다. Anthropic은 Opus 세션 중 영향을 받는 비율이 0.006% 미만일 것으로 추산했다. 암호화 코드의 일반적인 취약점 수정 등은 허용하지만, 암호학·수론 연구를 오탐할 가능성도 인정했다.",
+      "whyItMatters": "AI 모델의 수학·보안 능력이 커지면서 연구 지원과 악용 방지의 경계가 제품 정책에 직접 반영되기 시작했다.",
+      "analysis": "정책만으로 위험을 통제할 수 있는지, 정당한 보안 연구를 과도하게 막지 않는지가 쟁점이다.",
+      "outlook": "6~24개월: 오탐률, 보안 연구자 접근 절차, 다른 모델사의 유사 정책과 암호 전환 권고를 관찰하자.",
+      "status": "confirmed",
       "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-break-encryption-5074418"
         }
       ]
     },
     {
-      "id": "medgemma-2-on-device-health-ai",
-      "category": "AI & MOBILE",
-      "headline": "MedGemma 2, 스마트폰에서도 의료 AI 실행 겨냥",
-      "facts": "Google은 MedGemma 2를 공개하고 E4B 모델의 온디바이스 실행 지원을 Google AI Edge에 추가했다. Google 설명에 따르면 4비트·8비트 양자화 환경에서 활성 메모리 약 4~5GB로 동작할 수 있다. 총 시스템 메모리 12GB 이상인 스마트폰·노트북 또는 전용 GPU 8GB 이상 환경을 대상으로 제시했다. 의료 영상·텍스트를 활용한 개발자용 모델이며, 임상 진단을 독립적으로 대체하는 제품으로 발표된 것은 아니다.",
-      "whyItMatters": "민감한 의료 데이터를 기기 안에서 처리하거나 연결이 불안정한 환경에서 의료 AI 앱을 만들 가능성이 커진다.",
-      "analysis": "메모리 요구량은 실행 조건에 따라 달라지고, 의료 현장 배포에는 별도의 임상 검증과 규제 준수가 필요하다.",
-      "outlook": "6~24개월: 실제 기기별 속도·발열·정확도, 병원 파일럿, 의료기기 규제 경로를 확인하자.",
+      "id": "google-adk-kotlin-20",
+      "category": "DEVELOPER TOOLS",
+      "headline": "Google ADK Kotlin 2.0, 에이전트 워크플로를 그래프로",
+      "facts": "Google은 12월 9일 JVM 개발자를 위한 Agent Development Kit(ADK) for Kotlin 2.0을 공개했다. 핵심은 Kotlin DSL로 에이전트·함수·도구를 그래프 형태로 연결하는 워크플로 기능이다. 병렬 단계, 라우팅, 재시도, 사람 검토를 위한 일시 중단 등 결정론적 제어를 지원한다고 Google은 설명했다. 라이브 스트리밍, 모델 지원 확대, 환경과 OpenTelemetry 추적도 추가됐다.",
+      "whyItMatters": "Kotlin·Java 백엔드와 Android 앱에서도 단순 프롬프트 체인을 넘어 테스트·관측 가능한 에이전트 흐름을 구성하기 쉬워진다.",
+      "analysis": "그래프 구조가 복잡해질수록 상태 관리와 실패 복구 설계가 중요하다. 프레임워크가 안정적이어도 모델 출력의 비결정성은 남는다.",
+      "outlook": "6~24개월: 실제 운영 사례, 모델 간 호환성, 관측 도구와 배포 환경별 안정성을 지켜보자.",
       "status": "confirmed",
       "sources": [
         {
           "name": "Google Developers Blog",
-          "url": "https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/"
+          "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"
         }
       ]
     },
     {
-      "id": "chrome-devtools-mcp-agent-debugging",
-      "category": "DEVELOPER TOOLS",
-      "headline": "Chrome DevTools MCP, 에이전트 디버깅 기능 강화",
-      "facts": "Chrome for Developers는 12월 DevTools 업데이트에서 Chrome DevTools MCP의 기능을 소개했다. 최근 버전에는 로그포인트, 가상 WebAuthn 인증기, 설정 자동 재로딩, 오프라인 힙 스냅샷 분석, 병렬 도구 실행이 포함됐다. AI 지원 기능은 Lighthouse의 여러 카테고리 감사와 에이전트 브라우징 감사를 실행하고 실패 항목을 구조화해 보여준다. 개발 에이전트가 브라우저 상태와 성능 문제를 더 직접적으로 조사할 수 있도록 하는 방향이다.",
-      "whyItMatters": "코딩 에이전트가 코드 작성뿐 아니라 실제 브라우저에서 재현·검증·디버깅하는 루프에 가까워진다.",
-      "analysis": "도구가 많아져도 잘못된 페이지 상태나 테스트 데이터에 기반한 진단은 가능하다. 사람의 검토와 재현 가능한 테스트가 여전히 필요하다.",
-      "outlook": "6~24개월: Codex·Claude Code·OpenCode 같은 에이전트와의 연동, MCP 도구 안정성, 실제 수정 성공률이 관전 포인트다.",
+      "id": "asus-arc-pro-b65-super",
+      "category": "PC HARDWARE",
+      "headline": "ASUS, 32GB VRAM 인텔 Arc Pro B65 Super 출시",
+      "facts": "ASUS는 12월 9일 로컬 AI 작업을 겨냥한 UGen Intel Arc Pro B65 Super 32GB를 발표했다. 카드에는 ECC가 적용된 32GB GDDR6 메모리와 최대 225 TOPS(INT8) 연산 성능이 탑재됐다. 한 시스템에 최대 4장을 구성해 128GB VRAM으로 확장할 수 있다고 ASUS는 설명한다. ASUS 내부 테스트에서는 표준 B65보다 최대 14% 빠르다고 주장했으며, 가격과 실제 성능은 모델·워크로드별 검증이 필요하다.",
+      "whyItMatters": "고가의 최상위 GPU만이 아니라 상대적으로 다양한 워크스테이션 구성으로 대형 로컬 모델을 돌리려는 시장이 커지고 있다.",
+      "analysis": "32GB 메모리는 매력적이지만 소프트웨어 생태계, 멀티 GPU 분산, 전력·발열과 가격이 실사용 가치를 결정한다.",
+      "outlook": "6~24개월: 독립 LLM 벤치마크, llama.cpp·PyTorch 지원, 국내 판매가와 4-GPU 확장 안정성을 확인하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Chrome for Developers",
-          "url": "https://developer.chrome.com/blog/new-in-devtools-december-2026"
+          "name": "ASUS Pressroom",
+          "url": "https://press.asus.com/news/press-releases/asus-ugen-intel-arc-pro-b65-super-32gb-local-ai-gpu-meta-title-58-chars/"
+        },
+        {
+          "name": "Intel",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
         }
       ]
     },
     {
-      "id": "vct-2027-open-tournament-format",
-      "category": "VALORANT",
-      "headline": "VCT 2027, 리그 중심에서 공개 토너먼트 중심으로",
-      "facts": "Riot은 2027 VCT의 전체 대회 구조를 공개했다. 시즌은 공개 예선, 오픈 플레이-인·플레이오프, 킥오프, 컵스, 마스터스, 챔피언스로 이어지는 토너먼트 중심 체계로 운영된다. 각 권역 킥오프는 파트너팀 8개와 공개 예선 통과팀 4개 등 12개 팀으로 구성되고, 상위 3개 팀이 마스터스 서울에 진출한다. 공개 팀이 마스터스에 진출하면 20만 달러의 일회성 지원금을 받는다고 Riot은 밝혔다.",
-      "whyItMatters": "파트너팀 외 팀에도 국제 무대로 향하는 경로와 재정 인센티브가 생겨 경쟁 생태계가 달라질 수 있다.",
-      "analysis": "진입 경로 확대가 곧 공정한 기회 보장을 뜻하지는 않는다. 지역별 예선 일정·운영비·팀 지원의 차이가 실제 접근성을 좌우한다.",
-      "outlook": "6~24개월: 공개 예선 참가 규모, 비파트너 팀의 국제 대회 진출, 상금·지원금이 팀 운영 지속성에 미치는 영향을 보자.",
+      "id": "amd-comfyui-radeon-int8",
+      "category": "GPU & CREATIVE AI",
+      "headline": "AMD·ComfyUI, Radeon AI PRO 영상 생성 최대 84% 단축",
+      "facts": "AMD는 ComfyUI 개발자·커뮤니티와 Radeon AI PRO R9700의 INT8 생성 워크로드를 최적화했다고 12월 9일 공개했다. AMD 테스트에서 MiniMax H3 영상 생성은 5분 20초에서 2분 54초로 줄었다. 같은 32GB GPU로 ComfyUI 0.37.0과 0.44.2 구성을 비교했으며, 영상 최대 84%, 이미지 최대 66%, 음악 최대 54%의 속도 향상을 보고했다. 최대 수치는 특정 모델·설정과 ComfyKitchen Attention 옵션을 사용한 AMD 자체 테스트 결과다.",
+      "whyItMatters": "GPU 성능은 하드웨어뿐 아니라 프레임워크·커널 최적화로도 크게 달라질 수 있음을 보여준다.",
+      "analysis": "새 카드 구매 전에 기존 GPU에서 소프트웨어 업데이트만으로 얻을 수 있는 성능 개선을 확인할 가치가 있다.",
+      "outlook": "6~24개월: 다른 모델·운영체제에서의 재현, 기본 설정 성능, NVIDIA와의 가격 대비 생성 속도 비교가 관전 포인트다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "VALORANT Esports (한국어)",
-          "url": "https://valorantesports.com/ko-KR/news/the-full-2027-vct-season-format"
+          "name": "AMD",
+          "url": "https://www.amd.com/en/blogs/2026/generative-ai-comfyui-84-faster-radeon-ai-pro-r9700.html"
         }
       ]
     },
     {
-      "id": "cellgemma-cancer-research-model",
-      "category": "AI SCIENCE",
-      "headline": "CellGemma, 암세포 치료 반응 예측을 연구실에서 검증",
-      "facts": "Google DeepMind는 인간 세포가 후보 치료법에 어떻게 반응하는지 예측하는 공개 모델 CellGemma를 소개했다. 연구진은 모델로 수천 개 약물·유전자 표적을 가상 선별하고 유망한 치료 전략을 우선순위화할 수 있다고 설명했다. 학계 파트너와의 연구에서 기존 CAR T 면역치료에 저항성을 보이던 종양 세포를 치료에 더 민감하게 만드는 후보 약물을 찾았으며, 해당 예측은 실험실에서 검증됐다고 밝혔다. 이는 초기 연구 결과이지 환자 대상 치료 효과가 입증됐다는 뜻은 아니다.",
-      "whyItMatters": "AI가 생물학적 반응을 예측하는 데서 멈추지 않고 실험 후보를 좁혀 실제 연구 속도를 높일 수 있다.",
-      "analysis": "세포·실험 조건에서 확인된 결과가 동물·임상 단계에서도 재현될지는 별개의 문제다.",
-      "outlook": "6~24개월: 독립 연구실 재현, 공개 모델의 활용성, 후속 전임상 연구와 임상 진입 여부를 지켜보자.",
+      "id": "valorant-na-opens-2027",
+      "category": "VALORANT ESPORTS",
+      "headline": "VALORANT 북미, 2027년 파트너팀도 예선 치른다",
+      "facts": "Riot은 12월 10일 VCT Americas 진출 경로인 NA Opens 2027 세부 구조를 공개했다. 파트너팀도 컵스 진출권을 자동 보장받지 않고 경기로 자리를 따내야 한다. 여러 차례 오픈 예선과 플레이인·플레이오프·라스트 찬스 예선을 거쳐 각 VCT Americas Cup에 북미 팀 5곳이 진출한다. 비파트너 팀이 컵 또는 킥오프에 진출하면 대회당 10만 달러의 지원금을 받으며, 첫 예선 등록은 12월 17일 시작된다.",
+      "whyItMatters": "파트너십 중심의 폐쇄성을 낮추고 신생 팀이 상위 무대로 올라갈 제도적 경로를 넓힌다.",
+      "analysis": "진입 문턱은 낮아져도 장거리 이동·선수 유지·운영비 부담이 남아 있어 지원금이 실질적인 지속 가능성을 만들지가 중요하다.",
+      "outlook": "2027년 초 예선 참가 팀 수, 비파트너 팀의 컵 진출, 지역별 지원금 집행과 대회 일정 밀도를 확인하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Google DeepMind",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          "name": "VALORANT Esports",
+          "url": "https://valorantesports.com/en-US/news/introducing-na-opens-2027-your-path-to-vct-americas"
         }
       ]
     },
     {
-      "id": "perplexity-computer-local-agent",
+      "id": "epfl-compliant-robot-gripper",
+      "category": "ROBOTICS RESEARCH",
+      "headline": "로봇 집게에 ‘유연함’을 더하자 현실 작업 성공률 상승",
+      "facts": "EPFL 연구진은 12월 8일 Frontiers in Robotics and AI에 시뮬레이션에서 학습한 조작 정책을 실제 로봇에 옮길 때 기계적 유연성을 활용하는 연구를 발표했다. 정책은 단단한 물체를 가정한 시뮬레이션에서 학습하고, 실제 배치 단계에서 유연한 그리퍼를 적용하는 방식이다. 탁자 높이가 6mm 달라진 실험에서 물체를 들어 올리는 성공률은 36.7%에서 63.3%로 높아졌고 안전 정지 발생은 53.3%에서 16.7%로 줄었다. 연구진은 유연성이 기존 sim-to-real 기법을 보완한다고 설명했다.",
+      "whyItMatters": "로봇의 현실 적응 문제를 더 큰 모델이나 데이터만으로 해결하지 않고 물리적 설계로 줄이는 접근이다.",
+      "analysis": "실험은 특정 집기 작업과 조건에 한정된다. 다양한 물체·속도·하중에서 같은 이점이 유지되는지 확인해야 한다.",
+      "outlook": "6~24개월: 다양한 로봇 팔·그리퍼 재현, 작업 종류 확대, 내구성과 정밀도 간 절충을 주목하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Frontiers in Robotics and AI",
+          "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1942059/full"
+        }
+      ]
+    },
+    {
+      "id": "ibm-cuga-proactive-agents",
       "category": "AI AGENTS",
-      "headline": "Perplexity Computer, 클라우드에서 로컬 PC까지 확장",
-      "facts": "NVIDIA는 12월 8일 Perplexity Computer가 자사 가속 컴퓨팅과 Nemotron 공개 모델을 활용한다고 발표했다. 에이전트는 클라우드 NVIDIA GPU뿐 아니라 DGX Spark, RTX Spark PC, RTX GPU가 장착된 로컬 머신에서도 실행될 수 있다고 설명했다. NVIDIA 내부에서는 지식 검색, 조사, 운영 자동화 등에 이 플랫폼을 활용하고 있으며, 전사 공개 후 4일 동안 수천 명이 가입했다고 밝혔다. 가입 수와 생산성 효과는 NVIDIA가 공개한 내부 사례 수치다.",
-      "whyItMatters": "에이전트가 클라우드 서비스에만 머물지 않고 개인·기업의 로컬 컴퓨터로 내려오는 흐름을 보여준다.",
-      "analysis": "로컬 실행은 데이터 통제와 지연 시간 측면에서 장점이 있지만, 모델 크기·GPU 메모리·권한 관리가 실제 사용성을 제한한다.",
-      "outlook": "6~24개월: 지원 하드웨어 확대, 오프라인 처리 범위, 기업 내부 데이터 보안과 작업 성공률을 확인해야 한다.",
+      "headline": "IBM CUGA, 프롬프트 없이 일정·웹훅으로 깨어난다",
+      "facts": "IBM Research는 12월 9일 오픈소스 에이전트 프레임워크 CUGA의 Events와 Channels 구성을 소개했다. 에이전트는 CRON 일정, 42개 내장 이벤트 트리거 또는 임의 웹훅, 도구 상태 폴링으로 실행을 시작할 수 있다. 예시 GitHub Watcher는 매일 오전 보고서를 Discord에 올리고, 새 이벤트는 웹훅으로 감지해 약 1분 안에 알리며 Slack·WhatsApp·Telegram도 지원한다. 데모는 읽기 전용이며, 이벤트가 없으면 모델 호출 없이 대기한다.",
+      "whyItMatters": "에이전트가 사람이 질문할 때만 반응하는 구조에서 시스템 이벤트를 감시하고 먼저 보고하는 구조로 바뀐다.",
+      "analysis": "항상 켜진 에이전트의 실용성은 모델보다 트리거 검증, 중복 실행 방지, 권한 격리와 감사 로그에 달려 있다.",
+      "outlook": "6~24개월: 여러 이벤트를 이어 붙이는 장기 워크플로, 승인 단계, 중복 실행 방지와 운영 비용을 살펴보자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
-        }
-      ]
-    },
-    {
-      "id": "microsoft-frontier-ai-safety-proposal",
-      "category": "AI POLICY",
-      "headline": "Microsoft, 프런티어 AI 정부 평가·안전 규제 제안",
-      "facts": "Microsoft 사장 Brad Smith는 AI 안전 백서와 함께 5개 정책 제안을 공개했다. 위험한 AI 역량의 법적 제한, 프런티어 모델에 대한 정부 평가, 클라우드 사업자의 고객 확인, AI 사고 대응 역량, 국제 협력을 제안했다. 특히 AI 에이전트에 개별 신원과 명시적 권한을 부여하고, 모델 바깥의 시스템이 데이터·도구 접근과 중대한 행동을 통제해야 한다고 주장했다. 이는 기업의 정책 제안이며 법률이나 정부가 채택한 규칙은 아니다.",
-      "whyItMatters": "에이전트가 실제 계정·도구·시스템에 접근할수록 안전은 모델 성능보다 권한 분리와 외부 통제에 달려 있다.",
-      "analysis": "플랫폼 사업자의 고객 확인 의무는 악용 억제에 도움을 줄 수 있지만 개인정보·오픈 모델 접근성·중소기업 부담을 함께 따져야 한다.",
-      "outlook": "6~24개월: 2027년 미국 의회 논의, 국제 공통 평가 기준, 클라우드 KYC와 에이전트 권한 표준이 실제 정책으로 이어지는지 보자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Microsoft Official Blog",
-          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+          "name": "IBM Research on Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
         }
       ]
     }
