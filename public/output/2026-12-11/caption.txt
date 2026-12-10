@@ -1,0 +1,41 @@
+[2026-12-11] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 한국 책, AI에 정식 판매된다
+무슨 일? 출판계가 3만 종 이상으로 AI 학습용 도서 공동 라이선스 플랫폼을 12월 14일 시범 공개한다.
+왜 중요? AI 학습 데이터의 저작권 거래가 표준화될 수 있다.
+다음엔? 저자 동의율과 실제 계약, AI 기업 참여 규모가 관건이다.
+
+2. Gemini가 팀의 동료가 된다
+무슨 일? Google이 기업용 Gemini 에이전트와 반복 업무를 맡는 전문 에이전트 ‘Minis’를 전 세계로 확대한다.
+왜 중요? AI가 문서 작성에서 여러 앱을 넘나드는 업무 실행으로 이동한다.
+다음엔? 권한 관리·실제 완료율·외부 모델 연동을 보자.
+
+3. AI 질문 한 번의 전력은?
+무슨 일? OpenAI가 실제 ChatGPT·Codex 요청을 분석해 중앙값 질의 전력을 0.33Wh로 추산했다.
+왜 중요? AI 환경 비용 논쟁을 측정 가능한 데이터로 바꾼다.
+다음엔? 독립 재현과 긴 작업·훈련까지 포함한 전체 비용이 관건이다.
+
+오늘 한 줄: AI는 일을 맡기 시작했고, 데이터와 전력의 값도 드러났다.
+
+출처
+- Reuters: https://www.reuters.com/legal/litigation/worried-by-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-2026-12-10/
+- Google Blog: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+- Google Cloud Blog: https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent
+- OpenAI: https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+- OpenAI Technical Report: https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf
+- Anthropic: https://claude.com/changelog/cyber-safeguards-cryptanalysis
+- Reuters: https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-break-encryption-5074418
+- Google Developers Blog: https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/
+- ASUS Pressroom: https://press.asus.com/news/press-releases/asus-ugen-intel-arc-pro-b65-super-32gb-local-ai-gpu-meta-title-58-chars/
+- Intel: https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html
+- AMD: https://www.amd.com/en/blogs/2026/generative-ai-comfyui-84-faster-radeon-ai-pro-r9700.html
+- VALORANT Esports: https://valorantesports.com/en-US/news/introducing-na-opens-2027-your-path-to-vct-americas
+- Frontiers in Robotics and AI: https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1942059/full
+- IBM Research on Hugging Face: https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+
+이미지 출처
+- Slide 1/2: Nipunbayas · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Stack_of_books.jpg · cropped and darkened
+- Slide 2/3: Rolexsyntax · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg · cropped and darkened
+- Slide 3/4: OpenAI · Public Domain (PD-textlogo) · https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
