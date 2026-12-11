@@ -1,0 +1,33 @@
+[2026-12-12] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. AI가 AI를 키우는 속도
+무슨 일? Anthropic이 AI 연구 자동화 위험을 ‘낮음’에서 ‘불확실’로 올렸다.
+왜 중요? 모델 성능뿐 아니라 개발 과정의 통제 가능성이 핵심 변수가 된다.
+다음엔? 2027년 차세대 모델 훈련과 독립 안전성 평가를 주목.
+
+2. AI 칩 주문이 공급을 앞섰다
+무슨 일? Broadcom이 2027 회계연도 AI 반도체 매출 전망을 1,250억 달러로 높였다.
+왜 중요? 맞춤형 AI 칩이 GPU 중심 시장의 강력한 대안으로 커진다.
+다음엔? 2027년 4개 고객사 XPU 대량 출하와 공급 병목을 확인.
+
+3. AI가 세포의 대화 지도를 그린다
+무슨 일? AlphaFold Kinome이 6종 생물의 키나아제 신호 예측 1억 5천만 건 이상을 공개했다.
+왜 중요? 암 등 질병의 세포 신호 경로를 연구할 새로운 출발점이다.
+다음엔? 예측이 실험과 신약 표적 발굴로 이어지는지 확인.
+
+오늘 한 줄: AI의 다음 경쟁은 더 큰 모델보다 통제력과 기반에서 갈린다.
+
+출처
+- Reuters: https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/
+- Reuters: https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/
+- Google DeepMind: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- Proton: https://proton.me/ko/blog/lumo-code-api
+- GitHub Security Advisories: https://github.com/modelcontextprotocol/servers/security/advisories/
+- Reuters: https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/
+- Gematsu: https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced
+- VALORANT 공식 뉴스: https://playvalorant.com/en-us/news/
+- Reuters: https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-considers-chip-back-end-processing-facility-malaysia-2026-12-10/
+- Northwestern University: https://news.northwestern.edu/stories/2026/12/walking-biohybrid-robots-combine-embedded-electronics-with-organic-muscles
+- Neuralink: https://neuralink.com/updates/
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
