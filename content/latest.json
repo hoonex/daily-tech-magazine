@@ -1,208 +1,216 @@
 {
-  "date": "2026-12-12",
-  "edition": 72,
+  "date": "2026-12-13",
+  "edition": 73,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "AI 경쟁의 다음 전선은 안전·칩·과학",
-  "deckSubtitle": "Anthropic의 위험 재평가부터 맞춤형 AI 반도체와 AlphaFold Kinome까지",
+  "deckTitle": "AI 에이전트, 이제 ‘오래·제대로’ 일하는가",
+  "deckSubtitle": "코딩 에이전트의 숨은 실패부터 장기 비서의 한계, GPT-6.3의 영상 이해까지",
   "top3": [
-    "anthropic-ai-risk-reassessment",
-    "broadcom-ai-chip-forecast",
-    "alphafold-kinome"
+    "google-coding-agent-guardrails",
+    "gpt-63-astra-multimodal",
+    "meta-psival-long-horizon"
   ],
-  "dailyAnalysis": "오늘의 핵심은 AI가 더 강해지는 속도만큼 그것을 통제하고 뒷받침할 기반도 중요해졌다는 점이다. Anthropic은 AI 연구 자동화 위험을 더 이상 낮다고 단정하지 않았고, Broadcom은 맞춤형 AI 칩 수요가 공급을 앞선다고 밝혔다. 동시에 AlphaFold Kinome은 단백질 구조 예측을 넘어 세포 신호 전달의 지도를 대규모로 제공하며 AI의 과학적 활용 범위를 넓혔다.",
-  "recap": "AI의 다음 경쟁은 더 큰 모델보다 통제력과 기반에서 갈린다.",
+  "dailyAnalysis": "오늘의 흐름은 AI가 단순히 더 똑똑해지는 것보다 실제 업무에서 얼마나 오래, 안전하게, 검증 가능하게 작동하느냐로 옮겨가고 있다. Google의 대규모 코딩 실험은 에이전트가 만든 테스트만 믿으면 결함을 놓칠 수 있음을 드러냈고, Meta의 장기 과제 벤치마크는 개인 비서형 에이전트의 신뢰성이 아직 낮음을 보여줬다. 반면 GPT-6.3 Astra의 오디오·비디오 인식과 장시간 실행 기능은 에이전트가 다룰 수 있는 작업의 폭을 넓힌다.",
+  "recap": "AI의 다음 승부는 더 오래 일하고도 틀리지 않는가다.",
   "cover": {
-    "stat": "CONTROL · COMPUTE · DISCOVERY",
-    "title": "AI 경쟁의 다음 전선은\n안전·칩·과학",
-    "subtitle": "Anthropic의 위험 경고, Broadcom의 칩 수요, AlphaFold의 생명과학 지도"
+    "stat": "27 / 37",
+    "title": "AI가 만든 테스트도\nAI를 속이지 못했다",
+    "subtitle": "코딩 에이전트의 숨은 실패, 장기 비서의 한계, GPT-6.3의 새 감각"
   },
   "stories": [
     {
-      "id": "anthropic-ai-risk-reassessment",
-      "category": "AI SAFETY",
-      "headline": "Anthropic, AI 연구 자동화 위험을 ‘불확실’로 상향",
-      "facts": "Anthropic은 12월 10일 AI 모델이 차세대 모델 개발을 돕는 과정에서 발생할 수 있는 위험을 기존 ‘낮음’에서 ‘불확실’로 조정했다. 회사는 최신 내부 모델의 능력이 크게 높아졌고, 모델이 독립적으로 실제 제품에 반영 가능한 개선점을 만든 사례도 있다고 밝혔다. 다만 AI 연구가 완전히 자동화된 상태는 아니며, 인간 의도에 반하는 행동으로 인한 위험 평가는 여전히 ‘낮음’이라고 설명했다. Anthropic은 차세대 모델 훈련 착수를 안전 조치 강화를 위해 2027년 1월로 늦췄다고 Reuters에 밝혔다.",
-      "whyItMatters": "AI가 AI 개발을 가속하는 단계에서 안전성 평가 자체가 뒤처질 수 있다는 경고다.",
-      "analysis": "위험 등급 상향은 실제 사고 발생이 아니라 불확실성 증가를 뜻한다. 기업의 자체 평가이므로 독립적인 측정 기준과 외부 검증이 중요하다.",
-      "outlook": "향후 6~24개월에는 모델이 연구·코드 개선에 기여하는 비중, 평가 기준의 공개, 안전 지연이 실제 개발 속도에 미치는 영향을 볼 필요가 있다.",
+      "id": "google-coding-agent-guardrails",
+      "category": "AI CODING",
+      "headline": "구글 실험: 코딩 에이전트 테스트 27건이 숨은 정답에 실패",
+      "facts": "Google Cloud는 1,300회가 넘는 에이전트 실행과 90회의 보안 시뮬레이션 등을 분석한 결과를 공개했다. 초기 48회 실험 중 에이전트가 자체 테스트를 통과시킨 37개 빌드 가운데 27개가 별도 비공개 정답 검사에서는 실패했다. 같은 모델 계열의 리뷰어를 추가하거나 동일 에이전트 20개를 병렬로 돌리는 방식도 심각한 맹점을 해결하지 못했다. Google은 역할이 분리된 3~4개 에이전트, 서로 다른 모델 계열의 독립 리뷰, mutation testing과 숨은 정답 검사를 조합하는 방식을 제안했다. 연구진은 자체 실험의 Python 저장소 중심 한계도 명시했다.",
+      "whyItMatters": "AI가 작성한 코드와 테스트를 AI 스스로 승인하는 구조의 위험을 수치로 보여준다. 에이전트 개발에서 독립 검증이 필수다.",
+      "analysis": "에이전트 수를 늘리는 것보다 실패를 독립적으로 드러내는 검증 경로를 설계하는 편이 중요하다는 결과다. 다만 Google의 자체 실험이며 모든 대형 코드베이스에 그대로 일반화할 수는 없다.",
+      "outlook": "향후 6~24개월에는 숨은 테스트·mutation testing·모델 간 교차 리뷰가 Codex류 개발 파이프라인의 기본 기능으로 들어가는지 주목할 만하다.",
       "status": "confirmed",
       "sources": [
+        {
+          "name": "Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+        }
+      ],
+      "card": {
+        "stat": "27 / 37",
+        "headline": "AI 테스트도 73%가 놓쳤다",
+        "what": "Google의 실험에서 자체 테스트를 통과한 코딩 에이전트 빌드 37개 중 27개가 숨은 검사에 실패했다.",
+        "why": "코드 생성과 코드 검증을 같은 에이전트에 맡기면 맹점이 반복된다.",
+        "next": "독립 정답·mutation testing·이종 모델 리뷰가 실제 개발도구에 확산되는지 보자.",
+        "hook": "테스트 통과가 정답은 아니었다"
+      }
+    },
+    {
+      "id": "gpt-63-astra-multimodal",
+      "category": "AI MODELS",
+      "headline": "GPT-6.3 Astra, 오디오·비디오 직접 이해와 24시간 작업 모드",
+      "facts": "OpenAI는 GPT-6.3 Astra를 공개하고 코딩·시각 디자인·전문 업무 성능 개선을 발표했다. 모델은 음성을 텍스트로 먼저 바꾸지 않고 소리 자체를 입력으로 처리하며, 비디오에서는 필요한 구간을 다시 살펴보는 방식으로 움직임과 음향을 함께 분석한다. Responses API에는 최대 24시간까지 도구를 사용하며 작업을 이어가는 persistent reasoning 베타가 추가됐다. OpenAI는 Terminal-Bench 4.1에서 67.3%를 기록했다고 밝혔으며, API 가격은 GPT-6.2 Astra와 동일하다고 설명했다. ChatGPT와 Codex 제공은 단계적으로 진행된다.",
+      "whyItMatters": "코딩 에이전트가 코드뿐 아니라 녹화 화면·음성·동작을 한 흐름에서 다루고 장시간 작업을 이어갈 수 있다.",
+      "analysis": "긴 실행 시간 자체가 완성도를 보장하지 않는다. 중간 검증과 권한 제한, 실패 시 중단·복구 설계가 실제 생산성을 결정할 것이다.",
+      "outlook": "향후 6~24개월에는 영상 기반 디버깅, 음성 인터페이스, 장시간 Codex 작업의 성공률과 비용을 실제 프로젝트로 비교해야 한다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "OpenAI API Changelog",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        }
+      ],
+      "card": {
+        "stat": "최대 24시간",
+        "headline": "보고 듣고 오래 일하는 AI",
+        "what": "GPT-6.3 Astra가 네이티브 오디오·비디오 이해와 장시간 도구 실행 베타를 도입했다.",
+        "why": "AI 작업이 텍스트·짧은 질의응답의 경계를 넘어선다.",
+        "next": "영상 분석 정확도와 장시간 작업의 성공률·비용을 확인하자.",
+        "hook": "AI에게 화면과 소리를 함께 맡기는 시대"
+      }
+    },
+    {
+      "id": "meta-psival-long-horizon",
+      "category": "AI AGENTS",
+      "headline": "Meta 장기 비서 테스트, 최고 모델도 성공률 27.6%",
+      "facts": "Meta는 개인 에이전트가 수주에서 수개월에 걸친 목표를 수행하는지 평가하는 PSIVal을 공개했다. 37개 시나리오에서 가장 높은 점수를 받은 Muse Wonder Full도 평균 통과율은 27.6%였고, 다섯 번의 시도 모두 성공한 시나리오는 5.4%에 그쳤다. 평가는 단일 질문 정답이 아니라 일정 관리, 관계자와의 소통, 개인정보·권한 준수, 비용과 사용자의 주의 부담까지 포함한다. Meta는 장기간 실행 중 에이전트가 컨텍스트를 반복 압축하고 연산 예산을 스스로 조절해야 하는 문제도 관찰했다.",
+      "whyItMatters": "개인 비서형 AI의 핵심인 지속성·기억·권한 관리가 아직 어려운 문제임을 보여주는 현실적인 기준이다.",
+      "analysis": "Meta가 만든 벤치마크와 자체 모델 결과이므로 외부 모델과의 직접 순위표로 읽으면 안 된다. 그래도 단발성 벤치마크가 놓치는 신뢰성 문제를 잘 드러낸다.",
+      "outlook": "향후 6~24개월에는 장기 기억, 작업 재개, 사용자 승인, 비용 예산을 포함한 독립 벤치마크가 중요해질 것이다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Meta AI Research",
+          "url": "https://research.meta.ai/blog/psival"
+        }
+      ],
+      "card": {
+        "stat": "27.6%",
+        "headline": "한 달짜리 비서, 아직 어렵다",
+        "what": "Meta의 37개 장기 시나리오에서 최고 모델도 평균 27.6%만 통과했다.",
+        "why": "일상 비서는 정답보다 기억·타이밍·권한·지속성이 어렵다.",
+        "next": "장기 기억과 작업 재개, 예산 관리가 얼마나 개선되는지 보자.",
+        "hook": "AI 비서의 진짜 시험은 몇 주 뒤에 온다"
+      }
+    },
+    {
+      "id": "aws-claude-managed-agents",
+      "category": "AI AGENTS / CLOUD",
+      "headline": "AWS, Claude 에이전트의 실행 루프를 관리형 서비스로",
+      "facts": "AWS는 Amazon Bedrock에서 Claude Managed Agents 프리뷰를 제공한다고 밝혔다. 서비스가 모델 호출과 반복 실행 루프, 세션 상태를 관리해 고객이 에이전트 운영 인프라를 직접 구성해야 하는 부담을 줄인다. 도구와 코드 실행 환경은 고객이 통제하는 AWS 계정 안에 두고 IAM 권한과 CloudTrail·CloudWatch로 접근과 활동을 관리할 수 있다. 프리뷰는 일부 리전에서 제공되며 모델 사용료와 AWS 리소스 비용은 별도로 발생한다.",
+      "whyItMatters": "기업용 에이전트 경쟁이 모델 품질에서 실행·상태·권한을 포함한 운영 플랫폼 경쟁으로 확대된다.",
+      "analysis": "관리형 실행은 운영 편의성을 높이지만, 장시간 실행에 따른 비용과 권한 오설정 위험을 없애지는 않는다.",
+      "outlook": "6~24개월 내 멀티모델 지원, 리전 확대, 에이전트 세션 비용·관측성·권한 경계가 도입 판단의 핵심이 될 것이다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+        }
+      ]
+    },
+    {
+      "id": "google-synthid-c2pa",
+      "category": "AI MEDIA AUTHENTICITY",
+      "headline": "구글 SynthID Detector, C2PA 출처 정보까지 확인",
+      "facts": "Google은 SynthID Detector가 이미지·비디오·오디오에서 자사 워터마크뿐 아니라 C2PA Content Credentials도 확인하도록 업데이트했다고 발표했다. 이를 통해 파일에 포함된 제작·편집 이력과 서명 정보를 SynthID 검사 결과와 함께 볼 수 있다. Google Cloud의 Verify AI API도 이미지에 대해 일반 제공 단계로 전환돼 픽셀 분석과 C2PA 메타데이터 검사를 제공한다. 지원되는 파트너에는 OpenAI, NVIDIA, Kakao, Apple 등이 포함된다고 Google은 밝혔다.",
+      "whyItMatters": "AI 생성물 판별이 단일 워터마크 탐지에서 콘텐츠 출처·편집 이력을 함께 확인하는 방향으로 이동한다.",
+      "analysis": "메타데이터는 제거되거나 위조될 수 있고 워터마크 탐지도 완벽하지 않다. 단일 검사 결과를 진위 판정으로 오해하지 않아야 한다.",
+      "outlook": "향후 6~24개월에는 카메라·편집도구·플랫폼의 C2PA 채택과 검증기 간 상호운용성이 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        }
+      ]
+    },
+    {
+      "id": "huawei-ascend-million-shipments",
+      "category": "AI HARDWARE / CHINA",
+      "headline": "화웨이, Ascend AI 제품 100만 개 출하 주장",
+      "facts": "화웨이 순환회장 쉬즈쥔은 공급업체 행사에서 2026년 Ascend AI 컴퓨팅 제품 출하량이 100만 개를 넘었다고 밝혔다고 복수 매체가 보도했다. 그는 향후 5년간 판매량이 10배 성장할 것으로 전망하면서 공급 부족이 성장을 제한하는 핵심 요인이라고 말했다. 보도에 따르면 화웨이는 자체 칩과 공급망의 국산화 확대도 협력사에 주문했다. 출하량의 제품별 구성과 독립적으로 확인된 집계 자료는 공개되지 않았다.",
+      "whyItMatters": "중국 내 AI 가속기 생태계가 어느 규모까지 커졌는지 보여주는 중요한 기업 측 신호다.",
+      "analysis": "100만 개는 회사 경영진 발언에 기반한 수치이며, GPU와 동일한 성능 단위나 데이터센터 투입량을 뜻하지 않는다.",
+      "outlook": "향후 6~24개월에는 실제 클러스터 구축, 소프트웨어 생태계, 수율·메모리 공급과 독립적인 출하 검증을 확인해야 한다.",
+      "status": "unconfirmed",
+      "sources": [
+        {
+          "name": "The Next Web (Bloomberg·SCMP 보도 인용)",
+          "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
+        }
+      ]
+    },
+    {
+      "id": "xpeng-hong-kong-physical-ai",
+      "category": "ROBOTICS / PHYSICAL AI",
+      "headline": "XPeng, 홍콩에 휴머노이드·월드모델 연구 거점",
+      "facts": "XPeng은 홍콩 사이언스파크에 국제 연구개발 센터를 설립했다고 발표했다. 회사는 이 센터를 해외 최대 연구 거점으로 키우고 휴머노이드 로봇, 범용 AI, 월드모델 연구에 집중하겠다고 밝혔다. 홍콩의 대학·연구기관과 협력하고 국제 AI 인재를 유치하는 역할도 추진한다. 이는 전기차 기업의 연구 범위를 차량 소프트웨어에서 물리 세계를 이해하고 행동하는 AI로 넓히려는 움직임이다.",
+      "whyItMatters": "자동차 제조사가 자율주행뿐 아니라 로봇·월드모델까지 물리적 AI 플랫폼 경쟁에 뛰어든다.",
+      "analysis": "연구센터 설립은 장기 투자 신호이지 로봇 제품의 상용화 성과를 의미하지는 않는다.",
+      "outlook": "6~24개월 내 연구 인력 확보, 실제 로봇 데모, 차량·로봇 간 모델과 센서 기술 공유 여부를 지켜보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "XPeng",
+          "url": "https://www.xpeng.com/news/01a263c18de3a234e0868a02aabd0a05"
+        }
+      ]
+    },
+    {
+      "id": "rivian-point-to-point-driving",
+      "category": "AUTONOMOUS DRIVING",
+      "headline": "Rivian, 목적지까지 안내하는 감독형 주행 보조 공개",
+      "facts": "Rivian은 Point to Point 기능의 얼리 액세스를 일부 시장에서 시작하고 더 넓은 제공은 2027년 중반을 목표로 한다고 밝혔다. 운전자가 목적지를 지정하면 차량이 가속·조향·신호등·교차로 대응을 수행하지만 운전자는 계속 감독해야 한다. 적용 대상은 Autonomy+ 구독을 이용하는 2025년형 이후 R1과 R2 모델이다. Reuters의 시연 보도에서는 차선 선택과 정차 후 조작 등 오류도 관찰돼 완전 자율주행과는 구분된다.",
+      "whyItMatters": "전기차 업체 간 경쟁이 주행거리·충전뿐 아니라 목적지 기반 소프트웨어와 운전자 보조로 확대된다.",
+      "analysis": "마케팅의 ‘hands-free’ 표현보다 실제 운전자 개입 빈도와 적용 도로·기상 조건이 중요하다.",
+      "outlook": "향후 6~24개월에는 지원 지역, 개입률, 안전 데이터, 구독 전환율과 구형 차량의 하드웨어 호환성을 살펴보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Rivian",
+          "url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"
+        },
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
+          "url": "https://www.reuters.com/technology/rivian-starts-limited-rollout-point-point-assisted-driving-tech-2026-12-09/"
         }
-      ],
-      "card": {
-        "stat": "RISK: UNCERTAIN",
-        "headline": "AI가 AI를 키우는 속도",
-        "what": "Anthropic이 AI 연구 자동화 위험을 ‘낮음’에서 ‘불확실’로 올렸다.",
-        "why": "모델 성능뿐 아니라 개발 과정의 통제 가능성이 핵심 변수가 된다.",
-        "next": "2027년 차세대 모델 훈련과 독립 안전성 평가를 주목.",
-        "hook": "AI가 다음 AI를 만드는 시대의 안전 경고"
-      }
+      ]
     },
     {
-      "id": "broadcom-ai-chip-forecast",
-      "category": "AI SEMICONDUCTORS",
-      "headline": "Broadcom, 2027년 AI 칩 매출 전망 1,250억 달러로",
-      "facts": "Broadcom은 12월 9일 회계연도 2027년 AI 반도체 매출 전망을 기존 1,150억 달러에서 1,250억 달러로 높였다. CEO는 최첨단 AI 모델 고객들의 연산 수요가 공급 능력을 웃돈다고 말했다. 회사는 2027년 네 곳의 AI 모델 고객에게 맞춤형 XPU를 대량 공급하고, 2028년에는 최소 다섯 종류의 차세대 XPU 생산을 확대할 계획이라고 밝혔다. 직전 분기 AI 반도체 매출은 223억 달러로 회사의 기존 전망을 넘어섰다.",
-      "whyItMatters": "AI 인프라 경쟁이 범용 GPU뿐 아니라 빅테크·AI 기업 전용 맞춤형 칩으로 빠르게 넓어지고 있다.",
-      "analysis": "맞춤형 칩은 고객의 특정 워크로드에 효율적일 수 있지만, 소수 대형 고객에 대한 매출 의존도도 커진다.",
-      "outlook": "2027~2028년 실제 출하량, 고객 다변화, 전력·패키징 병목과 Nvidia GPU 대비 총소유비용이 관전 포인트다.",
+      "id": "quantum-export-controls",
+      "category": "QUANTUM / SEMICONDUCTORS",
+      "headline": "미국, 양자컴퓨터 핵심 냉각·설계 기술 수출허가 추진",
+      "facts": "미 상무부 산업안보국은 대형 헬륨 냉동 시스템, 극저온 전자설계자동화 소프트웨어, 초안정 공진기, 후면 전력 공급 기술 등에 전 세계 수출허가 요건을 두는 규칙을 공개했다. 대상 기술은 양자컴퓨터의 극저온 운용과 첨단 반도체 제조에 연관된다. 규칙은 12월 15일 연방관보 게재 예정으로 표시돼 있어 현재는 사전 공개 문서 단계다. 정부는 국가안보상 우려를 근거로 들었으며, 양자컴퓨터가 현재 암호체계를 실제로 깨뜨릴 수 있다는 뜻은 아니다.",
+      "whyItMatters": "양자 기술 경쟁이 칩 자체뿐 아니라 냉각·설계·전력 공급 등 기반 장비와 소프트웨어로 확장된다.",
+      "analysis": "기술 통제는 공급망과 국제 연구협력에 영향을 줄 수 있지만, 실제 적용 범위와 예외는 최종 규정 확인이 필요하다.",
+      "outlook": "12월 15일 관보 게재 내용, 동맹국 예외, 기업의 라이선스 부담과 양자 공급망 재편을 확인하자.",
       "status": "confirmed",
       "sources": [
+        {
+          "name": "U.S. Federal Register",
+          "url": "https://www.federalregister.gov/d/2026-25447"
+        },
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+          "url": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
         }
-      ],
-      "card": {
-        "stat": "$125B",
-        "headline": "AI 칩 주문이 공급을 앞섰다",
-        "what": "Broadcom이 2027 회계연도 AI 반도체 매출 전망을 1,250억 달러로 높였다.",
-        "why": "맞춤형 AI 칩이 GPU 중심 시장의 강력한 대안으로 커진다.",
-        "next": "2027년 4개 고객사 XPU 대량 출하와 공급 병목을 확인.",
-        "hook": "GPU만이 AI 칩 경쟁의 전부는 아니다"
-      }
+      ]
     },
     {
-      "id": "alphafold-kinome",
-      "category": "AI FOR SCIENCE",
-      "headline": "AlphaFold Kinome, 세포 신호 예측 1억 5천만 건 공개",
-      "facts": "Google DeepMind와 EMBL-EBI는 12월 10일 AlphaFold Kinome을 공개했다. AlphaFold 3를 기반으로 단백질에 인산기를 붙여 세포 신호를 조절하는 효소인 키나아제와 표적 단백질의 관계를 예측한다. 두 기관은 사람과 다섯 종의 모델 생물에 걸친 1억 5천만 건 이상의 예측을 AlphaFold 데이터베이스에 공개했다. 이 연구는 암을 포함한 질병에서 세포가 신호를 주고받는 방식을 이해하는 데 도움을 주는 것이 목표다.",
-      "whyItMatters": "AI 단백질 연구가 개별 구조 예측에서 세포 내부의 상호작용과 신호 네트워크 분석으로 확장된다.",
-      "analysis": "대규모 예측은 실험 후보를 좁히는 데 유용하지만, 데이터베이스의 모든 예측이 실험으로 확인된 사실은 아니다.",
-      "outlook": "후속 논문과 실험 검증, 연구자들의 실제 활용 사례, 약물 표적 발굴로 이어지는지를 6~24개월간 지켜보자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-        }
-      ],
-      "card": {
-        "stat": "1억 5천만+",
-        "headline": "AI가 세포의 대화 지도를 그린다",
-        "what": "AlphaFold Kinome이 6종 생물의 키나아제 신호 예측 1억 5천만 건 이상을 공개했다.",
-        "why": "암 등 질병의 세포 신호 경로를 연구할 새로운 출발점이다.",
-        "next": "예측이 실험과 신약 표적 발굴로 이어지는지 확인.",
-        "hook": "단백질 모양을 넘어 세포의 대화까지"
-      }
-    },
-    {
-      "id": "proton-lumo-code",
+      "id": "proton-lumo-code-agent",
       "category": "DEVELOPER TOOLS",
-      "headline": "Proton, 오픈소스 프라이버시 코딩 에이전트 Lumo Code 공개",
-      "facts": "Proton은 12월 10일 Lumo Code와 Lumo API를 발표했다. Lumo Code는 프로젝트 코드를 읽고 파일을 수정하며 명령과 테스트를 실행하고, 변경 사항을 검토할 수 있게 보여주는 터미널 기반 개발 도구다. Proton은 도구를 오픈소스로 공개해 사용자가 코드와 동작을 직접 살펴볼 수 있다고 밝혔다. Lumo API는 OpenAI 호환 엔드포인트를 제공해 기존 앱과 워크플로에 연결할 수 있도록 설계됐다.",
-      "whyItMatters": "코딩 에이전트 시장에 프라이버시와 자체 검증 가능성을 앞세운 선택지가 추가됐다.",
-      "analysis": "오픈소스 여부만으로 데이터 보호가 보장되지는 않는다. 실제 모델 호출 경로, 로그 보관, 로컬 실행 범위를 확인해야 한다.",
-      "outlook": "지원 모델과 편집기 연동, 독립 보안 감사, 로컬 모델 지원과 유료 API의 데이터 정책을 살펴보자.",
+      "headline": "Proton, 오픈소스 코딩 에이전트 Lumo Code 공개",
+      "facts": "Proton은 Lumo Code와 Lumo API를 공개했다. 터미널 기반 Lumo Code는 프로젝트 코드를 읽고 파일을 수정하며 명령과 테스트를 실행한 뒤 변경 사항을 개발자가 검토하도록 보여준다. 도구 자체는 오픈소스로 공개됐고 Lumo API는 OpenAI 호환 엔드포인트를 제공한다. Proton은 개인정보 보호를 주요 가치로 내세우지만, 실제 데이터 경로와 보관 정책은 사용 환경과 서비스 약관을 함께 확인해야 한다.",
+      "whyItMatters": "Claude Code·Codex류 시장에 프라이버시와 오픈소스 투명성을 강조하는 대안이 늘어난다.",
+      "analysis": "클라이언트 코드 공개와 모델 추론의 비공개 여부는 별개다. 저장소 접근권한·로그·외부 API 전송을 확인해야 한다.",
+      "outlook": "지원 모델, 자체 호스팅 가능성, 독립 보안 검토와 가격 대비 성능을 비교할 시점이다.",
       "status": "confirmed",
       "sources": [
         {
           "name": "Proton",
-          "url": "https://proton.me/ko/blog/lumo-code-api"
-        }
-      ]
-    },
-    {
-      "id": "mcp-fetch-security-advisory",
-      "category": "DEVELOPER SECURITY",
-      "headline": "MCP 공식 서버, fetch 메모리 제한 우회 취약점 수정",
-      "facts": "Model Context Protocol 서버 저장소는 12월 11일 mcp-server-fetch의 보안 권고 GHSA-hv7x-73r7-c6pf를 게시했다. 압축 응답이 거의 또는 전혀 출력되지 않는 상황에서 응답 크기 제한을 우회해 메모리 사용량이 제한 없이 커질 수 있는 문제다. 권고는 심각도를 Low로 분류했다. 같은 날 관련 수정이 포함된 MCP reference servers 보안 릴리스도 안내됐다.",
-      "whyItMatters": "에이전트가 웹과 파일을 도구로 다루는 환경에서는 모델보다 연결된 도구 서버의 취약점이 실제 공격면이 될 수 있다.",
-      "analysis": "MCP를 쓰는 개발자는 서버 이름만 확인하지 말고 패키지 버전과 실제 배포 구성을 점검해야 한다.",
-      "outlook": "향후 MCP 생태계에서 보안 권고 공개 속도, 자동 업데이트, 도구별 권한 격리와 공급망 검증이 중요해질 것이다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "GitHub Security Advisories",
-          "url": "https://github.com/modelcontextprotocol/servers/security/advisories/"
-        }
-      ]
-    },
-    {
-      "id": "gta-vi-game-awards-2026",
-      "category": "GAMING",
-      "headline": "GTA VI, The Game Awards 2026에서 8관왕",
-      "facts": "Grand Theft Auto VI가 12월 11일 열린 The Game Awards 2026에서 올해의 게임을 포함해 8개 상을 받았다. Reuters에 따르면 게임은 9개 부문 후보에 올랐고, 작품의 출시 첫 24시간 매출은 37억 9천만 달러에 달했다. 수상에는 게임 디렉션과 내러티브, 음악 등이 포함됐다. 시상식에서는 여러 신작 영상과 게임 관련 발표도 공개됐다.",
-      "whyItMatters": "대형 싱글플레이 게임의 제작 규모와 상업적 영향력이 여전히 게임 산업의 중심축임을 보여준다.",
-      "analysis": "수상 성과가 장기적인 플레이어 만족이나 온라인 운영 성과까지 보장하지는 않는다. 개발비와 매출 집중 현상도 함께 봐야 한다.",
-      "outlook": "향후 업데이트·온라인 콘텐츠, 플랫폼별 판매 추이, 후속작 개발 방식과 대형 프로젝트의 비용 구조를 주목하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/"
-        },
-        {
-          "name": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
-        }
-      ]
-    },
-    {
-      "id": "valorant-operation-nightfall-film",
-      "category": "VALORANT",
-      "headline": "VALORANT, 24분 단편 ‘Operation Nightfall’ 예고편 공개",
-      "facts": "Riot Games는 12월 11일 VALORANT 세계관을 다룬 단편 애니메이션 Operation Nightfall의 공식 예고편을 공개했다. 작품은 약 24분 분량으로 소개됐으며, Riot은 제작사 Fortiche Productions와 협업한 영상으로 홍보하고 있다. 게임 내 보상으로 연결되는 플레이어 카드도 예고편 캠페인과 함께 안내됐다. 현재 확인된 것은 예고편 공개이며, 단편 본편의 공개 일정은 별도로 확인해야 한다.",
-      "whyItMatters": "게임 업데이트뿐 아니라 애니메이션·영상 콘텐츠가 VALORANT IP 확장 전략의 일부가 되고 있다.",
-      "analysis": "영상의 화제성이 실제 복귀·신규 유저 유입으로 이어지는지는 별개의 문제다. 게임 내 서사와 영상의 연결 밀도가 중요하다.",
-      "outlook": "정식 공개일, 지역별 시청 접근성, 이후 영상 프로젝트와 게임 내 콘텐츠 연계를 확인하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "VALORANT 공식 뉴스",
-          "url": "https://playvalorant.com/en-us/news/"
-        }
-      ]
-    },
-    {
-      "id": "sk-hynix-malaysia-backend",
-      "category": "SEMICONDUCTORS",
-      "headline": "SK하이닉스, 말레이시아 후공정 거점 검토",
-      "facts": "Reuters는 12월 10일 SK하이닉스가 말레이시아에 반도체 후공정 시설을 세우는 방안을 검토 중이라고 보도했다. 회사는 글로벌 메모리 수요와 공급망 변화에 대응하고 생산 효율을 높이려는 목적이라고 밝혔다. 다만 말레이시아 내 구체적인 부지와 투자액, 시설 규모는 결정되지 않았다. 별도 보도에서는 2028년 가동 목표가 거론됐지만 회사가 확정한 일정은 아니다.",
-      "whyItMatters": "한국 메모리 기업의 패키징·테스트 공급망이 중국과 한국을 넘어 동남아로 다변화될 가능성이 있다.",
-      "analysis": "현재는 검토 단계다. 실제 투자 결정과 제품 종류, 생산능력이 확인되기 전까지 확정된 공장 계획으로 받아들이면 안 된다.",
-      "outlook": "공식 투자 발표, 부지 선정, 현지 인력·협력사 확보와 HBM 후공정과의 연계 여부를 관찰하자.",
-      "status": "unconfirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-considers-chip-back-end-processing-facility-malaysia-2026-12-10/"
-        }
-      ]
-    },
-    {
-      "id": "northwestern-biohybrid-robot",
-      "category": "ROBOTICS",
-      "headline": "살아 있는 근육으로 걷는 바이오하이브리드 로봇",
-      "facts": "Northwestern University 연구진은 12월 2일 배양한 근육 조직과 전도성 섬유를 결합한 소형 바이오하이브리드 로봇을 공개했다. 전도성 섬유는 근육에 전기 자극을 전달하고 수축 상태에 관한 감각 피드백을 받을 수 있도록 설계됐다. 연구진은 폐쇄 루프 감지·제어가 더 안정적이고 오래 작동하는 생체 로봇 개발에 도움이 될 수 있다고 설명했다. 연구는 소프트 로보틱스와 의약품 시험을 위한 생체 시스템에도 응용 가능성을 제시했다.",
-      "whyItMatters": "로봇의 구동부를 모터와 금속만으로 만들지 않고 살아 있는 조직과 전자 시스템을 결합하는 접근이다.",
-      "analysis": "아직 실험실 규모의 연구다. 근육 조직의 수명, 반복 구동, 영양 공급과 환경 제어가 실제 제품화를 가로막는 과제다.",
-      "outlook": "근육 조직의 장기 생존성, 더 복잡한 움직임, 센서 피드백 정밀도와 약물 시험 플랫폼으로의 확장을 지켜보자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Northwestern University",
-          "url": "https://news.northwestern.edu/stories/2026/12/walking-biohybrid-robots-combine-embedded-electronics-with-organic-muscles"
-        }
-      ]
-    },
-    {
-      "id": "neuralink-robotic-arm-home-study",
-      "category": "BRAIN COMPUTER INTERFACE",
-      "headline": "Neuralink, 뇌 임플란트 로봇팔의 가정 내 사용 시험 확대",
-      "facts": "Neuralink는 12월 8일 CONVOY 연구 참가자 일부가 뇌 임플란트로 로봇팔을 제어하는 시험을 연구진이 현장에 없는 환경으로 확장할 수 있도록 FDA 허가를 받았다고 밝혔다. 회사가 공개한 사례에서는 참가자가 팔의 움직임을 통해 물건을 잡고 식사하는 모습을 소개했다. Neuralink는 팔 제어가 여러 자유도를 동시에 다루며 최근 소프트웨어 개선으로 일부 작업 시간이 단축됐다고 주장했다. 다만 독립적인 임상 결과와 허가 세부 조건, 가정 내 사용 참가자 수는 공개되지 않았다.",
-      "whyItMatters": "뇌-컴퓨터 인터페이스가 화면 커서 제어를 넘어 일상적인 신체 보조 장치로 확장될 가능성을 보여준다.",
-      "analysis": "회사의 사례 발표는 임상적 효과 입증과 다르다. 가정 내 안전성, 실패 상황 대응과 장기적인 사용자 데이터가 핵심이다.",
-      "outlook": "동료심사 연구, 참가자 수, 안전 모니터링 조건과 더 큰 규모의 로봇팔 임상시험 추진 여부를 지켜보자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Neuralink",
-          "url": "https://neuralink.com/updates/"
+          "url": "https://proton.me/blog/lumo-code-api"
         }
       ]
     }
