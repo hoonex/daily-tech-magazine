@@ -1,0 +1,35 @@
+[2026-12-13] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. AI 테스트도 73%가 놓쳤다
+무슨 일? Google의 실험에서 자체 테스트를 통과한 코딩 에이전트 빌드 37개 중 27개가 숨은 검사에 실패했다.
+왜 중요? 코드 생성과 코드 검증을 같은 에이전트에 맡기면 맹점이 반복된다.
+다음엔? 독립 정답·mutation testing·이종 모델 리뷰가 실제 개발도구에 확산되는지 보자.
+
+2. 보고 듣고 오래 일하는 AI
+무슨 일? GPT-6.3 Astra가 네이티브 오디오·비디오 이해와 장시간 도구 실행 베타를 도입했다.
+왜 중요? AI 작업이 텍스트·짧은 질의응답의 경계를 넘어선다.
+다음엔? 영상 분석 정확도와 장시간 작업의 성공률·비용을 확인하자.
+
+3. 한 달짜리 비서, 아직 어렵다
+무슨 일? Meta의 37개 장기 시나리오에서 최고 모델도 평균 27.6%만 통과했다.
+왜 중요? 일상 비서는 정답보다 기억·타이밍·권한·지속성이 어렵다.
+다음엔? 장기 기억과 작업 재개, 예산 관리가 얼마나 개선되는지 보자.
+
+오늘 한 줄: AI의 다음 승부는 더 오래 일하고도 틀리지 않는가다.
+
+출처
+- Google Cloud Blog: https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding
+- OpenAI: https://openai.com/index/introducing-gpt-6-3-astra/
+- OpenAI API Changelog: https://developers.openai.com/api/docs/changelog
+- Meta AI Research: https://research.meta.ai/blog/psival
+- AWS Machine Learning Blog: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
+- Google Blog: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+- The Next Web (Bloomberg·SCMP 보도 인용): https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026
+- XPeng: https://www.xpeng.com/news/01a263c18de3a234e0868a02aabd0a05
+- Rivian: https://rivian.com/stories/rivian-autonomy-and-ai-day-2026
+- Reuters: https://www.reuters.com/technology/rivian-starts-limited-rollout-point-point-assisted-driving-tech-2026-12-09/
+- U.S. Federal Register: https://www.federalregister.gov/d/2026-25447
+- Reuters: https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/
+- Proton: https://proton.me/blog/lumo-code-api
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
