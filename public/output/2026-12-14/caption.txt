@@ -1,0 +1,41 @@
+[2026-12-14] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 공장 로봇, 108개 생산
+무슨 일? 학습 제어와 3D 안전 감시를 결합한 로봇이 모터 생산라인에서 5시간 10분 연속 작업했다.
+왜 중요? 정해진 동작만 하던 로봇이 변형이 많은 작업에도 적응할 가능성을 보여준다.
+다음엔? 다른 공장에서도 품질·안전·비용이 재현되는지 보자.
+
+2. AI 붐, PC 가격까지 밀어 올렸다
+무슨 일? AI 서버용 메모리 생산이 늘면서 일반 DRAM·플래시 공급이 빠듯해지고 주요 시장의 컴퓨터 가격이 상승했다.
+왜 중요? 노트북·스마트폰 구매 시점과 사양 선택에 직접 영향을 줄 수 있다.
+다음엔? HBM 증설 이후 일반 메모리 가격이 언제 안정되는지 확인하자.
+
+3. AlphaFold가 세포 신호망을 그린다
+무슨 일? AlphaFold Kinome이 6개 생물종의 kinase-단백질 신호 관계를 1억 5천만 건 이상 예측했다.
+왜 중요? 암 등 질병 연구에서 실험할 후보를 더 빠르게 좁힐 수 있다.
+다음엔? 예측이 실제 세포 실험과 신약 표적 발견으로 이어지는지 보자.
+
+오늘 한 줄: AI는 현장으로 들어가고, 그 비용은 하드웨어 가격표에 찍힌다.
+
+출처
+- Nature Communications: https://www.nature.com/articles/s41467-026-79488-4
+- Financial Times: https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06
+- Google DeepMind: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- EMBL-EBI: https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/
+- Google Blog: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+- Unreal Engine: https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available
+- Epic Developer Community: https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274
+- Nature Methods: https://www.nature.com/articles/s41592-026-03312-6
+- Research code: https://github.com/ICS-MR/Embodied-Intelligence-Enables-Agentic-Exploration-in-Microscopy
+- Financial Times: https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7
+- VALORANT Esports: https://valorantesports.com/en-US/news/the-full-2027-vct-season-format
+- VALORANT Official: https://playvalorant.com/en-us/news/game-updates/watch-the-operation-nightfall-trailer-and-claim-a-new-player-card/
+- Riot Games: https://www.riotgames.com/en/news
+- Reuters: https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/
+
+이미지 출처
+- Slide 1/2: Shixart1985 / Wikimedia Commons · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Robot_arm_operates_machine_in_factory_setting.jpg · cropped and darkened
+- Slide 2/3: DrHughManning / Wikimedia Commons · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg · cropped and darkened
+- Slide 3/4: Mtranowski / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Whole_Protein_Structure.png · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
