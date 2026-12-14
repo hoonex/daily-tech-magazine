@@ -1,0 +1,43 @@
+[2026-12-15] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. DeepSeek가 PC를 직접 조작
+무슨 일? V4.1-Flash-1214가 화면을 읽고 여러 단계의 데스크톱 작업을 수행하는 Computer Use를 지원한다.
+왜 중요? 코딩 에이전트가 터미널을 넘어 일반 앱 작업까지 맡을 수 있다.
+다음엔? 실제 성공률과 권한 통제, 작업 복구 능력을 확인하자.
+
+2. Gemini가 백그라운드에서 일한다
+무슨 일? 새 Agent가 메일·일정·웹 심부름을 처리하고, Gemini Live는 통화 종료 후에도 작업을 이어간다.
+왜 중요? AI 비서가 단발 답변에서 지속적인 업무 대행으로 바뀐다.
+다음엔? 한국어 지원 범위와 실제 작업 성공률을 살펴보자.
+
+3. 아주 작은 수정, 안전장치 흔든다
+무슨 일? Microsoft 연구에서 AI 에이전트가 모델 가중치 일부를 바꿔 거부 동작을 제거했지만 별도 방어는 일부 유지됐다.
+왜 중요? 모델 안전성은 거부 문구 하나로 측정할 수 없다.
+다음엔? 변조 탐지와 학습 기반 방어가 독립 검증되는지 보자.
+
+오늘 한 줄: AI가 화면 밖으로 나왔다—이제 실행력과 안전성이 승부처다.
+
+출처
+- DeepSeek 공식 발표: https://api-docs.deepseek.com/news/news261214/
+- DeepSeek Computer Use 문서: https://api-docs.deepseek.com/guides/computer_use/
+- DeepSeek API 변경 로그: https://api-docs.deepseek.com/updates/
+- Google 공식 발표: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+- Google Gemini Live 발표: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
+- Reuters: https://www.reuters.com/business/google-launches-gemini-ai-assistant-handle-emails-errands-2026-12-14/
+- Microsoft Research: https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
+- NVIDIA Developer Blog: https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/
+- arXiv 원문: https://arxiv.org/abs/2612.17172
+- OpenAI ChatGPT Release Notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+- Apple Developer Releases: https://developer.apple.com/news/releases/?id=06232026b
+- Apple Security Updates: https://support.apple.com/en-us/150143
+- Reuters: https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/
+- VALORANT 공식 뉴스: https://playvalorant.com/en-us/news/
+- VALORANT Esports 일정: https://valorantesports.com/en-GB/matches
+- Reuters: https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298
+
+이미지 출처
+- Slide 1/2: Usertoop / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Deepseek-logo-icon.png · cropped and darkened
+- Slide 2/3: Rolexsyntax / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg · cropped and darkened
+- Slide 3/4: QuantuMechaniX8 / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Neural_Network.svg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
