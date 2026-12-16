@@ -1,0 +1,42 @@
+[2026-12-17] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 구글, 아동 AI 합의금 기록
+무슨 일? FTC는 아동 계정의 Gemini·검색 AI 기본 활성화 문제로 구글과 10억 달러 합의안을 발표했다.
+왜 중요? AI 기본값에도 부모 동의와 실질적 선택권이 요구된다.
+다음엔? 법원 승인과 학교·가정용 비AI 검색 제공을 확인하자.
+
+2. AI 데이터센터, 빛으로 연결
+무슨 일? ST가 AWS에 광통신용 레이저를 공급하고 프랑스 생산시설에 2억5천만 달러 이상 투자한다.
+왜 중요? AI 인프라 경쟁이 GPU에서 데이터 이동·전력 효율로 넓어진다.
+다음엔? 대량생산 수율과 AWS 데이터센터 적용 속도를 보자.
+
+3. 애플 메모리, 미국에서 만든다
+무슨 일? 애플과 마이크론이 자체 5G 모뎀용 LPDDR5X 메모리 생산을 위한 장기 계약을 맺었다.
+왜 중요? 모뎀·메모리까지 애플 공급망의 수직 통합이 넓어진다.
+다음엔? 2028년 양산 준비와 실제 자체 모뎀 탑재 제품을 보자.
+
+오늘 한 줄: AI의 확장은 안전 규칙과 칩·광통신 인프라를 다시 짠다.
+
+출처
+- 미국 FTC 공식 발표: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law
+- Reuters: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/
+- STMicroelectronics 공식 발표: https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html
+- Reuters: https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/
+- Apple Newsroom: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+- Micron 공식 발표: https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx
+- Reuters: https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289
+- Reuters: https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/
+- The Washington Post: https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/
+- Google 공식 발표: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+- Anthropic Claude Changelog: https://claude.com/changelog/voice-conversations-in-claude-code
+- Reuters: https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/
+- 연합뉴스: https://www.yna.co.kr/view/AKR20261216073000009
+- AWS Machine Learning Blog: https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/
+- 발로란트 공식 개발자 블로그(한국어): https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/
+- The Information: https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users/
+- Quartz (Bloomberg 보도 인용): https://qz.com/microsoft-copilot-80-million-weekly-users-121626
+
+이미지 출처
+- Slide 1/2: Rolexsyntax / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
