@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-17",
+  "edition": 77,
+  "brand": "DAILY TECH",
+  "handle": "@daily_tech_magazine",
+  "deckTitle": "AI의 안전·데이터센터 광통신·반도체 공급망",
+  "deckSubtitle": "구글의 아동 AI 합의부터 AWS 광연결 투자와 애플 메모리 계약까지",
+  "top3": [
+    "google-gemini-children-privacy-settlement",
+    "stmicro-aws-optical-laser-deal",
+    "apple-micron-us-memory-partnership"
+  ],
+  "dailyAnalysis": "오늘의 기술 산업은 AI 기능을 얼마나 빠르게 배포하느냐만큼, 그 책임과 물리적 기반을 어떻게 감당하느냐가 중요해지고 있음을 보여준다. 구글의 아동 AI 관련 FTC 합의와 여러 주의 AI 기업 제소는 제품 설계·안전 검증을 법적 책임의 영역으로 끌어오고 있다. 동시에 AWS의 광통신용 레이저 조달과 애플·마이크론의 미국 메모리 생산 계약은 AI 데이터센터와 모바일 반도체 공급망의 병목을 선점하려는 움직임이다.",
+  "recap": "AI의 확장은 안전 규칙과 칩·광통신 인프라를 다시 짠다.",
+  "cover": {
+    "stat": "안전·광통신·메모리",
+    "title": "AI 경쟁의 진짜 비용이 드러났다",
+    "subtitle": "구글의 책임, AWS의 광연결, 애플의 메모리 공급망"
+  },
+  "stories": [
+    {
+      "id": "google-gemini-children-privacy-settlement",
+      "category": "AI POLICY / PRIVACY",
+      "headline": "구글, 아동 AI 관련 FTC에 10억 달러 합의",
+      "facts": "미국 연방거래위원회(FTC)는 2026년 12월 16일 구글이 아동 개인정보 보호 규정 위반 혐의를 해결하기 위해 10억 달러를 지급하는 합의안을 발표했다. FTC는 구글이 13세 미만 계정에 Gemini와 검색의 AI 기능을 부모 동의·충분한 고지 없이 기본 활성화했다고 주장했다. 합의안에는 부모와 학교가 AI 기능이 없는 일반 검색을 선택하고 Gemini를 끌 수 있는 통제권을 제공하는 내용이 포함됐다. 구글은 잘못을 인정하지 않았으며, 합의안은 법원의 승인 절차를 거쳐야 한다.",
+      "whyItMatters": "AI를 기본 기능으로 끼워 넣는 제품 설계도 아동 보호·동의·선택권에 관한 법적 책임을 피할 수 없다는 신호다.",
+      "analysis": "AI 서비스의 확산 속도보다 연령별 기본값과 부모 통제 설계가 기업 리스크를 좌우하는 사례다. 특히 학교·가정용 제품은 ‘옵트아웃’의 실효성이 중요해질 수 있다.",
+      "outlook": "향후 6~24개월에는 법원 승인, 실제 부모·학교용 비AI 검색 제공, 다른 플랫폼의 아동 AI 기본값 정책과 규제 대응이 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "미국 FTC 공식 발표",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        }
+      ],
+      "card": {
+        "stat": "10억 달러",
+        "headline": "구글, 아동 AI 합의금 기록",
+        "what": "FTC는 아동 계정의 Gemini·검색 AI 기본 활성화 문제로 구글과 10억 달러 합의안을 발표했다.",
+        "why": "AI 기본값에도 부모 동의와 실질적 선택권이 요구된다.",
+        "next": "법원 승인과 학교·가정용 비AI 검색 제공을 확인하자.",
+        "hook": "AI를 기본으로 켜는 시대, 책임도 기본값이 된다"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Google-gemini-icon.svg/1280px-Google-gemini-icon.svg.png",
+        "credit": "Rolexsyntax / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "stmicro-aws-optical-laser-deal",
+      "category": "AI HARDWARE / PHOTONICS",
+      "headline": "AWS, AI 데이터센터용 레이저 칩에 수십억 달러 계약",
+      "facts": "STMicroelectronics는 12월 16일 Amazon Web Services와 데이터센터 광연결용 레이저 제품을 공급하는 다년간 수십억 달러 규모의 계약을 발표했다. 대상은 AI 데이터센터의 광통신 연결에 쓰이는 인듐인화물(InP) 연속파 레이저다. ST는 프랑스 Almae Technologies의 레이저 기술과 생산 역량을 인수하고, 프랑스 Tours 공장에 2억5천만 달러 이상을 투자해 수억 개의 레이저 생산을 추진한다고 밝혔다. 별도 워런트 계약으로 AWS는 ST 지분을 추가 취득할 수 있으며, Reuters는 잠재 지분이 최대 4.3% 수준이 될 수 있다고 전했다.",
+      "whyItMatters": "AI 데이터센터의 병목이 GPU 연산뿐 아니라 랙·서버 사이 데이터를 옮기는 연결 기술로 확대되고 있다.",
+      "analysis": "광연결은 전력·대역폭·거리 측면에서 구리 배선의 한계를 보완할 수 있다. 다만 생산 수율과 실제 데이터센터 배치 속도가 계약 규모를 매출로 바꾸는 관건이다.",
+      "outlook": "향후 6~24개월에는 ST의 생산 증설 일정, AWS 광연결 플랫폼 적용 규모, 레이저 공급망의 수율과 경쟁사 대응을 지켜볼 필요가 있다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "STMicroelectronics 공식 발표",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
+        }
+      ],
+      "card": {
+        "stat": "수십억 달러 계약",
+        "headline": "AI 데이터센터, 빛으로 연결",
+        "what": "ST가 AWS에 광통신용 레이저를 공급하고 프랑스 생산시설에 2억5천만 달러 이상 투자한다.",
+        "why": "AI 인프라 경쟁이 GPU에서 데이터 이동·전력 효율로 넓어진다.",
+        "next": "대량생산 수율과 AWS 데이터센터 적용 속도를 보자.",
+        "hook": "다음 AI 병목은 칩 사이의 데이터 길이다"
+      }
+    },
+    {
+      "id": "apple-micron-us-memory-partnership",
+      "category": "MOBILE HARDWARE / SEMICONDUCTORS",
+      "headline": "애플·마이크론, 미국산 메모리에 85억 달러 약정",
+      "facts": "애플과 마이크론은 12월 16일 약 85억 달러 규모의 직접 구매 약정을 포함한 전략적 계약을 발표했다. 양사는 애플 자체 5G 모뎀에 들어갈 메모리 솔루션을 공동 개발하며, 마이크론 버지니아주 매너서스 공장에서 생산할 계획이다. 해당 제품은 1-alpha 공정 기반 LPDDR5X로, 미국 내 LPDDR5X 생산은 처음이라고 양사는 밝혔다. 생산은 2028년 시작해 2030년 이후까지 이어질 전망이며, 마이크론은 공장 확장에 10억 달러 이상을 투자한다고 발표했다.",
+      "whyItMatters": "애플의 자체 모뎀 전략과 미국 내 메모리 생산이 연결되며 모바일 핵심 부품 공급망의 지역화가 구체화된다.",
+      "analysis": "이번 계약은 당장 아이폰 가격이나 성능을 바꾸기보다 2028년 이후 공급망 안정성과 미국 제조 역량을 확보하려는 장기 투자에 가깝다.",
+      "outlook": "향후 6~24개월에는 마이크론 증설 진행, 애플 자체 모뎀 세대별 적용 범위, 실제 수율과 양산 일정 변경 여부가 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "name": "Micron 공식 발표",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+        }
+      ],
+      "card": {
+        "stat": "약 85억 달러",
+        "headline": "애플 메모리, 미국에서 만든다",
+        "what": "애플과 마이크론이 자체 5G 모뎀용 LPDDR5X 메모리 생산을 위한 장기 계약을 맺었다.",
+        "why": "모뎀·메모리까지 애플 공급망의 수직 통합이 넓어진다.",
+        "next": "2028년 양산 준비와 실제 자체 모뎀 탑재 제품을 보자.",
+        "hook": "아이폰 핵심 메모리의 생산지가 바뀐다"
+      }
+    },
+    {
+      "id": "us-states-frontier-ai-safety-lawsuit",
+      "category": "AI POLICY / SAFETY",
+      "headline": "미국 4개 주, 주요 AI 기업에 독립 안전감독 요구",
+      "facts": "켄터키·뉴멕시코·뉴햄프셔·로드아일랜드주 법무장관은 12월 16일 OpenAI, Anthropic, Google, Meta, SpaceX 및 중국 AI 기업들을 상대로 연방 소송을 제기했다. 주 정부들은 고위험 AI 시스템의 개발·출시를 독립 전문가가 안전성을 확인할 때까지 제한해 달라고 법원에 요청했다. 소장은 AI 시스템의 위험한 행동과 기업 내부 안전 검토에 관한 의혹을 제기하지만, 이는 아직 법원에서 입증된 사실이 아니다. Anthropic은 독립 평가와 법적 감독을 지지하면서도 소송의 주장에는 이의를 제기했다.",
+      "whyItMatters": "AI 안전 검증을 기업 자율 정책에서 외부 감독·법적 책임으로 옮기려는 움직임이 본격화된다.",
+      "analysis": "이번 소송은 기술적 안전 기준을 법원이 직접 정할 수 있는지 시험한다. 개발 중단 요구가 받아들여질지는 불확실하지만, 출시 전 독립 평가 요구는 업계 표준 논의에 영향을 줄 수 있다.",
+      "outlook": "향후 6~24개월에는 관할권·가처분 판단, 독립 감사 기준, 연방정부와 주 정부 규제 권한 충돌을 살펴봐야 한다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-decision-2",
+      "category": "AI MODELS / DEVELOPER TOOLS",
+      "headline": "구글, 분류·판단에 특화한 Gemini Decision 2 공개",
+      "facts": "Google DeepMind는 12월 15일 Gemini Decision 2를 공개했다. 텍스트뿐 아니라 이미지·오디오·비디오·PDF를 입력으로 받아 점수화나 선택 같은 판단을 빠르게 수행하도록 설계됐다. Google은 Artificial Analysis Decision Index에서 선두권 성능을 기록했고 이전 버전보다 속도와 정확도가 개선됐다고 설명했다. Google AI Studio와 Gemini for business 공개 프리뷰에서 사용할 수 있으며 입력 토큰 가격은 100만 개당 0.10달러라고 발표했다.",
+      "whyItMatters": "에이전트 시스템에서 매번 긴 답변을 생성하지 않고 저렴한 판단 모델로 분류·검증·라우팅을 처리할 선택지가 생긴다.",
+      "analysis": "에이전트의 총비용은 메인 모델 성능만으로 결정되지 않는다. 작은 판단 작업을 별도 모델로 분리하면 비용과 지연을 줄일 수 있지만, 오류가 전체 워크플로로 전파되지 않도록 검증해야 한다.",
+      "outlook": "향후 6~24개월에는 실제 API 사용량, 멀티모달 판단의 재현성, 에이전트 라우터·평가 파이프라인에서의 채택을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Google 공식 발표",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-voice-conversations",
+      "category": "DEVELOPER TOOLS / AI AGENTS",
+      "headline": "Claude Code, 웹·데스크톱에서 음성 코딩 대화 지원",
+      "facts": "Anthropic은 12월 15일 Claude Code의 음성 대화 기능을 베타로 공개했다. 사용자는 웹 또는 데스크톱 세션에서 ‘Talk to Claude’를 선택해 말로 작업을 지시하고 진행 상황을 음성으로 주고받을 수 있다. 기능은 로컬 세션과 클라우드 세션 모두에서 동작하며 Pro·Max·Ultra·Team 요금제 대상이다. 텍스트 프롬프트 대신 음성을 기본 입력으로 강제하는 기능은 아니며, 기존 세션 흐름 안에 음성 상호작용을 추가한 형태다.",
+      "whyItMatters": "개발 에이전트가 코드 작성뿐 아니라 작업 설명·수정 지시·결과 확인까지 음성 중심으로 이어질 수 있다.",
+      "analysis": "음성 코딩의 진짜 효용은 타이핑을 없애는 것보다 화면을 보며 손을 쓰기 어려운 상황이나 긴 작업 맥락을 자연어로 조정하는 데 있을 수 있다.",
+      "outlook": "향후 6~24개월에는 한국어 지원, 음성 인식 정확도, 코드 diff 확인과 승인 UX, 장시간 세션에서의 대화 맥락 유지가 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Anthropic Claude Changelog",
+          "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+        }
+      ]
+    },
+    {
+      "id": "nyt-google-ai-content-license",
+      "category": "AI BUSINESS / COPYRIGHT",
+      "headline": "뉴욕타임스, 구글 AI 제품에 기사 콘텐츠 라이선스",
+      "facts": "The New York Times는 12월 15일 구글과 AI 콘텐츠 사용 계약을 체결했다고 밝혔다. 계약에 따라 구글은 NYT 콘텐츠를 AI 제품과 서비스에 사용할 수 있게 됐으며, Reuters는 구체적인 금액과 세부 조건은 공개되지 않았다고 전했다. NYT는 저널리즘의 가치를 인정하는 파트너십에 참여한다는 기존 입장과 부합한다고 설명했다. NYT는 다른 AI 기업들을 상대로 저작권 소송도 진행하고 있어, 라이선스 계약과 법적 대응을 병행하는 모습이다.",
+      "whyItMatters": "언론 콘텐츠가 AI 학습·검색 답변에 쓰일 때 무단 이용 소송뿐 아니라 유료 라이선스 시장도 함께 커지고 있다.",
+      "analysis": "대형 언론사와 플랫폼 간 계약은 개별 협상력을 높일 수 있지만, 중소 매체와 창작자에게 돌아가는 보상 구조는 별개의 문제다.",
+      "outlook": "향후 6~24개월에는 계약의 실제 사용 범위, AI 답변 내 출처 표시·트래픽 변화, 다른 언론사들의 라이선스 협상과 소송 결과를 지켜보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216073000009"
+        }
+      ]
+    },
+    {
+      "id": "aws-agentcore-guardrails-policy-controls",
+      "category": "AI AGENTS / ENTERPRISE SECURITY",
+      "headline": "AWS AgentCore, 에이전트 입력·출력·도구 결과까지 검사",
+      "facts": "AWS는 12월 15일 Amazon Bedrock AgentCore Policy Authoring에 Bedrock Guardrails의 새로운 효과를 추가했다고 발표했다. 자연어로 작성한 정책을 Dogwood 정책으로 변환해 모델 입력과 출력, 지원되는 추론 API의 응답을 검사할 수 있다. 에이전트가 도구에서 받은 결과를 다시 모델에 전달하기 전에 확인하는 기능도 포함됐다. AWS는 민감 정보 마스킹, 응답 차단, 스트리밍 중단 등 정책 효과를 통해 애플리케이션 코드 바깥에서 통제를 적용할 수 있다고 설명했다.",
+      "whyItMatters": "기업용 에이전트가 여러 도구를 연결할수록 프롬프트뿐 아니라 도구 출력과 실행 단계까지 중앙에서 통제해야 한다.",
+      "analysis": "보안 정책을 에이전트 코드마다 직접 구현하는 방식은 유지보수와 우회 위험이 크다. 외부 정책 계층은 관리에 유리하지만 지연·오탐·지원 API 범위를 측정해야 한다.",
+      "outlook": "향후 6~24개월에는 실제 고객 적용 사례, 정책 오탐률, 도구 호출 지연, 타사 모델·가드레일과의 상호운용성이 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
+        }
+      ]
+    },
+    {
+      "id": "valorant-v27-competitive-roadmap",
+      "category": "GAMING / VALORANT",
+      "headline": "발로란트 V27, 경쟁전 개선과 네온 하향 예고",
+      "facts": "Riot Games의 발로란트 게임 디렉터 Joe Lee는 12월 16일 개발자 연말 메시지에서 2027년 V27 방향을 공개했다. 경쟁전과 랭크 진행 경험을 최우선 과제로 삼고, 1월에 Radiant 이용자를 포함한 경쟁전 시스템 개선을 예고했다. 네온을 포함한 일부 요원 밸런스 조정은 새해 Act 1에 걸쳐 순차 적용될 예정이며, 신규 무기는 당분간 추가를 늦추겠다고 밝혔다. 세부 수치와 패치 날짜는 아직 공개되지 않았다.",
+      "whyItMatters": "신규 콘텐츠보다 매칭·랭크 공정성과 요원 밸런스에 개발 자원을 집중하겠다는 방향 전환이다.",
+      "analysis": "경쟁전 이용자에게 중요한 것은 랭크 상승 체감과 매칭 품질이다. 네온 조정의 강도보다 실제 메타와 픽률 변화가 만족도를 가를 수 있다.",
+      "outlook": "2027년 1월 V27 Act 1 패치노트, Radiant 관련 랭크 변경, 네온 조정의 구체 수치와 프로 메타 영향을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "발로란트 공식 개발자 블로그(한국어)",
+          "url": "https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-copilot-80m-weekly-users-report",
+      "category": "AI BUSINESS / ENTERPRISE",
+      "headline": "Microsoft Copilot 주간 이용자 8천만 명 돌파 보도",
+      "facts": "Bloomberg 보도를 인용한 매체들에 따르면 Microsoft의 Copilot은 주간 상업용 이용자 8천만 명을 넘어섰으며 1년 전보다 두 배 이상 증가했다. 해당 수치는 Microsoft 임원 Jacob Andreou가 내부 직원 회의에서 공유한 것으로 전해졌다. 무료와 유료 이용자를 모두 포함하며, Microsoft가 6월 공개한 유료 Copilot 사용자 3천만 명과는 다른 지표다. Microsoft는 Bloomberg의 수치 확인 요청에 공식 논평을 내지 않은 것으로 보도됐다.",
+      "whyItMatters": "기업용 AI 비서가 실제 업무에서 얼마나 자주 쓰이는지 보여주는 지표지만, 유료 전환이나 매출을 직접 뜻하지는 않는다.",
+      "analysis": "주간 이용자 수는 도달 범위를 보여줄 뿐 좌석당 비용 절감이나 반복 업무 자동화의 실질 성과를 증명하지 않는다. 기업 고객은 사용량보다 업무 결과와 유료 유지율을 따져야 한다.",
+      "outlook": "향후 6~24개월에는 Microsoft의 공식 유료 사용자 공개, Copilot 사용 기업의 갱신률, 실제 생산성·비용 절감 지표가 다음 관전 포인트다.",
+      "status": "unconfirmed",
+      "sources": [
+        {
+          "name": "The Information",
+          "url": "https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users/"
+        },
+        {
+          "name": "Quartz (Bloomberg 보도 인용)",
+          "url": "https://qz.com/microsoft-copilot-80-million-weekly-users-121626"
+        }
+      ]
+    }
+  ]
+}
