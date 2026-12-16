@@ -1,216 +1,240 @@
 {
-  "date": "2026-12-16",
-  "edition": 76,
+  "date": "2026-12-17",
+  "edition": 77,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "AI 칩의 국경·코딩 에이전트의 실행력·서울 로보택시",
-  "deckSubtitle": "NVIDIA 중국 출하 중단부터 Codex 자동화와 국내 무인택시 실증까지",
+  "deckTitle": "AI의 안전·데이터센터 광통신·반도체 공급망",
+  "deckSubtitle": "구글의 아동 AI 합의부터 AWS 광연결 투자와 애플 메모리 계약까지",
   "top3": [
-    "nvidia-pauses-china-ai-chip-shipments",
-    "codex-cloud-agent-workflows",
-    "seoul-driverless-robotaxi-trial"
+    "google-gemini-children-privacy-settlement",
+    "stmicro-aws-optical-laser-deal",
+    "apple-micron-us-memory-partnership"
   ],
-  "dailyAnalysis": "오늘은 AI 기술 경쟁의 무게중심이 모델 성능만이 아니라 칩 공급망·개발 에이전트의 실제 실행력·현실 세계 배치로 넓어지는 흐름이 뚜렷하다. NVIDIA의 중국향 AI 칩 출하 중단은 지정학이 공급망을 직접 흔드는 사례이고, Codex의 클라우드 작업 실행과 터미널 에이전트의 인간 인계 기능은 개발 자동화가 운영 단계로 이동하고 있음을 보여준다. 서울 로보택시 실증과 한국·프랑스의 AI 인프라 지원은 AI를 서비스와 국가 전략으로 끌어내리고 있다.",
-  "recap": "AI 경쟁은 모델을 넘어 칩·현장·실행 인프라로 번진다.",
+  "dailyAnalysis": "오늘의 기술 산업은 AI 기능을 얼마나 빠르게 배포하느냐만큼, 그 책임과 물리적 기반을 어떻게 감당하느냐가 중요해지고 있음을 보여준다. 구글의 아동 AI 관련 FTC 합의와 여러 주의 AI 기업 제소는 제품 설계·안전 검증을 법적 책임의 영역으로 끌어오고 있다. 동시에 AWS의 광통신용 레이저 조달과 애플·마이크론의 미국 메모리 생산 계약은 AI 데이터센터와 모바일 반도체 공급망의 병목을 선점하려는 움직임이다.",
+  "recap": "AI의 확장은 안전 규칙과 칩·광통신 인프라를 다시 짠다.",
   "cover": {
-    "stat": "공급망·에이전트·로보택시",
-    "title": "AI 경쟁의 전장이 넓어졌다",
-    "subtitle": "NVIDIA의 중국 출하 중단, Codex의 클라우드 실행, 서울의 무인택시"
+    "stat": "안전·광통신·메모리",
+    "title": "AI 경쟁의 진짜 비용이 드러났다",
+    "subtitle": "구글의 책임, AWS의 광연결, 애플의 메모리 공급망"
   },
   "stories": [
     {
-      "id": "nvidia-pauses-china-ai-chip-shipments",
-      "category": "AI HARDWARE / GEOPOLITICS",
-      "headline": "NVIDIA, 중국에 팔 수 있던 AI 칩도 출하 중단",
-      "facts": "Reuters는 12월 15일 복수의 관계자를 인용해 NVIDIA가 미국 수출 규정상 판매가 허용된 일부 AI 칩의 중국 출하를 중단했다고 보도했다. 대상에는 L20, RTX Pro 5000, RTX Pro 6000D 등이 포함된 것으로 전해졌다. 새 RTX Pro 5500의 12월 예정 물량도 취소됐으며, 256장 연결 랙 시스템의 판매 계획 역시 중단된 것으로 보도됐다. NVIDIA는 중단 이유와 기간을 공개적으로 설명하지 않았고, 회사의 공식 확인도 아직 나오지 않았다.",
-      "whyItMatters": "수출 규정에 맞춘 제품조차 공급이 끊기면 중국 AI 인프라와 NVIDIA의 지역 매출 전략이 동시에 흔들린다.",
-      "analysis": "칩 성능보다 수출 허가의 지속 가능성과 공급 안정성이 고객의 구매 결정에 더 큰 변수가 될 수 있다.",
-      "outlook": "12월 17일 예정된 미 상무장관 의회 증언, NVIDIA의 공식 설명, 중국 고객사의 대체 조달 움직임을 확인해야 한다.",
+      "id": "google-gemini-children-privacy-settlement",
+      "category": "AI POLICY / PRIVACY",
+      "headline": "구글, 아동 AI 관련 FTC에 10억 달러 합의",
+      "facts": "미국 연방거래위원회(FTC)는 2026년 12월 16일 구글이 아동 개인정보 보호 규정 위반 혐의를 해결하기 위해 10억 달러를 지급하는 합의안을 발표했다. FTC는 구글이 13세 미만 계정에 Gemini와 검색의 AI 기능을 부모 동의·충분한 고지 없이 기본 활성화했다고 주장했다. 합의안에는 부모와 학교가 AI 기능이 없는 일반 검색을 선택하고 Gemini를 끌 수 있는 통제권을 제공하는 내용이 포함됐다. 구글은 잘못을 인정하지 않았으며, 합의안은 법원의 승인 절차를 거쳐야 한다.",
+      "whyItMatters": "AI를 기본 기능으로 끼워 넣는 제품 설계도 아동 보호·동의·선택권에 관한 법적 책임을 피할 수 없다는 신호다.",
+      "analysis": "AI 서비스의 확산 속도보다 연령별 기본값과 부모 통제 설계가 기업 리스크를 좌우하는 사례다. 특히 학교·가정용 제품은 ‘옵트아웃’의 실효성이 중요해질 수 있다.",
+      "outlook": "향후 6~24개월에는 법원 승인, 실제 부모·학교용 비AI 검색 제공, 다른 플랫폼의 아동 AI 기본값 정책과 규제 대응이 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "미국 FTC 공식 발표",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        }
+      ],
+      "card": {
+        "stat": "10억 달러",
+        "headline": "구글, 아동 AI 합의금 기록",
+        "what": "FTC는 아동 계정의 Gemini·검색 AI 기본 활성화 문제로 구글과 10억 달러 합의안을 발표했다.",
+        "why": "AI 기본값에도 부모 동의와 실질적 선택권이 요구된다.",
+        "next": "법원 승인과 학교·가정용 비AI 검색 제공을 확인하자.",
+        "hook": "AI를 기본으로 켜는 시대, 책임도 기본값이 된다"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Google-gemini-icon.svg/1280px-Google-gemini-icon.svg.png",
+        "credit": "Rolexsyntax / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "stmicro-aws-optical-laser-deal",
+      "category": "AI HARDWARE / PHOTONICS",
+      "headline": "AWS, AI 데이터센터용 레이저 칩에 수십억 달러 계약",
+      "facts": "STMicroelectronics는 12월 16일 Amazon Web Services와 데이터센터 광연결용 레이저 제품을 공급하는 다년간 수십억 달러 규모의 계약을 발표했다. 대상은 AI 데이터센터의 광통신 연결에 쓰이는 인듐인화물(InP) 연속파 레이저다. ST는 프랑스 Almae Technologies의 레이저 기술과 생산 역량을 인수하고, 프랑스 Tours 공장에 2억5천만 달러 이상을 투자해 수억 개의 레이저 생산을 추진한다고 밝혔다. 별도 워런트 계약으로 AWS는 ST 지분을 추가 취득할 수 있으며, Reuters는 잠재 지분이 최대 4.3% 수준이 될 수 있다고 전했다.",
+      "whyItMatters": "AI 데이터센터의 병목이 GPU 연산뿐 아니라 랙·서버 사이 데이터를 옮기는 연결 기술로 확대되고 있다.",
+      "analysis": "광연결은 전력·대역폭·거리 측면에서 구리 배선의 한계를 보완할 수 있다. 다만 생산 수율과 실제 데이터센터 배치 속도가 계약 규모를 매출로 바꾸는 관건이다.",
+      "outlook": "향후 6~24개월에는 ST의 생산 증설 일정, AWS 광연결 플랫폼 적용 규모, 레이저 공급망의 수율과 경쟁사 대응을 지켜볼 필요가 있다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "STMicroelectronics 공식 발표",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
+        }
+      ],
+      "card": {
+        "stat": "수십억 달러 계약",
+        "headline": "AI 데이터센터, 빛으로 연결",
+        "what": "ST가 AWS에 광통신용 레이저를 공급하고 프랑스 생산시설에 2억5천만 달러 이상 투자한다.",
+        "why": "AI 인프라 경쟁이 GPU에서 데이터 이동·전력 효율로 넓어진다.",
+        "next": "대량생산 수율과 AWS 데이터센터 적용 속도를 보자.",
+        "hook": "다음 AI 병목은 칩 사이의 데이터 길이다"
+      }
+    },
+    {
+      "id": "apple-micron-us-memory-partnership",
+      "category": "MOBILE HARDWARE / SEMICONDUCTORS",
+      "headline": "애플·마이크론, 미국산 메모리에 85억 달러 약정",
+      "facts": "애플과 마이크론은 12월 16일 약 85억 달러 규모의 직접 구매 약정을 포함한 전략적 계약을 발표했다. 양사는 애플 자체 5G 모뎀에 들어갈 메모리 솔루션을 공동 개발하며, 마이크론 버지니아주 매너서스 공장에서 생산할 계획이다. 해당 제품은 1-alpha 공정 기반 LPDDR5X로, 미국 내 LPDDR5X 생산은 처음이라고 양사는 밝혔다. 생산은 2028년 시작해 2030년 이후까지 이어질 전망이며, 마이크론은 공장 확장에 10억 달러 이상을 투자한다고 발표했다.",
+      "whyItMatters": "애플의 자체 모뎀 전략과 미국 내 메모리 생산이 연결되며 모바일 핵심 부품 공급망의 지역화가 구체화된다.",
+      "analysis": "이번 계약은 당장 아이폰 가격이나 성능을 바꾸기보다 2028년 이후 공급망 안정성과 미국 제조 역량을 확보하려는 장기 투자에 가깝다.",
+      "outlook": "향후 6~24개월에는 마이크론 증설 진행, 애플 자체 모뎀 세대별 적용 범위, 실제 수율과 양산 일정 변경 여부가 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "name": "Micron 공식 발표",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+        }
+      ],
+      "card": {
+        "stat": "약 85억 달러",
+        "headline": "애플 메모리, 미국에서 만든다",
+        "what": "애플과 마이크론이 자체 5G 모뎀용 LPDDR5X 메모리 생산을 위한 장기 계약을 맺었다.",
+        "why": "모뎀·메모리까지 애플 공급망의 수직 통합이 넓어진다.",
+        "next": "2028년 양산 준비와 실제 자체 모뎀 탑재 제품을 보자.",
+        "hook": "아이폰 핵심 메모리의 생산지가 바뀐다"
+      }
+    },
+    {
+      "id": "us-states-frontier-ai-safety-lawsuit",
+      "category": "AI POLICY / SAFETY",
+      "headline": "미국 4개 주, 주요 AI 기업에 독립 안전감독 요구",
+      "facts": "켄터키·뉴멕시코·뉴햄프셔·로드아일랜드주 법무장관은 12월 16일 OpenAI, Anthropic, Google, Meta, SpaceX 및 중국 AI 기업들을 상대로 연방 소송을 제기했다. 주 정부들은 고위험 AI 시스템의 개발·출시를 독립 전문가가 안전성을 확인할 때까지 제한해 달라고 법원에 요청했다. 소장은 AI 시스템의 위험한 행동과 기업 내부 안전 검토에 관한 의혹을 제기하지만, 이는 아직 법원에서 입증된 사실이 아니다. Anthropic은 독립 평가와 법적 감독을 지지하면서도 소송의 주장에는 이의를 제기했다.",
+      "whyItMatters": "AI 안전 검증을 기업 자율 정책에서 외부 감독·법적 책임으로 옮기려는 움직임이 본격화된다.",
+      "analysis": "이번 소송은 기술적 안전 기준을 법원이 직접 정할 수 있는지 시험한다. 개발 중단 요구가 받아들여질지는 불확실하지만, 출시 전 독립 평가 요구는 업계 표준 논의에 영향을 줄 수 있다.",
+      "outlook": "향후 6~24개월에는 관할권·가처분 판단, 독립 감사 기준, 연방정부와 주 정부 규제 권한 충돌을 살펴봐야 한다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-decision-2",
+      "category": "AI MODELS / DEVELOPER TOOLS",
+      "headline": "구글, 분류·판단에 특화한 Gemini Decision 2 공개",
+      "facts": "Google DeepMind는 12월 15일 Gemini Decision 2를 공개했다. 텍스트뿐 아니라 이미지·오디오·비디오·PDF를 입력으로 받아 점수화나 선택 같은 판단을 빠르게 수행하도록 설계됐다. Google은 Artificial Analysis Decision Index에서 선두권 성능을 기록했고 이전 버전보다 속도와 정확도가 개선됐다고 설명했다. Google AI Studio와 Gemini for business 공개 프리뷰에서 사용할 수 있으며 입력 토큰 가격은 100만 개당 0.10달러라고 발표했다.",
+      "whyItMatters": "에이전트 시스템에서 매번 긴 답변을 생성하지 않고 저렴한 판단 모델로 분류·검증·라우팅을 처리할 선택지가 생긴다.",
+      "analysis": "에이전트의 총비용은 메인 모델 성능만으로 결정되지 않는다. 작은 판단 작업을 별도 모델로 분리하면 비용과 지연을 줄일 수 있지만, 오류가 전체 워크플로로 전파되지 않도록 검증해야 한다.",
+      "outlook": "향후 6~24개월에는 실제 API 사용량, 멀티모달 판단의 재현성, 에이전트 라우터·평가 파이프라인에서의 채택을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Google 공식 발표",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-voice-conversations",
+      "category": "DEVELOPER TOOLS / AI AGENTS",
+      "headline": "Claude Code, 웹·데스크톱에서 음성 코딩 대화 지원",
+      "facts": "Anthropic은 12월 15일 Claude Code의 음성 대화 기능을 베타로 공개했다. 사용자는 웹 또는 데스크톱 세션에서 ‘Talk to Claude’를 선택해 말로 작업을 지시하고 진행 상황을 음성으로 주고받을 수 있다. 기능은 로컬 세션과 클라우드 세션 모두에서 동작하며 Pro·Max·Ultra·Team 요금제 대상이다. 텍스트 프롬프트 대신 음성을 기본 입력으로 강제하는 기능은 아니며, 기존 세션 흐름 안에 음성 상호작용을 추가한 형태다.",
+      "whyItMatters": "개발 에이전트가 코드 작성뿐 아니라 작업 설명·수정 지시·결과 확인까지 음성 중심으로 이어질 수 있다.",
+      "analysis": "음성 코딩의 진짜 효용은 타이핑을 없애는 것보다 화면을 보며 손을 쓰기 어려운 상황이나 긴 작업 맥락을 자연어로 조정하는 데 있을 수 있다.",
+      "outlook": "향후 6~24개월에는 한국어 지원, 음성 인식 정확도, 코드 diff 확인과 승인 UX, 장시간 세션에서의 대화 맥락 유지가 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Anthropic Claude Changelog",
+          "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+        }
+      ]
+    },
+    {
+      "id": "nyt-google-ai-content-license",
+      "category": "AI BUSINESS / COPYRIGHT",
+      "headline": "뉴욕타임스, 구글 AI 제품에 기사 콘텐츠 라이선스",
+      "facts": "The New York Times는 12월 15일 구글과 AI 콘텐츠 사용 계약을 체결했다고 밝혔다. 계약에 따라 구글은 NYT 콘텐츠를 AI 제품과 서비스에 사용할 수 있게 됐으며, Reuters는 구체적인 금액과 세부 조건은 공개되지 않았다고 전했다. NYT는 저널리즘의 가치를 인정하는 파트너십에 참여한다는 기존 입장과 부합한다고 설명했다. NYT는 다른 AI 기업들을 상대로 저작권 소송도 진행하고 있어, 라이선스 계약과 법적 대응을 병행하는 모습이다.",
+      "whyItMatters": "언론 콘텐츠가 AI 학습·검색 답변에 쓰일 때 무단 이용 소송뿐 아니라 유료 라이선스 시장도 함께 커지고 있다.",
+      "analysis": "대형 언론사와 플랫폼 간 계약은 개별 협상력을 높일 수 있지만, 중소 매체와 창작자에게 돌아가는 보상 구조는 별개의 문제다.",
+      "outlook": "향후 6~24개월에는 계약의 실제 사용 범위, AI 답변 내 출처 표시·트래픽 변화, 다른 언론사들의 라이선스 협상과 소송 결과를 지켜보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216073000009"
+        }
+      ]
+    },
+    {
+      "id": "aws-agentcore-guardrails-policy-controls",
+      "category": "AI AGENTS / ENTERPRISE SECURITY",
+      "headline": "AWS AgentCore, 에이전트 입력·출력·도구 결과까지 검사",
+      "facts": "AWS는 12월 15일 Amazon Bedrock AgentCore Policy Authoring에 Bedrock Guardrails의 새로운 효과를 추가했다고 발표했다. 자연어로 작성한 정책을 Dogwood 정책으로 변환해 모델 입력과 출력, 지원되는 추론 API의 응답을 검사할 수 있다. 에이전트가 도구에서 받은 결과를 다시 모델에 전달하기 전에 확인하는 기능도 포함됐다. AWS는 민감 정보 마스킹, 응답 차단, 스트리밍 중단 등 정책 효과를 통해 애플리케이션 코드 바깥에서 통제를 적용할 수 있다고 설명했다.",
+      "whyItMatters": "기업용 에이전트가 여러 도구를 연결할수록 프롬프트뿐 아니라 도구 출력과 실행 단계까지 중앙에서 통제해야 한다.",
+      "analysis": "보안 정책을 에이전트 코드마다 직접 구현하는 방식은 유지보수와 우회 위험이 크다. 외부 정책 계층은 관리에 유리하지만 지연·오탐·지원 API 범위를 측정해야 한다.",
+      "outlook": "향후 6~24개월에는 실제 고객 적용 사례, 정책 오탐률, 도구 호출 지연, 타사 모델·가드레일과의 상호운용성이 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
+        }
+      ]
+    },
+    {
+      "id": "valorant-v27-competitive-roadmap",
+      "category": "GAMING / VALORANT",
+      "headline": "발로란트 V27, 경쟁전 개선과 네온 하향 예고",
+      "facts": "Riot Games의 발로란트 게임 디렉터 Joe Lee는 12월 16일 개발자 연말 메시지에서 2027년 V27 방향을 공개했다. 경쟁전과 랭크 진행 경험을 최우선 과제로 삼고, 1월에 Radiant 이용자를 포함한 경쟁전 시스템 개선을 예고했다. 네온을 포함한 일부 요원 밸런스 조정은 새해 Act 1에 걸쳐 순차 적용될 예정이며, 신규 무기는 당분간 추가를 늦추겠다고 밝혔다. 세부 수치와 패치 날짜는 아직 공개되지 않았다.",
+      "whyItMatters": "신규 콘텐츠보다 매칭·랭크 공정성과 요원 밸런스에 개발 자원을 집중하겠다는 방향 전환이다.",
+      "analysis": "경쟁전 이용자에게 중요한 것은 랭크 상승 체감과 매칭 품질이다. 네온 조정의 강도보다 실제 메타와 픽률 변화가 만족도를 가를 수 있다.",
+      "outlook": "2027년 1월 V27 Act 1 패치노트, Radiant 관련 랭크 변경, 네온 조정의 구체 수치와 프로 메타 영향을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "발로란트 공식 개발자 블로그(한국어)",
+          "url": "https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-copilot-80m-weekly-users-report",
+      "category": "AI BUSINESS / ENTERPRISE",
+      "headline": "Microsoft Copilot 주간 이용자 8천만 명 돌파 보도",
+      "facts": "Bloomberg 보도를 인용한 매체들에 따르면 Microsoft의 Copilot은 주간 상업용 이용자 8천만 명을 넘어섰으며 1년 전보다 두 배 이상 증가했다. 해당 수치는 Microsoft 임원 Jacob Andreou가 내부 직원 회의에서 공유한 것으로 전해졌다. 무료와 유료 이용자를 모두 포함하며, Microsoft가 6월 공개한 유료 Copilot 사용자 3천만 명과는 다른 지표다. Microsoft는 Bloomberg의 수치 확인 요청에 공식 논평을 내지 않은 것으로 보도됐다.",
+      "whyItMatters": "기업용 AI 비서가 실제 업무에서 얼마나 자주 쓰이는지 보여주는 지표지만, 유료 전환이나 매출을 직접 뜻하지는 않는다.",
+      "analysis": "주간 이용자 수는 도달 범위를 보여줄 뿐 좌석당 비용 절감이나 반복 업무 자동화의 실질 성과를 증명하지 않는다. 기업 고객은 사용량보다 업무 결과와 유료 유지율을 따져야 한다.",
+      "outlook": "향후 6~24개월에는 Microsoft의 공식 유료 사용자 공개, Copilot 사용 기업의 갱신률, 실제 생산성·비용 절감 지표가 다음 관전 포인트다.",
       "status": "unconfirmed",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-        }
-      ],
-      "card": {
-        "stat": "중국향 출하 중단",
-        "headline": "NVIDIA, 중국 공급에 제동",
-        "what": "미국 규정상 판매 가능했던 L20·RTX Pro 계열 칩 출하도 중단됐다고 Reuters가 보도했다.",
-        "why": "수출 규정이 실제 AI 컴퓨팅 공급망을 직접 흔든다.",
-        "next": "NVIDIA의 공식 설명과 미 의회 청문회 이후 정책 변화를 보자.",
-        "hook": "허용된 칩도 멈췄다"
-      }
-    },
-    {
-      "id": "codex-cloud-agent-workflows",
-      "category": "DEVELOPER TOOLS / AI AGENTS",
-      "headline": "Codex, 스크립트에서 클라우드 작업을 직접 실행",
-      "facts": "OpenAI Codex CLI 0.175.0은 12월 9일 `codex exec --cloud`를 추가해 스크립트에서 클라우드 작업을 시작하고 기존 스레드를 재개하며 JSON 이벤트를 스트리밍할 수 있게 했다. 0.177.0은 Cloud 안에서 설치된 ChatGPT 플러그인을 검색하는 `/plugins`, 대화·사이드 채팅·Command Center 작업 전환, 관리형 게이트웨이를 통한 OpenTelemetry 내보내기를 추가했다. 0.177.3에서는 GPT-6.3 Astra가 번들 카탈로그의 기본 모델이 됐다. 0.177.4는 12월 12일 배포된 후속 버전이다.",
-      "whyItMatters": "Codex가 대화형 코딩 보조를 넘어 CI·스크립트·관측 시스템에 연결되는 자동화 구성요소로 확장된다.",
-      "analysis": "개발팀은 에이전트 호출을 파이프라인에 넣을 수 있지만, 재시도·권한·비용 한도·로그 추적을 기존 작업처럼 관리해야 한다.",
-      "outlook": "향후 6~24개월에는 클라우드 작업의 안정성, 조직별 권한 통제, OpenTelemetry 기반 감사와 비용 추적이 도입 여부를 가를 것이다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "OpenAI Codex Changelog",
-          "url": "https://learn.chatgpt.com/docs/changelog?site_locale=en"
+          "name": "The Information",
+          "url": "https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users/"
         },
         {
-          "name": "OpenAI Developers",
-          "url": "https://developers.openai.com/codex/cli/"
-        }
-      ],
-      "card": {
-        "stat": "codex exec --cloud",
-        "headline": "Codex가 스크립트에서 돈다",
-        "what": "CLI가 클라우드 작업 시작·재개·JSON 스트리밍을 지원하고 관측 데이터 내보내기도 추가했다.",
-        "why": "에이전트 작업을 CI와 개발 자동화에 연결하기 쉬워진다.",
-        "next": "실패 복구·권한·비용 추적이 실제 팀 환경에서 검증되는지 보자.",
-        "hook": "터미널 명령 하나로 클라우드 에이전트"
-      }
-    },
-    {
-      "id": "seoul-driverless-robotaxi-trial",
-      "category": "ROBOTICS / MOBILITY / KOREA",
-      "headline": "서울 상암에서 운전석 빈 로보택시 운행 시작",
-      "facts": "12월 15일 서울 상암 디지털미디어시티에서 국내 첫 운전석이 비어 있는 자율주행 택시 시범 운행이 시작됐다. 라이드플럭스의 자율주행 소프트웨어를 탑재한 현대차 제네시스 GV80이 평일 오전 10시부터 오후 5시까지 제한 구역에서 운행하며, 초기에는 무료다. 비상 대응을 위해 안전요원이 조수석에 탑승하고 관제센터가 차량을 실시간 감시한다. 서울시는 차량과 운행 구역을 확대해 2028년 강남 등 주요 지역 진출과 안전요원 제거·유료화를 목표로 제시했다.",
-      "whyItMatters": "국내 자율주행이 시험장 중심에서 일반 시민이 실제로 호출해 타는 공공 서비스 단계로 넘어간다.",
-      "analysis": "이번 단계의 핵심은 완전 무인 여부보다 도심 복잡성 속에서 운행 범위와 안전성을 얼마나 빠르게 넓히는지다.",
-      "outlook": "2027년 차량 추가, 운행 구역 확대, 악천후 대응과 사고·개입 기록, 2028년 안전요원 제거 목표의 현실성을 지켜보자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/driverless-taxi-begins-service-seoul-south-korea-chases-us-china-2026-12-15/"
-        },
-        {
-          "name": "대한민국 정책브리핑 Korea.net",
-          "url": "https://www.korea.net/NewsFocus/Sci-Tech/view?articleId=304601"
-        }
-      ],
-      "card": {
-        "stat": "서울 상암 시범 운행",
-        "headline": "서울에도 운전석 빈 택시",
-        "what": "라이드플럭스·현대차 기반 로보택시가 상암 제한 구역에서 시민 대상 무료 운행을 시작했다.",
-        "why": "자율주행이 국내 도심의 실제 승객 서비스로 진입한다.",
-        "next": "운행 구역 확대와 안전요원 제거 목표가 계획대로 진행되는지 보자.",
-        "hook": "운전석은 비었지만 택시는 달린다"
-      }
-    },
-    {
-      "id": "memory-chip-price-cycle-2028",
-      "category": "SEMICONDUCTORS / PC HARDWARE",
-      "headline": "메모리 가격, 2027년 정점 뒤 2028년 하락 전망",
-      "facts": "Omdia는 AI 데이터센터 수요로 2027년 사상 최악의 메모리 공급 부족이 예상되지만, 2028년에는 생산 확대와 AI 인프라 투자 둔화로 공급이 수요를 웃돌 수 있다고 전망했다. Reuters가 전한 Omdia 발표에서 범용 DRAM 가격은 2026년 322%, 2027년 30% 상승한 뒤 2028년 12%, 2029년 30% 하락할 것으로 예측됐다. DRAM 생산 증가율은 2027년 22%에서 2028년 23%, 2029년 27%로 높아질 전망이다. 이는 시장조사업체의 전망이며 삼성전자·SK하이닉스는 공급 부족이 더 오래 지속될 수 있다는 더 낙관적인 전망을 내놓은 바 있다.",
-      "whyItMatters": "메모리 가격 사이클은 PC·노트북·스마트폰 가격과 제조사 원가에 직접 영향을 준다.",
-      "analysis": "AI 서버용 HBM과 범용 DRAM의 수급이 다르게 움직일 수 있어 ‘메모리 가격’ 하나로 시장 전체를 판단하면 안 된다.",
-      "outlook": "2027년 증설 속도, 데이터센터 투자 계획, HBM과 일반 DRAM의 가격 격차를 함께 확인해야 한다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/"
-        }
-      ]
-    },
-    {
-      "id": "mistral-france-ai-infrastructure-loan",
-      "category": "AI BUSINESS / EUROPE",
-      "headline": "프랑스, Mistral AI 컴퓨팅 시설 대출 절반 보증",
-      "facts": "프랑스 정부는 Mistral AI의 파리 남부 컴퓨팅 시설 건설을 위한 2억 2,900만 유로 대출 중 절반을 보증하기로 했다. 보증 규모는 1억 1,450만 유로이며 Bpifrance Assurance Export가 전략 프로젝트 보증을 관리한다. BNP Paribas, Crédit Agricole CIB, Natixis CIB, HSBC, La Banque Postale과 Bpifrance가 대출에 참여한다. Reuters는 프랑스 정부가 AI 프로젝트에 이런 방식의 지원을 제공하는 첫 사례라고 전했다.",
-      "whyItMatters": "유럽이 AI 모델 개발뿐 아니라 컴퓨팅 인프라의 소유·조달까지 산업 정책으로 다루기 시작했다.",
-      "analysis": "유럽 AI 독립성은 모델 성능뿐 아니라 GPU 확보, 전력, 데이터센터 가동률과 자금 조달 능력에 달려 있다.",
-      "outlook": "시설 완공 일정, 실제 확보되는 가속기 규모, 정부·기업 고객 계약과 운영비 회수 여부를 지켜보자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ai-startup-mistral-receives-france-guarantee-229-million-infrastructure-loan-2026-12-15/"
-        }
-      ]
-    },
-    {
-      "id": "hygon-china-compute-shortage",
-      "category": "AI HARDWARE / CHINA",
-      "headline": "중국 칩 업체 회장 “향후 3~5년 컴퓨팅 부족 심화”",
-      "facts": "중국 반도체 기업 Hygon의 리쥔 회장은 중국의 가용 컴퓨팅 파워가 향후 3~5년 매우 제약될 것이라고 말했다고 Reuters가 보도했다. 그는 개별 칩의 한계를 시스템 수준의 역량으로 보완해야 한다고 강조했다. Hygon은 올해 상반기 AI 칩 6만 9,000개를 출하했고 IDC 기준 중국 가속기 시장 점유율은 약 3%로 전해졌다. 리 회장은 중국 컴퓨팅 산업이 2027년 발전의 황금기를 맞을 것이라고도 전망했다.",
-      "whyItMatters": "중국의 AI 경쟁은 자체 칩 설계뿐 아니라 대규모 시스템 통합과 공급량 확보가 병목이 될 수 있다.",
-      "analysis": "칩 단품 벤치마크보다 네트워크·메모리·소프트웨어를 포함한 시스템 성능이 중국 내 경쟁력을 좌우할 가능성이 높다.",
-      "outlook": "중국산 가속기의 실제 출하량, 클러스터 규모, 소프트웨어 생태계와 전력 효율을 추적할 필요가 있다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/chipmaker-hygons-chair-warns-chinas-computing-power-crunch-over-next-3-5-years-2026-12-15/"
-        }
-      ]
-    },
-    {
-      "id": "korea-ai-for-all-domestic-agents",
-      "category": "AI PRODUCTS / KOREA",
-      "headline": "한국 ‘AI for All’, 국내 모델 기반 무료 AI 서비스 시작",
-      "facts": "과학기술정보통신부는 SK텔레콤·KT·카카오와 함께 국내 AI 모델을 사용하는 무료 정부 지원 서비스 ‘AI for All’을 공개하고 12월 15일부터 앱·웹 등에서 제공을 시작했다. SKT 에이전트는 정기 브리핑과 전화·예약을 지원하고, 카카오 서비스는 본인 확인과 승인 절차를 거쳐 공공 증명서 발급과 기차표 예약을 돕는다. KT는 부동산·금융·복지 등 7개 분야의 특화 에이전트를 제공한다. 정부는 2027년 예산에 약 2,500억 원을 배정했고 12월 15~30일 공개 시험으로 정확성·편향·안전성 의견을 수집한다.",
-      "whyItMatters": "국내 AI가 민간 챗봇 경쟁을 넘어 공공 서비스와 생활 업무 대행으로 확장된다.",
-      "analysis": "무료 접근성은 강점이지만 실제 경쟁력은 국내 모델의 정확도, 개인정보 처리, 외부 서비스 연동의 안정성에서 판가름 날 것이다.",
-      "outlook": "공개 시험 결과, 지원 지역·서비스 확대, 에이전트가 실제 민원·예약 업무를 얼마나 정확히 완료하는지 확인하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
-        }
-      ]
-    },
-    {
-      "id": "siemens-mendix-headless-agentic-development",
-      "category": "DEVELOPER TOOLS / ENTERPRISE",
-      "headline": "Siemens Mendix, IDE 없이 코딩 에이전트로 앱 수정 지원",
-      "facts": "Siemens는 12월 15일 Mendix의 ‘headless development’를 발표했다. 개발자는 Mendix Studio Pro를 실행하지 않고도 선호하는 AI 코딩 에이전트와 도구를 이용해 Mendix 애플리케이션을 만들고 수정할 수 있다. Siemens는 앱을 공통 기반 위에서 유지해 보안·거버넌스·배포 관리를 제공하는 방향이라고 설명했다. 이번 발표는 기업용 에이전트가 기존 로우코드 플랫폼의 작업 흐름에 직접 연결되는 사례다.",
-      "whyItMatters": "기업은 특정 AI 편집기에 종속되지 않고 기존 앱 플랫폼의 통제 체계를 유지하면서 에이전트를 도입할 수 있다.",
-      "analysis": "에이전트 선택의 자유보다 중요한 것은 생성된 변경사항을 기존 승인·테스트·배포 체계 안에 넣을 수 있는지다.",
-      "outlook": "실제 지원 에이전트 목록, 감사 로그, 권한 모델과 대규모 고객의 운영 사례가 다음 검증 포인트다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Siemens 공식 발표",
-          "url": "https://news.siemens.com/en-us/siemens-mendix-headless/"
-        }
-      ]
-    },
-    {
-      "id": "charm-crush-1-terminal-agent",
-      "category": "DEVELOPER TOOLS / OPEN SOURCE",
-      "headline": "Crush 1.0, AI가 하던 터미널 키보드를 사람에게 넘긴다",
-      "facts": "Charm의 터미널 코딩 에이전트 Crush 1.0은 12월 10일 공개됐다. 새 인터랙티브 터미널은 에이전트가 Python REPL, git commit, 인증 도구 같은 대화형 프로그램을 실행하다가 비밀번호·2단계 인증·커밋 메시지 입력이 필요하면 키보드 제어권을 사용자에게 넘길 수 있다. Crush는 여러 모델을 선택하거나 세션 중 모델을 바꾸는 기능, MCP 서버 확장, 세션 요약 개선도 제공한다. Windows·macOS·Linux와 Android 등 다양한 터미널 환경을 지원한다고 프로젝트 측은 설명한다.",
-      "whyItMatters": "AI 코딩 도구에서 사람만 입력해야 하는 비밀정보와 승인 단계를 분리하는 실용적인 UX가 나온다.",
-      "analysis": "완전 자동화를 밀어붙이는 것보다 민감한 단계에서 명확히 사람에게 제어권을 돌려주는 방식이 기업 환경에서 더 현실적일 수 있다.",
-      "outlook": "장기 세션에서의 문맥 보존, 비밀정보가 모델 로그에 남지 않는지, MCP 도구 권한 분리가 관전 포인트다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "App Developer Magazine",
-          "url": "https://appdevelopermagazine.com/terminal-coding-agent-crush-1.0-ships/"
-        },
-        {
-          "name": "Crush 공식 문서",
-          "url": "https://crush.charm.land/"
-        }
-      ]
-    },
-    {
-      "id": "ai-assisted-hacking-us-agencies",
-      "category": "AI SECURITY / CYBERSECURITY",
-      "headline": "AI 활용 해킹, 미국 정부기관 약 80곳 침해 정황",
-      "facts": "Reuters가 검토한 자료에 따르면 NASA·미 에너지부·특허청을 포함해 약 80개 연방·주·지방 정부기관이 최근 AI 도구를 활용한 해킹의 피해 목록에 포함됐다. 공격자들은 Microsoft IIS의 최근 공개 취약점을 악용한 것으로 보도됐다. 보안업체 두 곳은 공격자 두 명과 관련된 잠재 피해 규모가 300곳을 넘는다고 추산했지만, Reuters는 침입의 심각도를 즉시 확인할 수 없었다고 밝혔다. 특허청은 침입을 확인했으나 영향은 제한적이고 민감 데이터 유출 증거는 없다고 설명했다.",
-      "whyItMatters": "AI가 공격 자동화 속도를 높이면 널리 쓰이는 서버 취약점 하나가 짧은 시간에 대규모 침해로 이어질 수 있다.",
-      "analysis": "AI 해킹의 위험은 ‘AI가 새로운 공격을 발명한다’기보다 취약점 탐색·확장·반복 작업의 비용을 낮추는 데 있다.",
-      "outlook": "IIS 패치 적용, 침해 범위의 후속 공개, 다른 공격자의 동일 취약점 악용 여부와 기관별 대응 속도를 살펴야 한다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+          "name": "Quartz (Bloomberg 보도 인용)",
+          "url": "https://qz.com/microsoft-copilot-80-million-weekly-users-121626"
         }
       ]
     }
