@@ -1,0 +1,38 @@
+[2026-12-18] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 에이전트에 공통 규격이 생긴다
+무슨 일? Agent Plugins 1.1은 Skills·MCP 설정에 작업 시점별 실행 훅을 묶어 여러 에이전트에서 재사용한다.
+왜 중요? 검사와 자동화 규칙을 도구마다 다시 만들 필요가 줄어든다.
+다음엔? 지원 클라이언트 간 호환성과 훅 권한 통제를 지켜보자.
+
+2. AI 메모리 전쟁, 패키징으로
+무슨 일? Micron이 뉴욕에 미국 첫 첨단 HBM 패키징 시설을 건설한다. 목표 생산 시점은 2031년이다.
+왜 중요? GPU만큼 메모리와 패키징이 AI 인프라의 병목이다.
+다음엔? HBM 세대 전환과 공장 건설·수율 계획을 보자.
+
+3. 몸속 로봇의 길찾기를 학습한다
+무슨 일? PolyU가 의료용 마이크로로봇의 항법 효율과 신뢰성을 높이는 머신러닝 프레임워크 두 가지를 공개했다.
+왜 중요? 표적 약물 전달에는 정밀한 이동과 안전한 제어가 필요하다.
+다음엔? 생체 환경에서의 경로 정확도와 안전성 검증이 관건이다.
+
+오늘 한 줄: 에이전트는 표준화되고, AI의 몸과 기반시설은 더 작고 깊어진다.
+
+출처
+- Vercel 공식 Changelog: https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents
+- Reuters: https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/
+- Reuters 실적·전망 보도: https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/
+- 홍콩 폴리테크닉대 공식 발표: https://www.polyu.edu.hk/media/media-releases/2026/1204_rio_prof-yang-lidong-microrobotics-navigation-medical-applications/
+- Vercel 공식 Changelog: https://vercel.com/changelog/harnessagent-v2-durable-execution
+- Hugging Face 공식 기술 블로그: https://huggingface.co/blog/tokenizers-v1-release
+- Apple Developer — Xcode 27.3 RC Release Notes: https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes
+- Reuters: https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/
+- Reuters: https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/
+- Reuters: https://www.reuters.com/business/samsung-increase-chips-investment-texas-133-billion-2026-12-16/
+- Reuters: https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/
+
+이미지 출처
+- Slide 1/2: Slashme / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:RustCodeOnScreen.jpg · cropped and darkened
+- Slide 2/3: Peellden / Wikimedia Commons · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg · cropped and darkened
+- Slide 3/4: Alessio Costantini / Wikimedia Commons · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Microrobot_1.jpg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
