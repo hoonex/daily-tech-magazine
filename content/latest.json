@@ -1,240 +1,232 @@
 {
-  "date": "2026-12-17",
-  "edition": 77,
+  "date": "2026-12-18",
+  "edition": 78,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "AI의 안전·데이터센터 광통신·반도체 공급망",
-  "deckSubtitle": "구글의 아동 AI 합의부터 AWS 광연결 투자와 애플 메모리 계약까지",
+  "deckTitle": "AI 에이전트의 표준화와 반도체·로봇의 다음 단계",
+  "deckSubtitle": "플러그인 훅부터 HBM 투자, 의료용 마이크로로봇까지",
   "top3": [
-    "google-gemini-children-privacy-settlement",
-    "stmicro-aws-optical-laser-deal",
-    "apple-micron-us-memory-partnership"
+    "agent-plugins-portable-hooks",
+    "micron-hbm-packaging-new-york",
+    "polyu-autonomous-microrobot-navigation"
   ],
-  "dailyAnalysis": "오늘의 기술 산업은 AI 기능을 얼마나 빠르게 배포하느냐만큼, 그 책임과 물리적 기반을 어떻게 감당하느냐가 중요해지고 있음을 보여준다. 구글의 아동 AI 관련 FTC 합의와 여러 주의 AI 기업 제소는 제품 설계·안전 검증을 법적 책임의 영역으로 끌어오고 있다. 동시에 AWS의 광통신용 레이저 조달과 애플·마이크론의 미국 메모리 생산 계약은 AI 데이터센터와 모바일 반도체 공급망의 병목을 선점하려는 움직임이다.",
-  "recap": "AI의 확장은 안전 규칙과 칩·광통신 인프라를 다시 짠다.",
+  "dailyAnalysis": "오늘의 기술 흐름은 AI 에이전트를 특정 제품의 기능에서 여러 도구가 공유하는 실행 생태계로 옮기고, 그 아래의 반도체·로봇 기술을 실제 생산과 응용으로 밀어붙이는 방향이다. 에이전트 플러그인과 복구 가능한 실행 구조는 자동화의 재사용성과 신뢰성을 높이려는 시도다. 동시에 HBM 패키징 투자와 마이크로로봇 연구는 AI·로봇 혁신이 소프트웨어만으로 완성되지 않는다는 점을 보여준다.",
+  "recap": "에이전트는 표준화되고, AI의 몸과 기반시설은 더 작고 깊어진다.",
   "cover": {
-    "stat": "안전·광통신·메모리",
-    "title": "AI 경쟁의 진짜 비용이 드러났다",
-    "subtitle": "구글의 책임, AWS의 광연결, 애플의 메모리 공급망"
+    "stat": "표준화 · HBM · 마이크로로봇",
+    "title": "AI는 이제 혼자 일하지 않는다",
+    "subtitle": "에이전트의 공통 규격부터 차세대 메모리와 의료 로봇까지"
   },
   "stories": [
     {
-      "id": "google-gemini-children-privacy-settlement",
-      "category": "AI POLICY / PRIVACY",
-      "headline": "구글, 아동 AI 관련 FTC에 10억 달러 합의",
-      "facts": "미국 연방거래위원회(FTC)는 2026년 12월 16일 구글이 아동 개인정보 보호 규정 위반 혐의를 해결하기 위해 10억 달러를 지급하는 합의안을 발표했다. FTC는 구글이 13세 미만 계정에 Gemini와 검색의 AI 기능을 부모 동의·충분한 고지 없이 기본 활성화했다고 주장했다. 합의안에는 부모와 학교가 AI 기능이 없는 일반 검색을 선택하고 Gemini를 끌 수 있는 통제권을 제공하는 내용이 포함됐다. 구글은 잘못을 인정하지 않았으며, 합의안은 법원의 승인 절차를 거쳐야 한다.",
-      "whyItMatters": "AI를 기본 기능으로 끼워 넣는 제품 설계도 아동 보호·동의·선택권에 관한 법적 책임을 피할 수 없다는 신호다.",
-      "analysis": "AI 서비스의 확산 속도보다 연령별 기본값과 부모 통제 설계가 기업 리스크를 좌우하는 사례다. 특히 학교·가정용 제품은 ‘옵트아웃’의 실효성이 중요해질 수 있다.",
-      "outlook": "향후 6~24개월에는 법원 승인, 실제 부모·학교용 비AI 검색 제공, 다른 플랫폼의 아동 AI 기본값 정책과 규제 대응이 관전 포인트다.",
+      "id": "agent-plugins-portable-hooks",
+      "category": "AI AGENTS / DEVELOPER TOOLS",
+      "headline": "AI 에이전트 플러그인에 공통 실행 훅이 생겼다",
+      "facts": "Vercel은 12월 16일 Agent Plugins 1.1을 공개하며 플러그인 패키지에 실행 훅을 추가했다. 플러그인은 기존의 Skills와 MCP 서버 설정에 더해 에이전트 작업의 특정 시점에 실행되는 핸들러를 함께 묶을 수 있다. Vercel이 밝힌 지원 클라이언트에는 ChatGPT와 Codex, GitHub Copilot, Google Antigravity, Grok Build, Kiro가 포함된다. 훅은 검사 실행, 추가 문맥 주입, 반복 작업 자동화 등에 쓰일 수 있다.",
+      "whyItMatters": "에이전트마다 같은 검사·보안 규칙을 따로 구현하지 않고 여러 클라이언트에 재사용할 기반이 생긴다.",
+      "analysis": "도구 호출 규격뿐 아니라 작업 전후의 정책과 검증 절차까지 공유하려는 움직임이다. 다만 클라이언트별 훅 실행 순서와 권한 모델이 얼마나 일치하는지가 실제 이식성을 좌우한다.",
+      "outlook": "향후 6~24개월에는 훅 이벤트의 표준화, 플러그인 생태계의 참여사 확대, 악성 훅 방어와 사용자 승인 UX를 확인할 필요가 있다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "미국 FTC 공식 발표",
-          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+          "name": "Vercel 공식 Changelog",
+          "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
         }
       ],
       "card": {
-        "stat": "10억 달러",
-        "headline": "구글, 아동 AI 합의금 기록",
-        "what": "FTC는 아동 계정의 Gemini·검색 AI 기본 활성화 문제로 구글과 10억 달러 합의안을 발표했다.",
-        "why": "AI 기본값에도 부모 동의와 실질적 선택권이 요구된다.",
-        "next": "법원 승인과 학교·가정용 비AI 검색 제공을 확인하자.",
-        "hook": "AI를 기본으로 켜는 시대, 책임도 기본값이 된다"
+        "stat": "공통 플러그인 훅",
+        "headline": "에이전트에 공통 규격이 생긴다",
+        "what": "Agent Plugins 1.1은 Skills·MCP 설정에 작업 시점별 실행 훅을 묶어 여러 에이전트에서 재사용한다.",
+        "why": "검사와 자동화 규칙을 도구마다 다시 만들 필요가 줄어든다.",
+        "next": "지원 클라이언트 간 호환성과 훅 권한 통제를 지켜보자.",
+        "hook": "에이전트도 앱처럼 플러그인을 공유한다"
       },
       "visual": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Google-gemini-icon.svg/1280px-Google-gemini-icon.svg.png",
-        "credit": "Rolexsyntax / Wikimedia Commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/RustCodeOnScreen.jpg",
+        "credit": "Slashme / Wikimedia Commons",
         "license": "CC0 1.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-gemini-icon.svg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RustCodeOnScreen.jpg",
         "reuseAllowed": true,
         "modified": "cropped and darkened"
       }
     },
     {
-      "id": "stmicro-aws-optical-laser-deal",
-      "category": "AI HARDWARE / PHOTONICS",
-      "headline": "AWS, AI 데이터센터용 레이저 칩에 수십억 달러 계약",
-      "facts": "STMicroelectronics는 12월 16일 Amazon Web Services와 데이터센터 광연결용 레이저 제품을 공급하는 다년간 수십억 달러 규모의 계약을 발표했다. 대상은 AI 데이터센터의 광통신 연결에 쓰이는 인듐인화물(InP) 연속파 레이저다. ST는 프랑스 Almae Technologies의 레이저 기술과 생산 역량을 인수하고, 프랑스 Tours 공장에 2억5천만 달러 이상을 투자해 수억 개의 레이저 생산을 추진한다고 밝혔다. 별도 워런트 계약으로 AWS는 ST 지분을 추가 취득할 수 있으며, Reuters는 잠재 지분이 최대 4.3% 수준이 될 수 있다고 전했다.",
-      "whyItMatters": "AI 데이터센터의 병목이 GPU 연산뿐 아니라 랙·서버 사이 데이터를 옮기는 연결 기술로 확대되고 있다.",
-      "analysis": "광연결은 전력·대역폭·거리 측면에서 구리 배선의 한계를 보완할 수 있다. 다만 생산 수율과 실제 데이터센터 배치 속도가 계약 규모를 매출로 바꾸는 관건이다.",
-      "outlook": "향후 6~24개월에는 ST의 생산 증설 일정, AWS 광연결 플랫폼 적용 규모, 레이저 공급망의 수율과 경쟁사 대응을 지켜볼 필요가 있다.",
+      "id": "micron-hbm-packaging-new-york",
+      "category": "AI HARDWARE / MEMORY",
+      "headline": "마이크론, 뉴욕에 HBM 패키징 공장 250억 달러 투자",
+      "facts": "Micron은 12월 17일 뉴욕주 마시(Marcy)에 250억 달러 규모의 고대역폭메모리(HBM) 패키징 시설을 짓겠다고 발표했다. 회사의 첫 미국 내 첨단 HBM 패키징 시설로, 생산 개시는 2031년을 목표로 한다. Micron은 기존 미국 제조·연구 투자 약속과 별도로 이번 투자를 더하며, 시설과 연계된 Wolfspeed와의 6억 달러 계약도 발표했다. AI 가속기는 연산 칩뿐 아니라 대량의 데이터를 빠르게 공급하는 HBM에 크게 의존한다.",
+      "whyItMatters": "AI 칩 공급량을 제한하는 병목이 메모리 생산뿐 아니라 첨단 패키징 능력에도 있다는 점을 보여준다.",
+      "analysis": "2031년 가동은 단기 공급 부족 해소책이 아니라 장기 공급망과 미국 내 패키징 역량을 확보하는 투자다. 실제 수요가 그때까지 얼마나 유지될지, 패키징 기술이 얼마나 빠르게 바뀔지가 중요하다.",
+      "outlook": "향후 6~24개월에는 인허가·건설 진척, HBM 세대 전환, 경쟁사의 패키징 증설과 장기 공급계약을 관찰하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "STMicroelectronics 공식 발표",
-          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
+          "name": "Reuters 실적·전망 보도",
+          "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
         }
       ],
       "card": {
-        "stat": "수십억 달러 계약",
-        "headline": "AI 데이터센터, 빛으로 연결",
-        "what": "ST가 AWS에 광통신용 레이저를 공급하고 프랑스 생산시설에 2억5천만 달러 이상 투자한다.",
-        "why": "AI 인프라 경쟁이 GPU에서 데이터 이동·전력 효율로 넓어진다.",
-        "next": "대량생산 수율과 AWS 데이터센터 적용 속도를 보자.",
-        "hook": "다음 AI 병목은 칩 사이의 데이터 길이다"
+        "stat": "250억 달러",
+        "headline": "AI 메모리 전쟁, 패키징으로",
+        "what": "Micron이 뉴욕에 미국 첫 첨단 HBM 패키징 시설을 건설한다. 목표 생산 시점은 2031년이다.",
+        "why": "GPU만큼 메모리와 패키징이 AI 인프라의 병목이다.",
+        "next": "HBM 세대 전환과 공장 건설·수율 계획을 보자.",
+        "hook": "AI 칩의 속도는 메모리 공장에서 결정된다"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/12-inch_silicon_wafer.jpg",
+        "credit": "Peellden / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
       }
     },
     {
-      "id": "apple-micron-us-memory-partnership",
-      "category": "MOBILE HARDWARE / SEMICONDUCTORS",
-      "headline": "애플·마이크론, 미국산 메모리에 85억 달러 약정",
-      "facts": "애플과 마이크론은 12월 16일 약 85억 달러 규모의 직접 구매 약정을 포함한 전략적 계약을 발표했다. 양사는 애플 자체 5G 모뎀에 들어갈 메모리 솔루션을 공동 개발하며, 마이크론 버지니아주 매너서스 공장에서 생산할 계획이다. 해당 제품은 1-alpha 공정 기반 LPDDR5X로, 미국 내 LPDDR5X 생산은 처음이라고 양사는 밝혔다. 생산은 2028년 시작해 2030년 이후까지 이어질 전망이며, 마이크론은 공장 확장에 10억 달러 이상을 투자한다고 발표했다.",
-      "whyItMatters": "애플의 자체 모뎀 전략과 미국 내 메모리 생산이 연결되며 모바일 핵심 부품 공급망의 지역화가 구체화된다.",
-      "analysis": "이번 계약은 당장 아이폰 가격이나 성능을 바꾸기보다 2028년 이후 공급망 안정성과 미국 제조 역량을 확보하려는 장기 투자에 가깝다.",
-      "outlook": "향후 6~24개월에는 마이크론 증설 진행, 애플 자체 모뎀 세대별 적용 범위, 실제 수율과 양산 일정 변경 여부가 관전 포인트다.",
+      "id": "polyu-autonomous-microrobot-navigation",
+      "category": "ROBOTICS / SCIENCE",
+      "headline": "의료용 마이크로로봇, AI로 더 안전하게 길 찾는다",
+      "facts": "홍콩 폴리테크닉대(PolyU)는 12월 4일 자율 마이크로로봇 내비게이션을 위한 두 가지 머신러닝 프레임워크를 발표했다. 연구진은 학습 효율과 항법의 신뢰성을 높이는 것을 목표로 했으며, 응용 가능성으로 표적 약물 전달 등 생의학 분야를 제시했다. 연구는 마이크로로봇이 복잡한 환경에서 이동할 때 경로 선택과 안전성 판단을 개선하려는 접근이다. 대학 발표는 연구 성과를 소개한 것이며 임상에서 치료 효과가 입증됐다는 뜻은 아니다.",
+      "whyItMatters": "작은 로봇을 인체 안에서 쓰려면 이동 능력뿐 아니라 예측 가능하고 검증 가능한 항법이 필수다.",
+      "analysis": "의료용 마이크로로봇의 상용화 병목은 크기보다 생체 환경에서의 제어·추적·안전성일 수 있다. 학습 효율 향상은 실험실에서 실제 의료 환경으로 넘어가기 위한 한 조각이다.",
+      "outlook": "향후 6~24개월에는 동물·생체 모사 환경 검증, 외부 추적 기술과의 결합, 약물 전달의 정밀도 및 안전성 데이터를 지켜보자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Apple Newsroom",
-          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-        },
-        {
-          "name": "Micron 공식 발표",
-          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+          "name": "홍콩 폴리테크닉대 공식 발표",
+          "url": "https://www.polyu.edu.hk/media/media-releases/2026/1204_rio_prof-yang-lidong-microrobotics-navigation-medical-applications/"
         }
       ],
       "card": {
-        "stat": "약 85억 달러",
-        "headline": "애플 메모리, 미국에서 만든다",
-        "what": "애플과 마이크론이 자체 5G 모뎀용 LPDDR5X 메모리 생산을 위한 장기 계약을 맺었다.",
-        "why": "모뎀·메모리까지 애플 공급망의 수직 통합이 넓어진다.",
-        "next": "2028년 양산 준비와 실제 자체 모뎀 탑재 제품을 보자.",
-        "hook": "아이폰 핵심 메모리의 생산지가 바뀐다"
+        "stat": "AI 자율 항법",
+        "headline": "몸속 로봇의 길찾기를 학습한다",
+        "what": "PolyU가 의료용 마이크로로봇의 항법 효율과 신뢰성을 높이는 머신러닝 프레임워크 두 가지를 공개했다.",
+        "why": "표적 약물 전달에는 정밀한 이동과 안전한 제어가 필요하다.",
+        "next": "생체 환경에서의 경로 정확도와 안전성 검증이 관건이다.",
+        "hook": "미세 로봇이 몸속에서 스스로 길을 찾는다"
+      },
+      "visual": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Microrobot_1.jpg",
+        "credit": "Alessio Costantini / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microrobot_1.jpg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
       }
     },
     {
-      "id": "us-states-frontier-ai-safety-lawsuit",
-      "category": "AI POLICY / SAFETY",
-      "headline": "미국 4개 주, 주요 AI 기업에 독립 안전감독 요구",
-      "facts": "켄터키·뉴멕시코·뉴햄프셔·로드아일랜드주 법무장관은 12월 16일 OpenAI, Anthropic, Google, Meta, SpaceX 및 중국 AI 기업들을 상대로 연방 소송을 제기했다. 주 정부들은 고위험 AI 시스템의 개발·출시를 독립 전문가가 안전성을 확인할 때까지 제한해 달라고 법원에 요청했다. 소장은 AI 시스템의 위험한 행동과 기업 내부 안전 검토에 관한 의혹을 제기하지만, 이는 아직 법원에서 입증된 사실이 아니다. Anthropic은 독립 평가와 법적 감독을 지지하면서도 소송의 주장에는 이의를 제기했다.",
-      "whyItMatters": "AI 안전 검증을 기업 자율 정책에서 외부 감독·법적 책임으로 옮기려는 움직임이 본격화된다.",
-      "analysis": "이번 소송은 기술적 안전 기준을 법원이 직접 정할 수 있는지 시험한다. 개발 중단 요구가 받아들여질지는 불확실하지만, 출시 전 독립 평가 요구는 업계 표준 논의에 영향을 줄 수 있다.",
-      "outlook": "향후 6~24개월에는 관할권·가처분 판단, 독립 감사 기준, 연방정부와 주 정부 규제 권한 충돌을 살펴봐야 한다.",
+      "id": "harnessagent-durable-execution",
+      "category": "AI AGENTS / DEVELOPER TOOLS",
+      "headline": "에이전트가 죽어도 작업을 이어가는 HarnessAgent v2",
+      "facts": "Vercel은 12월 16일 AI SDK의 HarnessAgent v2를 공개했다. 안정적인 ID와 내구성 있는 World 백엔드를 지정하면 프로세스 충돌이나 일시적 오류 뒤에도 실행을 복구하고 여러 프로세스에 걸쳐 세션을 이어갈 수 있다. Claude Code, Codex, OpenCode, Pi 등과 연결하는 어댑터를 제공하며 MCP 서버와 도구 승인 정책도 추가했다. World를 지정하지 않으면 실행은 기존처럼 비영속적이다.",
+      "whyItMatters": "장시간 코딩·업무 에이전트가 중단 한 번으로 전체 작업을 잃는 문제를 줄인다.",
+      "analysis": "에이전트의 신뢰성은 모델의 답변 품질뿐 아니라 실행 상태와 복구 설계에 달렸다. 영속성은 강력하지만 중복 실행과 상태 불일치까지 안전하게 처리해야 한다.",
+      "outlook": "6~24개월 안에 실제 운영 장애 복구 사례, 저장소별 비용, 세션 재개 정확도와 에이전트 간 상호운용성을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Vercel 공식 Changelog",
+          "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution"
+        }
+      ]
+    },
+    {
+      "id": "huggingface-tokenizers-v1",
+      "category": "AI INFRASTRUCTURE / OPEN SOURCE",
+      "headline": "Hugging Face Tokenizers 1.0, 최대 50배 빨라졌다",
+      "facts": "Hugging Face는 12월 16일 Tokenizers 라이브러리 1.0.0을 출시했다. 프로젝트 발표에 따르면 0.23 버전 대비 최대 50배 빠른 처리 속도를 목표로 하며, 인코딩 결과 토큰 ID는 테스트의 99.99%에서 동일했다. Python뿐 아니라 Rust와 JavaScript에서도 사용할 수 있다. SIMD 기반 전처리와 캐시·어휘 조회 최적화가 주요 개선 요소로 소개됐다.",
+      "whyItMatters": "토큰화는 학습과 추론 파이프라인 곳곳에 들어가는 기본 단계라 성능 개선이 전체 처리량과 비용에 영향을 줄 수 있다.",
+      "analysis": "최대 속도 수치는 데이터·환경에 따라 달라진다. 운영 환경에서는 처리량뿐 아니라 토큰 ID 호환성, 긴 입력과 희귀 문자에서의 회귀 테스트가 중요하다.",
+      "outlook": "향후 6~24개월에는 주요 추론 프레임워크의 채택, 실제 워크로드 벤치마크, 0.x에서 1.x로 이전할 때의 호환성 이슈를 보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Hugging Face 공식 기술 블로그",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release"
+        }
+      ]
+    },
+    {
+      "id": "xcode-copilot-integration",
+      "category": "DEVELOPER TOOLS / APP DEVELOPMENT",
+      "headline": "Xcode 코딩 어시스턴트에 GitHub Copilot 합류",
+      "facts": "Apple의 Xcode 27.3 Release Candidate 문서는 Coding Intelligence 기능에 GitHub Copilot이 제공된다고 명시했다. 이번 통합은 Xcode 자체 코딩 어시스턴트 영역에서 Copilot을 사용할 수 있게 하는 변화다. 같은 RC에는 Swift 6.4와 여러 Apple 플랫폼 SDK가 포함됐다. 현재 확인한 근거는 Release Candidate 문서이므로 최종 정식 배포 시점과 세부 지원 범위는 별도로 확인해야 한다.",
+      "whyItMatters": "애플 개발 환경에서 외부 AI 코딩 도구의 진입 장벽이 낮아지고 IDE 내 경쟁이 더 직접적으로 벌어진다.",
+      "analysis": "개발자는 에디터를 바꾸지 않고 모델·도구를 선택할 수 있게 될수록 생산성과 통제권을 비교할 것이다. 실제 체감은 코드베이스 문맥 이해와 수정 제안의 품질에 달려 있다.",
+      "outlook": "향후 6~24개월에는 Xcode 정식판 반영, Copilot 플랜별 지원, 다른 AI 제공자와의 확장 여부를 살펴보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Apple Developer — Xcode 27.3 RC Release Notes",
+          "url": "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes"
+        }
+      ]
+    },
+    {
+      "id": "eu-nvidia-runai-court-ruling",
+      "category": "AI BUSINESS / COMPETITION",
+      "headline": "EU 법원, 엔비디아 AI 스타트업 심사는 가능하지만 절차는 늦었다",
+      "facts": "EU 일반법원은 12월 16일 엔비디아의 AI 스타트업 Run:ai 인수와 관련해 유럽연합 집행위원회가 통상적인 매출 기준 아래의 거래도 심사할 권한이 있다고 판단했다. 다만 이 사건을 집행위에 회부한 이탈리아 경쟁당국의 요청이 기한을 넘겼다며 해당 심사 결정은 취소했다. 인수 자체는 2024년 12월 이미 승인돼 이번 판결로 거래가 되돌려지지는 않는다. 법원은 매출이 작아도 경쟁에 중요한 기술기업 인수를 살펴볼 수 있다는 원칙과 절차 기한 준수 필요성을 함께 확인했다.",
+      "whyItMatters": "AI 인재·기술 스타트업을 인수하는 빅테크 거래가 매출 규모만으로 규제 심사를 피하기 어려워질 수 있다.",
+      "analysis": "유럽은 잠재 경쟁자를 조기에 흡수하는 이른바 킬러 인수에 대응할 도구를 확보하려 한다. 동시에 회부 기한을 지키지 못하면 권한이 있어도 실제 심사는 무효가 될 수 있다는 제약도 드러났다.",
+      "outlook": "향후 6~24개월에는 집행위의 후속 심사 기준, 항소 여부, 작은 AI 기업 인수의 신고·실사 관행 변화를 관찰하자.",
       "status": "confirmed",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
-        },
-        {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+          "url": "https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/"
         }
       ]
     },
     {
-      "id": "google-gemini-decision-2",
-      "category": "AI MODELS / DEVELOPER TOOLS",
-      "headline": "구글, 분류·판단에 특화한 Gemini Decision 2 공개",
-      "facts": "Google DeepMind는 12월 15일 Gemini Decision 2를 공개했다. 텍스트뿐 아니라 이미지·오디오·비디오·PDF를 입력으로 받아 점수화나 선택 같은 판단을 빠르게 수행하도록 설계됐다. Google은 Artificial Analysis Decision Index에서 선두권 성능을 기록했고 이전 버전보다 속도와 정확도가 개선됐다고 설명했다. Google AI Studio와 Gemini for business 공개 프리뷰에서 사용할 수 있으며 입력 토큰 가격은 100만 개당 0.10달러라고 발표했다.",
-      "whyItMatters": "에이전트 시스템에서 매번 긴 답변을 생성하지 않고 저렴한 판단 모델로 분류·검증·라우팅을 처리할 선택지가 생긴다.",
-      "analysis": "에이전트의 총비용은 메인 모델 성능만으로 결정되지 않는다. 작은 판단 작업을 별도 모델로 분리하면 비용과 지연을 줄일 수 있지만, 오류가 전체 워크플로로 전파되지 않도록 검증해야 한다.",
-      "outlook": "향후 6~24개월에는 실제 API 사용량, 멀티모달 판단의 재현성, 에이전트 라우터·평가 파이프라인에서의 채택을 확인하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Google 공식 발표",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-        }
-      ]
-    },
-    {
-      "id": "claude-code-voice-conversations",
-      "category": "DEVELOPER TOOLS / AI AGENTS",
-      "headline": "Claude Code, 웹·데스크톱에서 음성 코딩 대화 지원",
-      "facts": "Anthropic은 12월 15일 Claude Code의 음성 대화 기능을 베타로 공개했다. 사용자는 웹 또는 데스크톱 세션에서 ‘Talk to Claude’를 선택해 말로 작업을 지시하고 진행 상황을 음성으로 주고받을 수 있다. 기능은 로컬 세션과 클라우드 세션 모두에서 동작하며 Pro·Max·Ultra·Team 요금제 대상이다. 텍스트 프롬프트 대신 음성을 기본 입력으로 강제하는 기능은 아니며, 기존 세션 흐름 안에 음성 상호작용을 추가한 형태다.",
-      "whyItMatters": "개발 에이전트가 코드 작성뿐 아니라 작업 설명·수정 지시·결과 확인까지 음성 중심으로 이어질 수 있다.",
-      "analysis": "음성 코딩의 진짜 효용은 타이핑을 없애는 것보다 화면을 보며 손을 쓰기 어려운 상황이나 긴 작업 맥락을 자연어로 조정하는 데 있을 수 있다.",
-      "outlook": "향후 6~24개월에는 한국어 지원, 음성 인식 정확도, 코드 diff 확인과 승인 UX, 장시간 세션에서의 대화 맥락 유지가 관전 포인트다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Anthropic Claude Changelog",
-          "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
-        }
-      ]
-    },
-    {
-      "id": "nyt-google-ai-content-license",
-      "category": "AI BUSINESS / COPYRIGHT",
-      "headline": "뉴욕타임스, 구글 AI 제품에 기사 콘텐츠 라이선스",
-      "facts": "The New York Times는 12월 15일 구글과 AI 콘텐츠 사용 계약을 체결했다고 밝혔다. 계약에 따라 구글은 NYT 콘텐츠를 AI 제품과 서비스에 사용할 수 있게 됐으며, Reuters는 구체적인 금액과 세부 조건은 공개되지 않았다고 전했다. NYT는 저널리즘의 가치를 인정하는 파트너십에 참여한다는 기존 입장과 부합한다고 설명했다. NYT는 다른 AI 기업들을 상대로 저작권 소송도 진행하고 있어, 라이선스 계약과 법적 대응을 병행하는 모습이다.",
-      "whyItMatters": "언론 콘텐츠가 AI 학습·검색 답변에 쓰일 때 무단 이용 소송뿐 아니라 유료 라이선스 시장도 함께 커지고 있다.",
-      "analysis": "대형 언론사와 플랫폼 간 계약은 개별 협상력을 높일 수 있지만, 중소 매체와 창작자에게 돌아가는 보상 구조는 별개의 문제다.",
-      "outlook": "향후 6~24개월에는 계약의 실제 사용 범위, AI 답변 내 출처 표시·트래픽 변화, 다른 언론사들의 라이선스 협상과 소송 결과를 지켜보자.",
+      "id": "india-music-labels-openai-copyright",
+      "category": "AI POLICY / COPYRIGHT",
+      "headline": "글로벌 음반사들, 인도에서 OpenAI 저작권 판단에 제동",
+      "facts": "Sony Music, Warner Music, Universal Music과 인도의 T-Series는 OpenAI의 저작물 학습 이용을 다룬 인도 법원의 잠정 판단에 이의를 제기했다. 음반사들은 12월 5일자 제출 서류에서 사적 이용 예외가 상업적 AI 학습까지 허용하는 것은 아니라고 주장했다. 인도 법원은 2027년 3월 이 사안을 심리할 예정이다. OpenAI는 학습 이용이 사적 목적이었고 대중에게 저작물을 배포하려는 의도가 아니었다고 밝혀왔다.",
+      "whyItMatters": "AI 학습 데이터의 저작권과 라이선스 범위를 둘러싼 분쟁이 뉴스·이미지에서 음악 산업으로 확대된다.",
+      "analysis": "이번 사건은 대규모 학습에 필요한 데이터 확보 비용과 창작자 보상 체계를 바꿀 가능성이 있다. 다만 법원의 최종 판단 전까지는 음반사 측 주장과 확정된 법리를 구분해야 한다.",
+      "outlook": "2027년 3월 심리와 후속 판결, 다른 국가의 유사 소송, 음원·가사 데이터 라이선스 계약을 관전하자.",
       "status": "confirmed",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
-        },
-        {
-          "name": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261216073000009"
+          "url": "https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/"
         }
       ]
     },
     {
-      "id": "aws-agentcore-guardrails-policy-controls",
-      "category": "AI AGENTS / ENTERPRISE SECURITY",
-      "headline": "AWS AgentCore, 에이전트 입력·출력·도구 결과까지 검사",
-      "facts": "AWS는 12월 15일 Amazon Bedrock AgentCore Policy Authoring에 Bedrock Guardrails의 새로운 효과를 추가했다고 발표했다. 자연어로 작성한 정책을 Dogwood 정책으로 변환해 모델 입력과 출력, 지원되는 추론 API의 응답을 검사할 수 있다. 에이전트가 도구에서 받은 결과를 다시 모델에 전달하기 전에 확인하는 기능도 포함됐다. AWS는 민감 정보 마스킹, 응답 차단, 스트리밍 중단 등 정책 효과를 통해 애플리케이션 코드 바깥에서 통제를 적용할 수 있다고 설명했다.",
-      "whyItMatters": "기업용 에이전트가 여러 도구를 연결할수록 프롬프트뿐 아니라 도구 출력과 실행 단계까지 중앙에서 통제해야 한다.",
-      "analysis": "보안 정책을 에이전트 코드마다 직접 구현하는 방식은 유지보수와 우회 위험이 크다. 외부 정책 계층은 관리에 유리하지만 지연·오탐·지원 API 범위를 측정해야 한다.",
-      "outlook": "향후 6~24개월에는 실제 고객 적용 사례, 정책 오탐률, 도구 호출 지연, 타사 모델·가드레일과의 상호운용성이 관전 포인트다.",
+      "id": "samsung-texas-chip-investment",
+      "category": "SEMICONDUCTORS / GLOBAL SUPPLY CHAIN",
+      "headline": "삼성전자, 미국 반도체 투자 최대 1,330억 달러로 확대",
+      "facts": "삼성전자는 텍사스 반도체 투자 계획을 최대 1,330억 달러로 확대할 계획이라고 12월 16일 발표했다. 추가 투자 가운데 약 750억 달러는 첨단 2나노 로직 칩을 생산할 세 개 공장과 첨단 패키징에 투입될 예정이다. 테일러 공장의 양산은 2027년을 목표로 하며, 추가 공장과 오스틴 시설 업그레이드도 계획에 포함됐다. 삼성은 테슬라와 165억 달러 규모의 칩 공급 계약을 맺었고 AMD와도 AI 메모리·파운드리 협력을 진행 중이다.",
+      "whyItMatters": "삼성이 TSMC와 경쟁할 첨단 공정 생산능력을 미국 현지에 크게 늘리며 글로벌 파운드리 공급망 재편에 나선다.",
+      "analysis": "투자 발표액이 곧바로 생산능력이나 수익으로 이어지는 것은 아니다. 고객 확보, 수율, 장비 반입과 숙련 인력 확보가 실제 경쟁력의 핵심이다.",
+      "outlook": "향후 6~24개월에는 테일러 공장 양산 준비, 고객사 추가 확보, 2나노 수율과 패키징 투자의 구체적 일정이 관전 포인트다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/samsung-increase-chips-investment-texas-133-billion-2026-12-16/"
         }
       ]
     },
     {
-      "id": "valorant-v27-competitive-roadmap",
-      "category": "GAMING / VALORANT",
-      "headline": "발로란트 V27, 경쟁전 개선과 네온 하향 예고",
-      "facts": "Riot Games의 발로란트 게임 디렉터 Joe Lee는 12월 16일 개발자 연말 메시지에서 2027년 V27 방향을 공개했다. 경쟁전과 랭크 진행 경험을 최우선 과제로 삼고, 1월에 Radiant 이용자를 포함한 경쟁전 시스템 개선을 예고했다. 네온을 포함한 일부 요원 밸런스 조정은 새해 Act 1에 걸쳐 순차 적용될 예정이며, 신규 무기는 당분간 추가를 늦추겠다고 밝혔다. 세부 수치와 패치 날짜는 아직 공개되지 않았다.",
-      "whyItMatters": "신규 콘텐츠보다 매칭·랭크 공정성과 요원 밸런스에 개발 자원을 집중하겠다는 방향 전환이다.",
-      "analysis": "경쟁전 이용자에게 중요한 것은 랭크 상승 체감과 매칭 품질이다. 네온 조정의 강도보다 실제 메타와 픽률 변화가 만족도를 가를 수 있다.",
-      "outlook": "2027년 1월 V27 Act 1 패치노트, Radiant 관련 랭크 변경, 네온 조정의 구체 수치와 프로 메타 영향을 확인하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "발로란트 공식 개발자 블로그(한국어)",
-          "url": "https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/"
-        }
-      ]
-    },
-    {
-      "id": "microsoft-copilot-80m-weekly-users-report",
-      "category": "AI BUSINESS / ENTERPRISE",
-      "headline": "Microsoft Copilot 주간 이용자 8천만 명 돌파 보도",
-      "facts": "Bloomberg 보도를 인용한 매체들에 따르면 Microsoft의 Copilot은 주간 상업용 이용자 8천만 명을 넘어섰으며 1년 전보다 두 배 이상 증가했다. 해당 수치는 Microsoft 임원 Jacob Andreou가 내부 직원 회의에서 공유한 것으로 전해졌다. 무료와 유료 이용자를 모두 포함하며, Microsoft가 6월 공개한 유료 Copilot 사용자 3천만 명과는 다른 지표다. Microsoft는 Bloomberg의 수치 확인 요청에 공식 논평을 내지 않은 것으로 보도됐다.",
-      "whyItMatters": "기업용 AI 비서가 실제 업무에서 얼마나 자주 쓰이는지 보여주는 지표지만, 유료 전환이나 매출을 직접 뜻하지는 않는다.",
-      "analysis": "주간 이용자 수는 도달 범위를 보여줄 뿐 좌석당 비용 절감이나 반복 업무 자동화의 실질 성과를 증명하지 않는다. 기업 고객은 사용량보다 업무 결과와 유료 유지율을 따져야 한다.",
-      "outlook": "향후 6~24개월에는 Microsoft의 공식 유료 사용자 공개, Copilot 사용 기업의 갱신률, 실제 생산성·비용 절감 지표가 다음 관전 포인트다.",
+      "id": "spacex-broadcom-custom-ai-chip",
+      "category": "AI HARDWARE / CHIP INDUSTRY",
+      "headline": "SpaceX·브로드컴 맞춤형 AI 칩 개발설…머스크는 부인",
+      "facts": "Reuters는 12월 16일 익명의 소식통을 인용해 SpaceX가 Broadcom과 자체 AI 칩을 개발하고 있다고 보도했다. 보도에 따르면 해당 칩은 지상 데이터센터를 겨냥하며 생산은 이르면 2028년 중반, 또는 설계 일정에 따라 2029년 이후가 될 수 있다. Elon Musk는 보도 뒤 소셜미디어에서 사실이 아니라고 반박했지만 구체적인 설명은 내놓지 않았다. 따라서 개발 계획과 일정은 확인된 공식 발표가 아닌 미확정 사안이다.",
+      "whyItMatters": "사실이라면 대형 AI 사업자들이 GPU 구매뿐 아니라 자체 가속기 설계로 공급망과 비용을 통제하려는 흐름을 보여준다.",
+      "analysis": "맞춤형 칩은 특정 워크로드에서 효율을 높일 수 있지만 개발비·소프트웨어 생태계·양산 위험이 크다. 공개 부인까지 나온 만큼 현재로선 산업 동향 이상의 확정적 의미를 부여하기 어렵다.",
+      "outlook": "향후 6~24개월에는 SpaceX·Broadcom의 공식 확인, 설계·파운드리 파트너 공개, 실제 테이프아웃 또는 채용·공급 계약 증거를 기다려야 한다.",
       "status": "unconfirmed",
       "sources": [
         {
-          "name": "The Information",
-          "url": "https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users/"
-        },
-        {
-          "name": "Quartz (Bloomberg 보도 인용)",
-          "url": "https://qz.com/microsoft-copilot-80-million-weekly-users-121626"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
         }
       ]
     }
