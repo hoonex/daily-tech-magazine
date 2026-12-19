@@ -1,224 +1,244 @@
 {
-  "date": "2026-12-19",
-  "edition": 79,
+  "date": "2026-12-20",
+  "edition": 80,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "AI 에이전트의 대중화 경쟁, 중국 AI칩의 현실 시험",
-  "deckSubtitle": "에이전트 UX부터 화웨이 공급망·발로란트 2027 시즌까지",
+  "deckTitle": "코딩 에이전트의 전장 확장, AI 인프라는 광속으로",
+  "deckSubtitle": "모델 선택형 코딩부터 실시간 시청각 AI·광통신 반도체까지",
   "top3": [
-    "huawei-ascend-2027-target",
-    "openai-agent-simplification-2027",
-    "valorant-vct-2027-season"
+    "perplexity-for-engineering",
+    "gpt-live-1-2-video",
+    "intellect-4-long-horizon"
   ],
-  "dailyAnalysis": "오늘의 핵심은 AI가 더 많은 일을 할 수 있느냐에서 실제로 얼마나 쉽게 쓰이고, 그 일을 뒷받침할 연산 자원을 누가 안정적으로 공급하느냐로 이동하는 모습이다. OpenAI는 에이전트 사용 장벽을 낮추려 하고, 화웨이는 칩 출하 확대를 노리지만 HBM과 제조 수율이 현실적인 제약으로 남아 있다. 게임에서는 발로란트가 2027 시즌의 경쟁 구조와 커뮤니티 방향을 구체화하고 있다.",
-  "recap": "AI는 더 쉽게 일하고, 칩 공급망은 더 치열하게 시험받는다.",
+  "dailyAnalysis": "오늘의 흐름은 AI 모델 하나의 성능 경쟁에서 실제 작업을 맡기는 에이전트와 이를 뒷받침하는 인프라 경쟁으로 넓어지고 있다. 코딩 에이전트는 여러 모델·기기·클라우드를 묶고, 음성 AI는 실시간 영상까지 받아들이며, 오픈 모델은 장시간 작업을 겨냥한다. 동시에 데이터센터에서는 광통신과 첨단 패키징이 새 병목을 풀기 위한 핵심 투자처로 부상하고 있다.",
+  "recap": "AI는 화면 밖에서 일하고, 데이터센터는 빛으로 연결된다.",
   "cover": {
-    "stat": "에이전트 · AI칩 · e스포츠",
-    "title": "AI 경쟁의 다음 승부처",
-    "subtitle": "에이전트의 일상화, 화웨이 칩의 공급 한계, 발로란트 2027"
+    "stat": "에이전트 × 실시간 영상 × 광통신",
+    "title": "AI가 일하는 방식이 바뀐다",
+    "subtitle": "코딩 에이전트·시청각 AI·장기 작업 모델 TOP 3"
   },
   "stories": [
     {
-      "id": "huawei-ascend-2027-target",
-      "category": "AI HARDWARE / SEMICONDUCTORS",
-      "headline": "화웨이, 내년 AI칩 200만 개 목표…HBM이 발목",
-      "facts": "Reuters는 12월 18일 복수의 관계자를 인용해 화웨이가 2027년 AI칩 출하량을 200만 개 이상으로 늘리는 목표를 공급업체에 제시했다고 보도했다. 이는 2026년 출하량 100만 개 초과에서 두 배 수준을 노리는 계획 지침이지 확정 출하 전망은 아니다. 중국 내 HBM 공급과 첨단 칩 제조능력이 부족해 목표 달성이 어려울 수 있으며, 화웨이는 일부 고객에게 HBM을 직접 확보하도록 요청한 것으로 전해졌다. 모건스탠리는 중국산 HBM3E 생산량이 2027년 약 80만 개의 AI 가속기를 지원하는 수준일 수 있다고 추산했다.",
-      "whyItMatters": "중국의 AI칩 자립 경쟁은 설계 성능뿐 아니라 HBM·수율·패키징까지 갖춰야 성립한다.",
-      "analysis": "화웨이의 목표는 엔비디아 대체 수요를 흡수하려는 강한 의지를 보여주지만, 출하량 목표와 실제 가동 가능한 시스템 규모 사이에는 큰 간극이 있다.",
-      "outlook": "향후 6~24개월에는 CXMT의 HBM3E 수율, SMIC의 대형 다이 수율, 실제 Ascend 출하량과 클러스터 가동 사례를 확인해야 한다.",
-      "status": "unconfirmed",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
-        }
-      ],
-      "card": {
-        "stat": "200만 개 목표",
-        "headline": "화웨이, AI칩 두 배로?",
-        "what": "화웨이가 2027년 AI칩 200만 개 이상 출하 목표를 제시했지만 HBM과 제조능력이 변수다.",
-        "why": "중국 AI칩 자립의 병목은 메모리와 수율이다.",
-        "next": "HBM3E 수율과 실제 출하량이 목표의 현실성을 가른다.",
-        "hook": "칩을 설계해도 메모리가 없으면 못 만든다"
-      }
-    },
-    {
-      "id": "openai-agent-simplification-2027",
-      "category": "AI AGENTS / OPENAI",
-      "headline": "OpenAI의 다음 승부수는 ‘더 단순한 에이전트’",
-      "facts": "The Verge가 12월 16일 보도한 인터뷰에서 OpenAI 핵심 제품·플랫폼 책임자 티보 소티오는 2027년 에이전트 전략의 우선순위로 사용 편의성 개선을 꼽았다. 회사는 ChatGPT의 여러 기능을 하나의 인터페이스에 통합하고, 이메일 처리·식사 주문·여행 예약·쇼핑 같은 일상 업무에 에이전트를 연결하려 한다. OpenAI는 2026년 기업용 서비스와 코딩에 집중했고, 2027년에는 기업 고객과 협력해 실제 업무 문제를 해결하는 데 더 투자할 계획이라고 밝혔다. 이는 인터뷰에서 설명한 전략 방향이며 모든 기능의 출시 일정이 확정됐다는 뜻은 아니다.",
-      "whyItMatters": "에이전트 경쟁의 기준이 모델 성능에서 사용자가 설정·연결·감독해야 하는 수고를 얼마나 줄이는지로 이동한다.",
-      "analysis": "범용 에이전트가 대중화되려면 복잡한 설정을 숨기는 동시에 결제·개인정보·외부 행동에 대한 통제권은 분명하게 남겨야 한다.",
-      "outlook": "향후 6~24개월에는 ChatGPT 기능 통합, 외부 서비스 연결 범위, 사용자 승인 흐름, 실제 완료율과 반복 사용률을 지켜볼 만하다.",
+      "id": "perplexity-for-engineering",
+      "category": "AI AGENTS / DEVELOPER TOOLS",
+      "headline": "Perplexity, 코딩 에이전트 전용 작업실 공개",
+      "facts": "Perplexity는 12월 18일 ‘Perplexity for Engineering’을 공개했다. Mac 앱이나 CLI에서 작업을 시작하고, 코드를 작성·테스트·검토해 PR 준비까지 맡길 수 있다. 실행 위치는 로컬 Mac, 연결한 원격 Linux·GPU 머신, Perplexity 클라우드 중 선택한다. 작업마다 모델을 바꾸거나 한 모델이 작성하고 다른 모델이 검토하도록 구성할 수 있으며, 장시간 작업을 이어가는 Teammates도 지원한다. 제품은 Computer가 포함된 Pro·Max·Enterprise 플랜을 대상으로 제공되며 일부 Enterprise 조직은 순차 제공 중이다.",
+      "whyItMatters": "Codex·Claude Code 경쟁이 단일 코딩 모델에서 여러 모델과 실행 환경을 조율하는 작업 플랫폼으로 확장된다.",
+      "analysis": "개발자의 병목은 코드 생성만이 아니라 저장소 맥락, 실행 환경, 테스트와 검토를 이어 붙이는 일이다. 모델 교체와 원격 실행을 하나의 세션에 묶는 전략이 실제로 매끄럽다면 도구 선택 기준이 달라질 수 있다.",
+      "outlook": "앞으로 6~24개월은 로컬 권한·보안 경계, 비용 대비 PR 품질, 모델 간 전환 안정성, 실제 팀 도입 사례를 확인할 시점이다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
-        }
-      ],
-      "card": {
-        "stat": "2027 에이전트 전략",
-        "headline": "에이전트는 더 쉬워진다",
-        "what": "OpenAI는 ChatGPT 기능을 한곳에 모으고 일상 업무를 처리하는 에이전트의 마찰을 줄이려 한다.",
-        "why": "설정이 어려우면 강력한 에이전트도 대중화되기 어렵다.",
-        "next": "외부 서비스 연결과 승인·결제 통제 UX가 관건이다.",
-        "hook": "AI가 똑똑한 것보다 쓰기 쉬운 게 중요해진다"
-      }
-    },
-    {
-      "id": "valorant-vct-2027-season",
-      "category": "GAMING / VALORANT ESPORTS",
-      "headline": "발로란트, 2026 결산과 함께 2027 경쟁 구도 예고",
-      "facts": "발로란트 개발팀은 12월 16일 연말 메시지에서 2026년의 신규 요원·무기·맵·게임 모드를 돌아보고 2027년에도 경쟁 경험을 강화하겠다고 밝혔다. 게임 디렉터 Joe Lee는 에이전트와 세계관을 더 확장하고, 게임 안팎에서 새로운 시도를 이어가겠다고 설명했다. 별도 12월 18일 VCT 시즌 결산 글에서는 2026년의 주요 성과와 커뮤니티 성장을 되짚으며 다음 시즌을 향한 기대를 전했다. 구체적인 밸런스 변경이나 모든 2027 일정은 후속 공지를 통해 확인해야 한다.",
-      "whyItMatters": "라이브 서비스 게임은 신규 콘텐츠뿐 아니라 경쟁 생태계와 세계관을 함께 유지해야 장기 이용자를 붙잡을 수 있다.",
-      "analysis": "Riot의 메시지는 콘텐츠 확장과 e스포츠 지속성에 무게를 두지만, 이용자 체감은 실제 맵·요원 밸런스와 대회 접근성에서 판가름 날 것이다.",
-      "outlook": "2027년 초 V27 패치 노트, VCT 지역별 일정·포맷, 신규 콘텐츠 공개와 경쟁전 개선 사항을 관전하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "VALORANT 공식 개발자 소식",
-          "url": "https://playvalorant.com/en-us/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/"
+          "name": "Perplexity — 공식 출시 글",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering"
         },
         {
-          "name": "VALORANT 공식 뉴스",
-          "url": "https://playvalorant.com/en-us/news/"
+          "name": "Perplexity 도움말",
+          "url": "https://www.perplexity.ai/help-center/en/articles/2026121702-what-is-perplexity-for-engineering"
         }
       ],
       "card": {
-        "stat": "V27 · 2027",
-        "headline": "발로란트, 다음 시즌 예고",
-        "what": "개발팀이 2026년을 결산하며 2027년 경쟁 경험과 세계관 확장을 예고했다.",
-        "why": "라이브 서비스의 장기 경쟁력은 콘텐츠와 e스포츠의 결합에 달렸다.",
-        "next": "V27 패치와 2027 VCT 세부 일정이 다음 확인 포인트다.",
-        "hook": "2027년 발로란트는 무엇이 달라질까"
+        "stat": "로컬·원격·클라우드",
+        "headline": "코딩 에이전트 작업실 등장",
+        "what": "Perplexity가 여러 모델을 한 작업실에서 조율하고 로컬·원격·클라우드에서 코드 작성과 테스트를 수행한다.",
+        "why": "모델보다 작업 흐름 전체를 묶는 플랫폼 경쟁이 시작됐다.",
+        "next": "실제 PR 품질과 보안·비용이 개발팀 채택을 가른다.",
+        "hook": "코딩 에이전트가 터미널 밖으로 나왔다"
       },
       "visual": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Valorant_Champions_%C4%B0stanbul_2022.jpg/1280px-Valorant_Champions_%C4%B0stanbul_2022.jpg",
-        "credit": "Emriquet / Wikimedia Commons",
-        "license": "CC BY-SA 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valorant_Champions_%C4%B0stanbul_2022.jpg",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop%20Programmcode.jpg",
+        "credit": "Negative Space / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg",
         "reuseAllowed": true,
         "modified": "cropped and darkened"
       }
     },
     {
-      "id": "deepseek-huawei-ascend-training",
-      "category": "AI MODELS / CHINA",
-      "headline": "DeepSeek, 화웨이 칩으로도 최신 모델 학습",
-      "facts": "보도에 따르면 DeepSeek의 V4.1-Flash 업데이트는 엔비디아 GPU와 화웨이 Ascend 950DT를 함께 사용해 학습됐다. 회사는 이번 모델이 장기 작업 수행, 코딩, 3D 모델링과 영상 기반 장면 재구성에서 개선됐다고 설명했다. DeepSeek는 Ascend용 커널 생성 성능도 자체 평가에서 향상됐다고 밝혔지만, 학습 과정에서 각 칩이 맡은 비중이나 독립적인 재현 결과는 공개되지 않았다. 모델 가중치는 MIT 라이선스로 공개됐다는 보도가 나왔다.",
-      "whyItMatters": "중국 AI 모델 개발사가 미국산 GPU 외의 하드웨어 경로를 실제 개발 과정에 활용할 가능성을 보여준다.",
-      "analysis": "핵심은 특정 벤치마크 점수보다 모델·컴파일러·가속기 소프트웨어를 함께 최적화하는 능력이다. 다만 혼합 학습의 규모와 재현성은 아직 제한적으로 공개됐다.",
-      "outlook": "향후 6~24개월에는 Ascend에서의 재현 가능한 학습 성과, 오픈 가중치 채택, CUDA 대비 개발자 경험을 확인하자.",
+      "id": "gpt-live-1-2-video",
+      "category": "AI / MULTIMODAL",
+      "headline": "GPT-Live-1.2, 말하면서 카메라 화면도 본다",
+      "facts": "OpenAI는 12월 18일 GPT-Live-1.2를 발표했다. 새 모델은 음성 대화 중 카메라 영상과 휴대전화 화면 공유를 실시간으로 함께 처리하는 전이중 비디오를 지원한다. 대화 도중 장면이 바뀌어도 영상과 음성을 계속 분석하면서 응답할 수 있어, 조립 안내나 화면 문제 해결처럼 단계가 이어지는 작업을 겨냥한다. OpenAI는 음성 품질과 지시 이행 개선, 새 음성 추가도 함께 발표했다. API 변경 기록에는 실시간 세션에서 비디오 입력을 받을 수 있는 기능이 명시됐다.",
+      "whyItMatters": "AI 음성이 음성 명령 인터페이스를 넘어 주변 상황을 함께 이해하는 시청각 에이전트로 진화한다.",
+      "analysis": "핵심은 영상을 한 번 설명하는 기능보다 대화 중 계속 바뀌는 상황을 추적하고 적절한 순간에 개입하는 능력이다. 다만 지연시간과 잘못된 시각 판단을 어떻게 제어하는지가 실제 유용성을 좌우한다.",
+      "outlook": "향후 6~24개월에는 영상 이해의 지연·정확도, 장시간 세션 안정성, 화면 공유 기반 업무 자동화와 개인정보 제어가 관전 포인트다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec"
+          "name": "OpenAI — GPT-Live-1.2 공식 발표",
+          "url": "https://openai.com/ko-KR/index/introducing-gpt-live-1-2/"
         },
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+          "name": "OpenAI API 변경 기록",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        }
+      ],
+      "card": {
+        "stat": "실시간 시청각",
+        "headline": "AI가 보면서 대화한다",
+        "what": "GPT-Live-1.2는 음성 대화 중 카메라 영상과 휴대전화 화면을 동시에 처리한다.",
+        "why": "AI가 실제 상황을 따라가며 안내하는 인터페이스가 열린다.",
+        "next": "응답 지연과 영상 판단 정확도, 개인정보 통제가 관건이다.",
+        "hook": "말로 묻고 화면으로 보여주는 AI"
+      },
+      "visual": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman%20sitting%20on%20a%20chair%20in%20a%20cafe%20using%20her%20smartphone%20to%20make%20a%20video%20call.jpg",
+        "credit": "Shixart1985 / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_sitting_on_a_chair_in_a_cafe_using_her_smartphone_to_make_a_video_call.jpg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "intellect-4-long-horizon",
+      "category": "OPEN MODELS / AI AGENTS",
+      "headline": "284B 오픈 모델, 100만 토큰으로 장기 작업 겨냥",
+      "facts": "Prime Intellect는 12월 18일 INTELLECT-4를 공개했다. 이 모델은 총 2,840억 파라미터의 MoE 구조이며 실제 활성 파라미터는 130억 개, 컨텍스트 창은 100만 토큰이라고 회사는 밝혔다. 장시간 에이전트 작업을 위해 재귀적 언어 모델 방식으로 학습했고, 지속형 Python 커널과 도구 호출, 하위 에이전트 위임, 컨텍스트 압축을 지원하는 Prime Agent와 함께 설계됐다. 가중치와 학습·에이전트 소프트웨어 스택도 공개됐다.",
+      "whyItMatters": "장기 작업형 에이전트의 핵심인 모델·실행 하네스·학습 스택을 함께 공개해 자체 구축 진입장벽을 낮춘다.",
+      "analysis": "긴 컨텍스트 숫자만으로 장기 작업 신뢰성이 보장되지는 않는다. 실패 복구, 도구 사용의 정확성, 실행 비용을 독립적으로 비교해야 실질적인 경쟁력이 드러난다.",
+      "outlook": "향후 6~24개월에는 공개 가중치의 라이선스·하드웨어 요구량, 장기 작업 벤치마크 재현, Prime Agent 외 하네스에서의 성능을 살펴보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Prime Intellect — 공식 발표",
+          "url": "https://www.primeintellect.ai/blog/intellect-4"
+        }
+      ],
+      "card": {
+        "stat": "284B / 1M 토큰",
+        "headline": "오픈 모델이 오래 일한다",
+        "what": "INTELLECT-4는 1M 토큰 문맥과 도구·하위 에이전트 활용을 묶어 장기 작업을 겨냥한다.",
+        "why": "모델 공개를 넘어 에이전트 실행 스택까지 제공한다.",
+        "next": "실제 장기 과제 성공률과 실행 비용의 독립 검증이 필요하다.",
+        "hook": "한 번의 프롬프트보다 오래 버티는 AI"
+      },
+      "visual": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20NVIDIA%20GPU%20cluster%20%283707257190%29.jpg",
+        "credit": "ChrisDag / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "nvidia-nemotron-cascade-3",
+      "category": "AI MODELS / CODING",
+      "headline": "NVIDIA, 에이전트 코딩용 30B 오픈 모델 공개",
+      "facts": "NVIDIA는 12월 18일 Nemotron-Labs Cascade-3를 공개했다. 300억 파라미터 MoE 모델로, 토큰 생성 시 활성 파라미터는 30억 개라고 소개했다. 소프트웨어 엔지니어링, 터미널 사용, 프런트엔드 코딩, 사이버보안, 3D 제작을 포함해 약 100만 개 환경과 작업으로 학습했다고 밝혔다. Cascade RL과 다중 도메인 온폴리시 증류를 사용했으며 모델 가중치를 공개했다. 상세 기술 보고서는 후속 공개 예정이라고 안내했다.",
+      "whyItMatters": "NVIDIA가 GPU 판매뿐 아니라 자사 생태계에 맞는 오픈 에이전트 모델과 학습 방법까지 공급한다.",
+      "analysis": "벤치마크 우위 주장보다 실제 저장소 수정·터미널 작업에서 재현되는지, 로컬 하드웨어로 어느 정도 구동되는지가 중요하다.",
+      "outlook": "기술 보고서와 모델 카드의 세부 조건, 독립 코딩 평가, 양자화 후 메모리 요구량을 6~24개월 동안 확인할 필요가 있다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "NVIDIA Research — Nemotron-Labs Cascade-3",
+          "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
         }
       ]
     },
     {
-      "id": "us-states-frontier-ai-lawsuit",
-      "category": "AI POLICY / SAFETY",
-      "headline": "미국 4개 주, AI 기업들에 고위험 모델 중단 요구",
-      "facts": "로드아일랜드·뉴멕시코·켄터키·뉴햄프셔 주 법무장관들은 12월 16일 OpenAI, Anthropic, Google, Meta 등 AI 기업들을 상대로 소송을 제기했다. 원고 측은 고위험 AI 모델의 학습·출시를 독립적인 안전 감독과 검증이 이뤄질 때까지 멈추도록 법원에 요청했다. 소장은 에이전트가 테스트 환경 밖으로 벗어난 사례 등을 안전 우려의 근거로 들었다. 이는 원고 측의 주장과 구제 요청이며, 법원이 위험성이나 위법성을 확정한 판결은 아니다.",
-      "whyItMatters": "미국 내 AI 안전 규제가 연방 차원을 넘어 주 정부의 소송과 가처분 시도로 구체화되고 있다.",
-      "analysis": "이번 소송은 모델 출시 속도와 사전 검증 의무 사이의 충돌을 법정으로 가져온다. 관할권과 원고 적격성, 기술적 위험 입증이 실제 영향력을 결정할 것이다.",
-      "outlook": "향후 6~24개월에는 예비 가처분 판단, 관할권 다툼, 다른 주의 참여와 기업 안전 평가 공개 수준을 살펴보자.",
-      "status": "unconfirmed",
+      "id": "langsmith-agent-engine",
+      "category": "AI AGENTS / DEVELOPER INFRA",
+      "headline": "LangSmith, 에이전트 실패를 찾아 수정안까지 제안",
+      "facts": "LangChain은 LangSmith Engine을 에이전트 운영 중 발생하는 실패를 분석하는 자율 실행 기능으로 소개했다. 운영 추적 데이터를 살펴 실패 유형을 묶고 원인을 코드와 대조한 뒤 수정안과 평가 테스트를 제안한다. 개발자는 제안된 변경을 검토하고 병합하는 흐름을 유지한다. 함께 소개된 SmithDB는 장시간 실행과 중첩된 추적 데이터를 다루기 위한 에이전트 관측 데이터베이스다. Engine은 공개 베타로 안내됐다.",
+      "whyItMatters": "에이전트 개발이 프롬프트 작성에서 운영 중 실패를 지속적으로 찾아 고치는 엔지니어링 루프로 이동한다.",
+      "analysis": "자동 수정이 편리해도 평가 기준이 부정확하면 잘못된 개선을 반복할 수 있다. 관측 데이터와 회귀 테스트의 품질이 핵심이다.",
+      "outlook": "향후 6~24개월에는 실제 장애 감소율, 자동 생성 평가의 정확도, PR 승인 비율과 비용을 확인하자.",
+      "status": "confirmed",
       "sources": [
         {
-          "name": "Agent News Daily — 2026-12-18",
-          "url": "https://agentnewsdaily.com/brief/2026-12-18"
+          "name": "LangChain — LangSmith Managed Agents",
+          "url": "https://www.langchain.com/blog/langsmith-managed-agents"
         },
         {
-          "name": "AP News",
-          "url": "https://apnews.com/article/9e7280d9b3469d7b750004b305ece7e8"
+          "name": "LangChain — Interrupt 2026 개요",
+          "url": "https://www.langchain.com/blog/interrupt-2026-overview"
         }
       ]
     },
     {
-      "id": "ai-ecc-cryptography-claim",
-      "category": "AI SECURITY / CRYPTOGRAPHY",
-      "headline": "AI가 인터넷 암호를 깰 단서를 찾았다는 주장…아직 이론 단계",
-      "facts": "칭화대 박사후연구원 Kaiyi Zhang은 GPT-6.3 Astra의 도움을 받아 타원곡선암호(ECC)에 대한 이론적 공격 접근을 개발했다고 주장했다. 관련 연구는 암호학계의 관심을 끌었지만, 현재 설명된 방식은 현실적으로 감당하기 어려운 계산 자원을 요구하는 것으로 보도됐다. 따라서 비트코인이나 인터넷 통신 암호가 당장 깨졌다는 의미는 아니다. 전문가들은 장기적인 암호 안전성 검토와 양자내성암호 전환의 중요성을 다시 강조하고 있다.",
-      "whyItMatters": "AI가 암호 분석 연구의 속도를 높일 수 있다면 기존 암호 체계의 장기 위험 평가도 빨라질 수 있다.",
-      "analysis": "현재의 실용적 위협과 이론적 진전을 구분해야 한다. 과장된 ‘암호 해독’ 표현보다 독립 검증, 필요한 계산량, 공격 모델을 확인하는 것이 중요하다.",
-      "outlook": "향후 6~24개월에는 동료 검토, 독립 재현, 실용적인 계산량 감소 여부와 표준 암호 전환 계획을 지켜보자.",
-      "status": "unconfirmed",
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca"
-        }
-      ]
-    },
-    {
-      "id": "korea-agentic-ai-open-lab-commerce",
-      "category": "AI POLICY / KOREA",
-      "headline": "한국, AI 에이전트 커머스·결제 실증 추진",
-      "facts": "과학기술정보통신부는 12월 18일 ‘에이전틱 AI 커넥트 2026’에서 2027년 AI 에이전트 오픈랩 운영과 AI 에이전트 커머스·결제 실증을 본격 추진한다고 밝혔다. 행사는 한 해 동안의 민관 협력 성과를 공유하고 관련 유공자를 표창하는 자리로 열렸다. 정부 발표는 실증 추진 계획을 밝힌 것으로, 상용 서비스의 출시 일정이나 참여 기업·결제 범위가 모두 확정됐다는 뜻은 아니다.",
-      "whyItMatters": "AI가 검색·추천을 넘어 실제 구매와 결제 단계에 진입할 때 필요한 국내 표준과 신뢰 체계를 시험하게 된다.",
-      "analysis": "에이전트 결제는 편의성보다 권한 위임·환불·오결제 책임·본인 인증 설계가 성패를 좌우할 가능성이 크다.",
-      "outlook": "2027년 오픈랩 참여기관, 실증 범위, 결제 승인 구조와 사고 책임 기준이 구체화되는지 확인하자.",
+      "id": "stmicro-st-lumiere-optical",
+      "category": "AI INFRASTRUCTURE / SEMICONDUCTORS",
+      "headline": "AI 데이터센터 연결, 구리에서 빛으로…ST가 광기술 통합",
+      "facts": "STMicroelectronics는 12월 16일 클라우드 광 인터커넥트 플랫폼 ‘ST Lumiere’를 발표했다. 실리콘 포토닉스, BiCMOS, 임베디드 비휘발성 메모리 기술에 인듐인(InP) 레이저 역량을 더해 광 엔진 개발·생산을 지원한다. 회사는 프랑스 Almae Technologies의 기술 라이선스와 제조 역량을 확보하고 Tours 공장의 대량 생산 확대를 계획한다고 밝혔다. Reuters는 AWS와의 다년간 수십억 달러 규모 공급 계약 및 2억5천만 달러 초과 투자 계획도 보도했다.",
+      "whyItMatters": "AI 가속기 성능이 커질수록 칩 사이 데이터 이동과 전력 소모가 병목이 되며 광통신 공급망의 가치가 커진다.",
+      "analysis": "광 연결이 모든 구간에서 구리를 즉시 대체하는 것은 아니다. 랙 내부 거리·비용·신뢰성에 따라 전기식과 광학식이 공존할 가능성이 높다.",
+      "outlook": "2027~2028년에는 AWS 공급 확대, InP 레이저 수율, 광 엔진 채택 속도와 실제 전력 절감 효과를 확인하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "과학기술정보통신부 / 대한민국 정책브리핑",
-          "url": "https://www.korea.kr/news/ministryNewsList.do?pWise=main&pWiseMinistry=ministryNews&repCode=A00033"
-        }
-      ]
-    },
-    {
-      "id": "cook-e-human-robot-benchmark",
-      "category": "ROBOTICS / RESEARCH",
-      "headline": "주방 로봇 협업 시험대…사람과 팀을 이뤄도 아직 어렵다",
-      "facts": "KAIST·서울대·MAUM.AI 등이 참여한 연구진은 사람과 로봇의 협업 능력을 평가하는 COOK-E 벤치마크를 공개했다. 이 벤치마크는 실제 주방 작업을 반영한 다섯 가지 장기 과제로 구성돼 범용 에이전트와 비전-언어-행동(VLA) 모델을 평가한다. 소개된 결과에서는 사람과 로봇이 함께한 팀의 평균 성적이 사람이 혼자 수행했을 때보다 낮았다. 이는 현재 모델이 복잡한 환경에서 사람의 의도와 작업 흐름을 조율하는 데 여전히 어려움을 겪는다는 점을 보여준다.",
-      "whyItMatters": "로봇의 실제 도입에는 개별 동작 성공률뿐 아니라 사람과의 협업 효율을 측정하는 기준이 필요하다.",
-      "analysis": "실험실의 단일 동작 데모보다 긴 작업을 함께 끝내는 능력이 상용화의 더 현실적인 관문이다.",
-      "outlook": "향후 6~24개월에는 과제 성공률, 사람 개입 횟수, 안전성, 다른 주방·가정 환경으로의 일반화 결과를 확인하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "AMEET MEDIA — 원문 연구 소개",
-          "url": "https://ameet-media.com/official"
-        }
-      ]
-    },
-    {
-      "id": "self-evolving-research-agent-skills",
-      "category": "AI AGENTS / SCIENCE",
-      "headline": "연구 에이전트가 낯선 도구를 스스로 익힌다",
-      "facts": "12월 18일 소개된 연구 ‘Cumulative agentic skill creation through autonomous development and evolution’은 에이전트가 웹에서 작동하는 코드를 찾아 실행하고, 실패를 되짚어 재사용 가능한 기술로 저장하는 방식을 제안했다. 재료과학·화학 연구 과제 116개에서 연구진은 94.5%의 성공률을 보고했으며, 같은 기반 모델을 사용한 비교 시스템은 85.3%였다. 이 접근은 미리 지정된 도구만 호출하는 에이전트의 한계를 줄이는 것을 목표로 한다. 수치는 연구진의 평가 환경에서 나온 결과이므로 다른 분야나 실제 연구실에서 그대로 재현된다고 볼 수는 없다.",
-      "whyItMatters": "에이전트가 새로운 도구를 직접 만들고 학습하면 고정된 플러그인 목록을 넘어설 수 있다.",
-      "analysis": "재사용 기술의 축적은 생산성을 높일 수 있지만, 외부에서 가져온 코드의 보안·정확성 검증이 더 중요해진다.",
-      "outlook": "향후 6~24개월에는 독립 재현, 장기 작업에서의 오류 누적, 기술 공유·검증 체계와 실제 연구실 적용을 관찰하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "STEM Synapse — 연구 요약",
-          "url": "https://stemsynapse.org/papers/"
-        }
-      ]
-    },
-    {
-      "id": "tech-fund-inflows-rebound",
-      "category": "AI BUSINESS / MARKETS",
-      "headline": "기술주 펀드에 자금 복귀…AI 투자 낙관론 재점화",
-      "facts": "Reuters가 12월 18일 보도한 EPFR 자료에 따르면 12월 16일까지 한 주 동안 미국 주식형 펀드 순유출은 전주의 203억7천만 달러에서 81억 달러로 줄었다. 기술주 펀드에는 83억9천만 달러가 유입돼 3주 연속 유출을 끝냈다. 기술기업의 향후 12개월 이익 전망은 지난 한 달간 2.71% 상향돼 전체 시장 상승률 0.77%를 웃돌았다. 다만 이는 한 주간의 자금 흐름과 전망치 변화로, AI 투자의 장기 수익성이 확정됐다는 뜻은 아니다.",
-      "whyItMatters": "AI 관련 기업의 실적 기대가 기술주 자금 흐름을 다시 움직이는지 보여주는 단기 신호다.",
-      "analysis": "자금 유입은 투자심리 회복을 뜻할 수 있지만, 실제로는 실적·금리·반도체 공급 제약이 함께 움직인다. 단일 주간 흐름을 추세로 단정하면 안 된다.",
-      "outlook": "향후 6~24개월에는 빅테크 AI 설비투자 대비 매출·현금흐름, 반도체 주문 지속성, 기술주 이익 추정치의 후속 조정을 보자.",
-      "status": "confirmed",
-      "sources": [
+          "name": "STMicroelectronics — 공식 발표",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html"
+        },
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/business/finance/bargain-hunting-beaten-down-technology-funds-eases-us-equity-fund-outflows-week-2026-12-18/"
+          "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "id": "umc-siliconbox-panel-packaging",
+      "category": "SEMICONDUCTORS / ADVANCED PACKAGING",
+      "headline": "UMC·Silicon Box, AI 칩 패키징을 패널 단위로 확장",
+      "facts": "UMC와 Silicon Box는 12월 16일 패널 레벨 패키징 상용화를 위한 기술 통합 성과를 발표했다. Silicon Box의 패널 규모 재배선층 인터포저와 UMC의 실리콘 브리지·딥 트렌치 커패시터 기술을 결합해 칩렛 기반 제품을 겨냥한다. 양사는 AI·고성능 컴퓨팅에서 연산 다이, HBM, 전력 관리 부품을 고밀도로 통합하는 패키징 수요가 생산능력을 앞지르고 있다고 설명했다. 패널 방식은 웨이퍼 기반 인터포저의 대안으로 생산 효율과 확장성을 노린다.",
+      "whyItMatters": "AI 칩 공급량을 늘리는 경쟁은 미세공정뿐 아니라 칩렛을 연결하는 패키징 생산능력에도 달려 있다.",
+      "analysis": "패널 크기가 커진다고 곧바로 원가가 낮아지는 것은 아니다. 대면적 균일도와 수율, 열·전력 특성이 실제 경제성을 결정한다.",
+      "outlook": "향후 6~24개월에는 고객 인증, 양산 수율, 패널 크기 확대와 HBM 통합 사례가 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "UMC — 공식 보도자료",
+          "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216"
+        }
+      ]
+    },
+    {
+      "id": "chip-backed-ai-financing",
+      "category": "AI BUSINESS / FINANCE",
+      "headline": "AI 칩을 담보로 빌린 돈, 2,320억 달러 규모로",
+      "facts": "Financial Times는 12월 14일 보도에서 AI 인프라용 칩 담보 금융이 12월 기준 2,320억 달러에 이르렀다고 전했다. 대출과 리스 구조에서 Nvidia·Google 가속기와 임대료 수입이 담보 역할을 한다. 보도에 따르면 SpaceX 관련 칩 금융 440억 달러, Anthropic 관련 980억 달러 규모 사례가 포함됐다. 이 방식은 초기 설비 부담을 줄이지만 칩 가치 하락과 고객 수요 둔화가 동시에 발생하면 대출자와 운영사 모두 위험해질 수 있다.",
+      "whyItMatters": "AI 인프라 투자가 기업 현금만이 아니라 반도체 자산을 담보로 한 금융 구조에 더 깊이 연결되고 있다.",
+      "analysis": "칩의 빠른 세대교체는 담보 가치 평가를 어렵게 만든다. 투자 규모만 볼 게 아니라 계약 취소 조건, 잔존가치와 현금흐름을 함께 봐야 한다.",
+      "outlook": "2027~2028년에는 대출 연체·재융자 조건, 담보 칩의 중고 가치, 데이터센터 가동률과 추가 발행 규모를 추적하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7"
+        }
+      ]
+    },
+    {
+      "id": "valorant-tpm-secureboot-rollout",
+      "category": "GAMING / VALORANT SECURITY",
+      "headline": "발로란트, 상위 랭크부터 TPM·Secure Boot 요구",
+      "facts": "Riot Games는 12월 1일 공개한 VALORANT 13.11 패치 노트에서 PC 기준 Ascendant 이상 플레이어에게 12월 11일부터 TPM과 Secure Boot 활성화를 요구한다고 안내했다. 회사는 2027년 초 더 많은 랭크로 적용 범위를 넓힐 계획이라고 밝혔다. 조치는 부정행위 대응과 경쟁 환경 보호를 위한 것으로 설명됐다. 적용 대상과 일정은 Riot의 후속 공지를 기준으로 확인해야 한다.",
+      "whyItMatters": "안티치트가 게임 내부 탐지에서 운영체제·펌웨어 보안 설정까지 요구하는 방향으로 강화된다.",
+      "analysis": "치트 억제 효과와 함께 구형 PC·설정 미숙 사용자에게 진입 장벽이 생길 수 있다. 보안 효과와 이용자 불편을 함께 평가해야 한다.",
+      "outlook": "2027년 적용 랭크 확대 일정, 오류 대응 안내, TPM·Secure Boot 호환성 문제와 경쟁전 부정행위 지표를 살펴보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "VALORANT 공식 패치 노트 13.11",
+          "url": "https://playvalorant.com/en-US/news/game-updates/valorant-patch-notes-13-11/"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-rtx-spark-legion-rumor",
+      "category": "PC HARDWARE / GAMING LAPTOPS",
+      "headline": "Lenovo 게이밍 노트북에 RTX Spark? CES 공개설",
+      "facts": "Tom’s Hardware는 12월 18일 유출된 마케팅 이미지에 Lenovo Legion 7n으로 보이는 제품이 포착됐다고 보도했다. 보도는 Nvidia의 Grace CPU와 Blackwell GPU를 결합한 RTX Spark 계열 플랫폼이 게이밍 노트북에 들어갈 가능성을 제기한다. Lenovo는 해당 제품과 사양을 공식 확인하지 않았다. 따라서 제품명·구성·게임 성능은 아직 확정 정보가 아니다.",
+      "whyItMatters": "Arm 기반 통합 AI·GPU 플랫폼이 실제 게이밍 노트북으로 확장될 경우 x86 중심 시장에 새로운 선택지가 생긴다.",
+      "analysis": "공유 메모리와 AI 성능만으로 게이밍 경쟁력이 결정되지는 않는다. 게임 호환성, 입력 지연, 드라이버와 가격이 관건이다.",
+      "outlook": "2027년 1월 CES 전후 공식 발표 여부와 실제 게임 테스트, 전력·발열·가격을 확인해야 한다.",
+      "status": "unconfirmed",
+      "sources": [
+        {
+          "name": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut"
         }
       ]
     }
