@@ -1,0 +1,41 @@
+[2026-12-20] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 코딩 에이전트 작업실 등장
+무슨 일? Perplexity가 여러 모델을 한 작업실에서 조율하고 로컬·원격·클라우드에서 코드 작성과 테스트를 수행한다.
+왜 중요? 모델보다 작업 흐름 전체를 묶는 플랫폼 경쟁이 시작됐다.
+다음엔? 실제 PR 품질과 보안·비용이 개발팀 채택을 가른다.
+
+2. AI가 보면서 대화한다
+무슨 일? GPT-Live-1.2는 음성 대화 중 카메라 영상과 휴대전화 화면을 동시에 처리한다.
+왜 중요? AI가 실제 상황을 따라가며 안내하는 인터페이스가 열린다.
+다음엔? 응답 지연과 영상 판단 정확도, 개인정보 통제가 관건이다.
+
+3. 오픈 모델이 오래 일한다
+무슨 일? INTELLECT-4는 1M 토큰 문맥과 도구·하위 에이전트 활용을 묶어 장기 작업을 겨냥한다.
+왜 중요? 모델 공개를 넘어 에이전트 실행 스택까지 제공한다.
+다음엔? 실제 장기 과제 성공률과 실행 비용의 독립 검증이 필요하다.
+
+오늘 한 줄: AI는 화면 밖에서 일하고, 데이터센터는 빛으로 연결된다.
+
+출처
+- Perplexity — 공식 출시 글: https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering
+- Perplexity 도움말: https://www.perplexity.ai/help-center/en/articles/2026121702-what-is-perplexity-for-engineering
+- OpenAI — GPT-Live-1.2 공식 발표: https://openai.com/ko-KR/index/introducing-gpt-live-1-2/
+- OpenAI API 변경 기록: https://developers.openai.com/api/docs/changelog
+- Prime Intellect — 공식 발표: https://www.primeintellect.ai/blog/intellect-4
+- NVIDIA Research — Nemotron-Labs Cascade-3: https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/
+- LangChain — LangSmith Managed Agents: https://www.langchain.com/blog/langsmith-managed-agents
+- LangChain — Interrupt 2026 개요: https://www.langchain.com/blog/interrupt-2026-overview
+- STMicroelectronics — 공식 발표: https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html
+- Reuters: https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/
+- UMC — 공식 보도자료: https://www.umc.com/en/News/press_release/Content/technology_related/20261216
+- Financial Times: https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7
+- VALORANT 공식 패치 노트 13.11: https://playvalorant.com/en-US/news/game-updates/valorant-patch-notes-13-11/
+- Tom’s Hardware: https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut
+
+이미지 출처
+- Slide 1/2: Negative Space / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg · cropped and darkened
+- Slide 2/3: Shixart1985 / Wikimedia Commons · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Woman_sitting_on_a_chair_in_a_cafe_using_her_smartphone_to_make_a_video_call.jpg · cropped and darkened
+- Slide 3/4: ChrisDag / Wikimedia Commons · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
