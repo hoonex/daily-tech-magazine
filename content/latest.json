@@ -1,244 +1,244 @@
 {
-  "date": "2026-12-20",
-  "edition": 80,
+  "date": "2026-12-21",
+  "edition": 81,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "코딩 에이전트의 전장 확장, AI 인프라는 광속으로",
-  "deckSubtitle": "모델 선택형 코딩부터 실시간 시청각 AI·광통신 반도체까지",
+  "deckTitle": "AI는 더 싸고 거대해지고, 칩 전쟁은 더 거칠어진다",
+  "deckSubtitle": "Gemini의 효율 혁신·초대형 로컬 모델·미국의 AI 반도체 통제 TOP 3",
   "top3": [
-    "perplexity-for-engineering",
-    "gpt-live-1-2-video",
-    "intellect-4-long-horizon"
+    "gemini-helium-efficiency",
+    "deepseek-v41-local-ryzen",
+    "us-ai-chip-export-controls"
   ],
-  "dailyAnalysis": "오늘의 흐름은 AI 모델 하나의 성능 경쟁에서 실제 작업을 맡기는 에이전트와 이를 뒷받침하는 인프라 경쟁으로 넓어지고 있다. 코딩 에이전트는 여러 모델·기기·클라우드를 묶고, 음성 AI는 실시간 영상까지 받아들이며, 오픈 모델은 장시간 작업을 겨냥한다. 동시에 데이터센터에서는 광통신과 첨단 패키징이 새 병목을 풀기 위한 핵심 투자처로 부상하고 있다.",
-  "recap": "AI는 화면 밖에서 일하고, 데이터센터는 빛으로 연결된다.",
+  "dailyAnalysis": "오늘의 기술 경쟁은 모델 성능 자체보다 그것을 얼마나 싸고 가까이에서 실행할 수 있는지, 그리고 핵심 반도체의 흐름을 누가 통제하는지로 확장되고 있다. Google은 고빈도 작업의 토큰 비용을 줄이는 모델을 내놨고 AMD는 SSD까지 활용해 초대형 오픈 모델을 단일 PC에서 구동하는 경로를 제시했다. 반면 미국 의회는 칩 추적과 수출 통제를 강화하려 한다. AI의 확산 속도는 이제 모델·메모리·전력·지정학이 함께 결정한다.",
+  "recap": "AI는 더 싸게 가까이서 돌고, 칩의 국경은 더 높아진다.",
   "cover": {
-    "stat": "에이전트 × 실시간 영상 × 광통신",
-    "title": "AI가 일하는 방식이 바뀐다",
-    "subtitle": "코딩 에이전트·시청각 AI·장기 작업 모델 TOP 3"
+    "stat": "효율 × 로컬 AI × 반도체 통제",
+    "title": "AI 경쟁의 다음 병목은 칩이다",
+    "subtitle": "Gemini 비용 혁신부터 763B 로컬 모델, 미국 수출 규제까지"
   },
   "stories": [
     {
-      "id": "perplexity-for-engineering",
-      "category": "AI AGENTS / DEVELOPER TOOLS",
-      "headline": "Perplexity, 코딩 에이전트 전용 작업실 공개",
-      "facts": "Perplexity는 12월 18일 ‘Perplexity for Engineering’을 공개했다. Mac 앱이나 CLI에서 작업을 시작하고, 코드를 작성·테스트·검토해 PR 준비까지 맡길 수 있다. 실행 위치는 로컬 Mac, 연결한 원격 Linux·GPU 머신, Perplexity 클라우드 중 선택한다. 작업마다 모델을 바꾸거나 한 모델이 작성하고 다른 모델이 검토하도록 구성할 수 있으며, 장시간 작업을 이어가는 Teammates도 지원한다. 제품은 Computer가 포함된 Pro·Max·Enterprise 플랜을 대상으로 제공되며 일부 Enterprise 조직은 순차 제공 중이다.",
-      "whyItMatters": "Codex·Claude Code 경쟁이 단일 코딩 모델에서 여러 모델과 실행 환경을 조율하는 작업 플랫폼으로 확장된다.",
-      "analysis": "개발자의 병목은 코드 생성만이 아니라 저장소 맥락, 실행 환경, 테스트와 검토를 이어 붙이는 일이다. 모델 교체와 원격 실행을 하나의 세션에 묶는 전략이 실제로 매끄럽다면 도구 선택 기준이 달라질 수 있다.",
-      "outlook": "앞으로 6~24개월은 로컬 권한·보안 경계, 비용 대비 PR 품질, 모델 간 전환 안정성, 실제 팀 도입 사례를 확인할 시점이다.",
+      "id": "gemini-helium-efficiency",
+      "category": "AI MODELS / DEVELOPER TOOLS",
+      "headline": "Gemini Helium, 성능 유지하며 출력 토큰 40% 절감",
+      "facts": "Google DeepMind는 12월 18일 고빈도 작업을 겨냥한 Gemini Helium을 공개했다. Google은 기본 추론 설정에서 이전 Gemini Hydrogen의 최고 지능 점수를 유지하면서 출력 토큰을 40% 넘게 줄였다고 밝혔다. 자체 실시간 코딩 테스트에서는 중간 추론 설정 기준 예상 비용을 20~30% 낮추고, 높은 추론 설정에서는 코딩 턴을 최대 두 배 빠르게 완료했다고 주장했다. 100만 토큰 컨텍스트를 제공하며 API 가격은 입력 100만 토큰당 1.50달러, 출력 100만 토큰당 7.50달러다. Gemini API와 AI Studio, Antigravity 및 일부 Gemini 제품으로 제공이 시작됐다.",
+      "whyItMatters": "에이전트와 코딩 도구가 작업을 수십 번 반복할수록 토큰 절감은 체감 성능만큼이나 중요한 경쟁력이 된다.",
+      "analysis": "모델 경쟁의 무게중심이 최고 점수에서 실제 작업당 비용·속도·수정 성공률로 이동하고 있다. 다만 비용 절감 수치는 Google 내부 평가가 포함되므로 독립 벤치마크로 재검증해야 한다.",
+      "outlook": "향후 6~24개월은 독립 코딩 벤치마크, 실제 API 청구액, 긴 에이전트 작업에서의 품질 유지 여부가 관전 포인트다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Perplexity — 공식 출시 글",
-          "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering"
-        },
-        {
-          "name": "Perplexity 도움말",
-          "url": "https://www.perplexity.ai/help-center/en/articles/2026121702-what-is-perplexity-for-engineering"
+          "name": "Google DeepMind 공식 발표",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
         }
       ],
       "card": {
-        "stat": "로컬·원격·클라우드",
-        "headline": "코딩 에이전트 작업실 등장",
-        "what": "Perplexity가 여러 모델을 한 작업실에서 조율하고 로컬·원격·클라우드에서 코드 작성과 테스트를 수행한다.",
-        "why": "모델보다 작업 흐름 전체를 묶는 플랫폼 경쟁이 시작됐다.",
-        "next": "실제 PR 품질과 보안·비용이 개발팀 채택을 가른다.",
-        "hook": "코딩 에이전트가 터미널 밖으로 나왔다"
+        "stat": "출력 토큰 40%+",
+        "headline": "더 적게 말하고 더 많이 처리",
+        "what": "Gemini Helium은 이전 모델 수준의 기본 성능을 유지하면서 출력 토큰을 40% 넘게 줄였다고 Google이 밝혔다.",
+        "why": "에이전트의 반복 호출 비용과 응답 지연을 함께 낮출 가능성이 있다.",
+        "next": "독립 코딩 평가와 실제 API 비용에서 절감 효과가 재현되는지 확인해야 한다.",
+        "hook": "AI 성능 경쟁, 이제는 토큰 효율 싸움"
       },
       "visual": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop%20Programmcode.jpg",
-        "credit": "Negative Space / Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/White_Google_logo.png",
+        "credit": "shrikenat / Wikimedia Commons",
         "license": "CC0 1.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Google_logo.png",
         "reuseAllowed": true,
         "modified": "cropped and darkened"
       }
     },
     {
-      "id": "gpt-live-1-2-video",
-      "category": "AI / MULTIMODAL",
-      "headline": "GPT-Live-1.2, 말하면서 카메라 화면도 본다",
-      "facts": "OpenAI는 12월 18일 GPT-Live-1.2를 발표했다. 새 모델은 음성 대화 중 카메라 영상과 휴대전화 화면 공유를 실시간으로 함께 처리하는 전이중 비디오를 지원한다. 대화 도중 장면이 바뀌어도 영상과 음성을 계속 분석하면서 응답할 수 있어, 조립 안내나 화면 문제 해결처럼 단계가 이어지는 작업을 겨냥한다. OpenAI는 음성 품질과 지시 이행 개선, 새 음성 추가도 함께 발표했다. API 변경 기록에는 실시간 세션에서 비디오 입력을 받을 수 있는 기능이 명시됐다.",
-      "whyItMatters": "AI 음성이 음성 명령 인터페이스를 넘어 주변 상황을 함께 이해하는 시청각 에이전트로 진화한다.",
-      "analysis": "핵심은 영상을 한 번 설명하는 기능보다 대화 중 계속 바뀌는 상황을 추적하고 적절한 순간에 개입하는 능력이다. 다만 지연시간과 잘못된 시각 판단을 어떻게 제어하는지가 실제 유용성을 좌우한다.",
-      "outlook": "향후 6~24개월에는 영상 이해의 지연·정확도, 장시간 세션 안정성, 화면 공유 기반 업무 자동화와 개인정보 제어가 관전 포인트다.",
+      "id": "deepseek-v41-local-ryzen",
+      "category": "LOCAL AI / PC HARDWARE",
+      "headline": "763B 모델을 데스크톱에서? AMD가 SSD 우회로 제시",
+      "facts": "AMD는 12월 18일 Ryzen AI Max PRO 400 시리즈에서 DeepSeek V4.1 Flash를 로컬 실행하는 구성을 공개했다. 모델은 총 7630억 파라미터로 소개됐으며, AMD의 설명에 따르면 192GB 통합 메모리와 135GB의 고속 NVMe 저장공간을 활용해 Engram 조회 테이블 일부를 SSD로 옮긴다. Ryzen AI Max+ PRO 495 시스템의 초기 Linux 테스트에서 최대 초당 32토큰을 기록했다고 AMD는 밝혔다. 이 수치는 특정 양자화·드래프터·소프트웨어 조합의 예비 결과이며 일반적인 PC 성능을 뜻하지 않는다. AMD는 LM Studio, Unsloth Desktop, Lemonade 등 생태계 도구를 통해 접근할 수 있다고 설명했다.",
+      "whyItMatters": "대형 모델을 클라우드에 보내지 않고 개인 장비에서 실행하려는 로컬 AI의 메모리 한계를 새로운 방식으로 우회한다.",
+      "analysis": "핵심 혁신은 파라미터 숫자보다 메모리 계층을 재설계해 모델 일부를 SSD에서 읽어오는 접근이다. 다만 고가의 192GB 시스템과 빠른 NVMe가 필요해 대중적인 노트북에 바로 적용되기는 어렵다.",
+      "outlook": "6~24개월 내 SSD 오프로딩의 지연시간·내구성·전력 소모, 다른 GPU 플랫폼의 재현 결과, 실제 제품 가격을 확인하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "OpenAI — GPT-Live-1.2 공식 발표",
-          "url": "https://openai.com/ko-KR/index/introducing-gpt-live-1-2/"
+          "name": "AMD 공식 기술 블로그",
+          "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html"
         },
         {
-          "name": "OpenAI API 변경 기록",
-          "url": "https://developers.openai.com/api/docs/changelog"
+          "name": "Tom's Hardware 독립 보도",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
         }
       ],
       "card": {
-        "stat": "실시간 시청각",
-        "headline": "AI가 보면서 대화한다",
-        "what": "GPT-Live-1.2는 음성 대화 중 카메라 영상과 휴대전화 화면을 동시에 처리한다.",
-        "why": "AI가 실제 상황을 따라가며 안내하는 인터페이스가 열린다.",
-        "next": "응답 지연과 영상 판단 정확도, 개인정보 통제가 관건이다.",
-        "hook": "말로 묻고 화면으로 보여주는 AI"
+        "stat": "763B 파라미터",
+        "headline": "초대형 AI가 PC 안으로",
+        "what": "AMD는 192GB 통합 메모리와 SSD 오프로딩으로 DeepSeek V4.1 Flash를 로컬 구동했다고 발표했다.",
+        "why": "클라우드 밖에서 대형 모델을 돌릴 선택지가 넓어진다.",
+        "next": "32토큰/초 결과의 재현성·비용·전력 소모가 핵심이다.",
+        "hook": "모델을 줄이는 대신 메모리 구조를 바꿨다"
       },
       "visual": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman%20sitting%20on%20a%20chair%20in%20a%20cafe%20using%20her%20smartphone%20to%20make%20a%20video%20call.jpg",
-        "credit": "Shixart1985 / Wikimedia Commons",
-        "license": "CC BY 2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_sitting_on_a_chair_in_a_cafe_using_her_smartphone_to_make_a_video_call.jpg",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AMD_Ryzen_9_5900X_by_BugWarp_03.jpg",
+        "credit": "BugWarp / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_9_5900X_by_BugWarp_03.jpg",
         "reuseAllowed": true,
         "modified": "cropped and darkened"
       }
     },
     {
-      "id": "intellect-4-long-horizon",
-      "category": "OPEN MODELS / AI AGENTS",
-      "headline": "284B 오픈 모델, 100만 토큰으로 장기 작업 겨냥",
-      "facts": "Prime Intellect는 12월 18일 INTELLECT-4를 공개했다. 이 모델은 총 2,840억 파라미터의 MoE 구조이며 실제 활성 파라미터는 130억 개, 컨텍스트 창은 100만 토큰이라고 회사는 밝혔다. 장시간 에이전트 작업을 위해 재귀적 언어 모델 방식으로 학습했고, 지속형 Python 커널과 도구 호출, 하위 에이전트 위임, 컨텍스트 압축을 지원하는 Prime Agent와 함께 설계됐다. 가중치와 학습·에이전트 소프트웨어 스택도 공개됐다.",
-      "whyItMatters": "장기 작업형 에이전트의 핵심인 모델·실행 하네스·학습 스택을 함께 공개해 자체 구축 진입장벽을 낮춘다.",
-      "analysis": "긴 컨텍스트 숫자만으로 장기 작업 신뢰성이 보장되지는 않는다. 실패 복구, 도구 사용의 정확성, 실행 비용을 독립적으로 비교해야 실질적인 경쟁력이 드러난다.",
-      "outlook": "향후 6~24개월에는 공개 가중치의 라이선스·하드웨어 요구량, 장기 작업 벤치마크 재현, Prime Agent 외 하네스에서의 성능을 살펴보자.",
+      "id": "us-ai-chip-export-controls",
+      "category": "AI INDUSTRY / SEMICONDUCTOR POLICY",
+      "headline": "미 상원, AI 칩 수출 통제 강화 법안 묶음 통과",
+      "facts": "미국 상원은 12월 20일 첨단 AI 반도체 수출 통제를 강화하는 초당적 법안 묶음을 만장일치로 통과시켰다. Reuters와 AP에 따르면 법안에는 수출 칩의 추적·위치 확인, 우려 국가로의 첨단 칩 수출 제한 강화, 동맹국과 반도체 장비 통제 공조를 확대하는 내용이 포함됐다. 하원 심의가 남아 있어 아직 법률로 확정된 것은 아니다. 논의는 중국으로의 우회 반입 의혹과 기존 수출 규제 집행의 허점에 대한 의회 우려 속에서 진행됐다.",
+      "whyItMatters": "AI 가속기 공급망과 반도체 장비 시장에 영향을 줄 수 있어 NVIDIA뿐 아니라 클라우드 사업자와 글로벌 칩 유통망까지 파장이 번질 수 있다.",
+      "analysis": "미국은 수출 허가만이 아니라 칩이 실제 어디에서 사용되는지 추적하는 체계로 이동하려는 모습이다. 규제가 강화되면 우회 수출 억제와 동시에 합법적인 글로벌 클라우드 공급 비용도 높아질 수 있다.",
+      "outlook": "하원 처리와 최종 법안 문구, 칩 추적 의무의 기술적 범위, 동맹국의 동참 여부가 2027년 핵심 관전 포인트다.",
       "status": "confirmed",
       "sources": [
-        {
-          "name": "Prime Intellect — 공식 발표",
-          "url": "https://www.primeintellect.ai/blog/intellect-4"
-        }
-      ],
-      "card": {
-        "stat": "284B / 1M 토큰",
-        "headline": "오픈 모델이 오래 일한다",
-        "what": "INTELLECT-4는 1M 토큰 문맥과 도구·하위 에이전트 활용을 묶어 장기 작업을 겨냥한다.",
-        "why": "모델 공개를 넘어 에이전트 실행 스택까지 제공한다.",
-        "next": "실제 장기 과제 성공률과 실행 비용의 독립 검증이 필요하다.",
-        "hook": "한 번의 프롬프트보다 오래 버티는 AI"
-      },
-      "visual": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20NVIDIA%20GPU%20cluster%20%283707257190%29.jpg",
-        "credit": "ChrisDag / Wikimedia Commons",
-        "license": "CC BY 2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_NVIDIA_GPU_cluster_(3707257190).jpg",
-        "reuseAllowed": true,
-        "modified": "cropped and darkened"
-      }
-    },
-    {
-      "id": "nvidia-nemotron-cascade-3",
-      "category": "AI MODELS / CODING",
-      "headline": "NVIDIA, 에이전트 코딩용 30B 오픈 모델 공개",
-      "facts": "NVIDIA는 12월 18일 Nemotron-Labs Cascade-3를 공개했다. 300억 파라미터 MoE 모델로, 토큰 생성 시 활성 파라미터는 30억 개라고 소개했다. 소프트웨어 엔지니어링, 터미널 사용, 프런트엔드 코딩, 사이버보안, 3D 제작을 포함해 약 100만 개 환경과 작업으로 학습했다고 밝혔다. Cascade RL과 다중 도메인 온폴리시 증류를 사용했으며 모델 가중치를 공개했다. 상세 기술 보고서는 후속 공개 예정이라고 안내했다.",
-      "whyItMatters": "NVIDIA가 GPU 판매뿐 아니라 자사 생태계에 맞는 오픈 에이전트 모델과 학습 방법까지 공급한다.",
-      "analysis": "벤치마크 우위 주장보다 실제 저장소 수정·터미널 작업에서 재현되는지, 로컬 하드웨어로 어느 정도 구동되는지가 중요하다.",
-      "outlook": "기술 보고서와 모델 카드의 세부 조건, 독립 코딩 평가, 양자화 후 메모리 요구량을 6~24개월 동안 확인할 필요가 있다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "NVIDIA Research — Nemotron-Labs Cascade-3",
-          "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
-        }
-      ]
-    },
-    {
-      "id": "langsmith-agent-engine",
-      "category": "AI AGENTS / DEVELOPER INFRA",
-      "headline": "LangSmith, 에이전트 실패를 찾아 수정안까지 제안",
-      "facts": "LangChain은 LangSmith Engine을 에이전트 운영 중 발생하는 실패를 분석하는 자율 실행 기능으로 소개했다. 운영 추적 데이터를 살펴 실패 유형을 묶고 원인을 코드와 대조한 뒤 수정안과 평가 테스트를 제안한다. 개발자는 제안된 변경을 검토하고 병합하는 흐름을 유지한다. 함께 소개된 SmithDB는 장시간 실행과 중첩된 추적 데이터를 다루기 위한 에이전트 관측 데이터베이스다. Engine은 공개 베타로 안내됐다.",
-      "whyItMatters": "에이전트 개발이 프롬프트 작성에서 운영 중 실패를 지속적으로 찾아 고치는 엔지니어링 루프로 이동한다.",
-      "analysis": "자동 수정이 편리해도 평가 기준이 부정확하면 잘못된 개선을 반복할 수 있다. 관측 데이터와 회귀 테스트의 품질이 핵심이다.",
-      "outlook": "향후 6~24개월에는 실제 장애 감소율, 자동 생성 평가의 정확도, PR 승인 비율과 비용을 확인하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "LangChain — LangSmith Managed Agents",
-          "url": "https://www.langchain.com/blog/langsmith-managed-agents"
-        },
-        {
-          "name": "LangChain — Interrupt 2026 개요",
-          "url": "https://www.langchain.com/blog/interrupt-2026-overview"
-        }
-      ]
-    },
-    {
-      "id": "stmicro-st-lumiere-optical",
-      "category": "AI INFRASTRUCTURE / SEMICONDUCTORS",
-      "headline": "AI 데이터센터 연결, 구리에서 빛으로…ST가 광기술 통합",
-      "facts": "STMicroelectronics는 12월 16일 클라우드 광 인터커넥트 플랫폼 ‘ST Lumiere’를 발표했다. 실리콘 포토닉스, BiCMOS, 임베디드 비휘발성 메모리 기술에 인듐인(InP) 레이저 역량을 더해 광 엔진 개발·생산을 지원한다. 회사는 프랑스 Almae Technologies의 기술 라이선스와 제조 역량을 확보하고 Tours 공장의 대량 생산 확대를 계획한다고 밝혔다. Reuters는 AWS와의 다년간 수십억 달러 규모 공급 계약 및 2억5천만 달러 초과 투자 계획도 보도했다.",
-      "whyItMatters": "AI 가속기 성능이 커질수록 칩 사이 데이터 이동과 전력 소모가 병목이 되며 광통신 공급망의 가치가 커진다.",
-      "analysis": "광 연결이 모든 구간에서 구리를 즉시 대체하는 것은 아니다. 랙 내부 거리·비용·신뢰성에 따라 전기식과 광학식이 공존할 가능성이 높다.",
-      "outlook": "2027~2028년에는 AWS 공급 확대, InP 레이저 수율, 광 엔진 채택 속도와 실제 전력 절감 효과를 확인하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "STMicroelectronics — 공식 발표",
-          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html"
-        },
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
+          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
         }
-      ]
+      ],
+      "card": {
+        "stat": "상원 통과 · 하원 심의 전",
+        "headline": "AI 칩에도 위치 추적?",
+        "what": "미 상원이 첨단 칩 추적과 대중국 수출 통제를 강화하는 법안 패키지를 통과시켰다.",
+        "why": "AI 반도체 공급망의 규칙과 비용을 바꿀 수 있다.",
+        "next": "하원 처리와 실제 추적·동맹국 공조 조항을 지켜봐야 한다.",
+        "hook": "AI 반도체 전쟁, 이제 유통 경로까지"
+      },
+      "visual": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_US_Capitol_Building_10-23-2026.jpg",
+        "credit": "Antny08 / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_US_Capitol_Building_10-23-2026.jpg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
     },
     {
-      "id": "umc-siliconbox-panel-packaging",
-      "category": "SEMICONDUCTORS / ADVANCED PACKAGING",
-      "headline": "UMC·Silicon Box, AI 칩 패키징을 패널 단위로 확장",
-      "facts": "UMC와 Silicon Box는 12월 16일 패널 레벨 패키징 상용화를 위한 기술 통합 성과를 발표했다. Silicon Box의 패널 규모 재배선층 인터포저와 UMC의 실리콘 브리지·딥 트렌치 커패시터 기술을 결합해 칩렛 기반 제품을 겨냥한다. 양사는 AI·고성능 컴퓨팅에서 연산 다이, HBM, 전력 관리 부품을 고밀도로 통합하는 패키징 수요가 생산능력을 앞지르고 있다고 설명했다. 패널 방식은 웨이퍼 기반 인터포저의 대안으로 생산 효율과 확장성을 노린다.",
-      "whyItMatters": "AI 칩 공급량을 늘리는 경쟁은 미세공정뿐 아니라 칩렛을 연결하는 패키징 생산능력에도 달려 있다.",
-      "analysis": "패널 크기가 커진다고 곧바로 원가가 낮아지는 것은 아니다. 대면적 균일도와 수율, 열·전력 특성이 실제 경제성을 결정한다.",
-      "outlook": "향후 6~24개월에는 고객 인증, 양산 수율, 패널 크기 확대와 HBM 통합 사례가 관전 포인트다.",
+      "id": "lg-innotek-physical-ai-ces",
+      "category": "ROBOTICS / PHYSICAL AI",
+      "headline": "LG이노텍, CES서 피지컬 AI 솔루션 40여 종 공개 예고",
+      "facts": "LG이노텍은 12월 20일 CES 2027에서 로봇·자율주행 관련 피지컬 AI 솔루션 40여 종을 선보인다고 발표했다. 전시에는 로봇용 센싱 및 핸즈 솔루션이 포함되며, 일부는 처음 공개될 예정이다. 카메라·레이더·라이다 데이터를 통합 전처리하는 센서 통합 모듈도 소개한다. 회사는 자율주행 소프트웨어 업체 Applied Intuition과 함께 라스베이거스에서 센서 성능을 검증하는 데모카도 운영한다고 밝혔다.",
+      "whyItMatters": "카메라 부품 중심 기업이 로봇의 감각·연결·제어와 자율주행 엣지 컴퓨팅까지 공급 범위를 넓히려 한다.",
+      "analysis": "피지컬 AI의 상용화는 거대 모델만으로 이뤄지지 않는다. 센서 융합, 정밀 구동부, 열·전력 관리처럼 실제 하드웨어 공급망을 가진 업체가 중요해질 수 있다.",
+      "outlook": "2027년 CES에서 로봇 핸드의 자유도·정밀도, 실제 고객사 적용 계획, 데모카의 센서 성능 수치가 공개되는지 확인하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "UMC — 공식 보도자료",
-          "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216"
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220018100003"
         }
       ]
     },
     {
-      "id": "chip-backed-ai-financing",
-      "category": "AI BUSINESS / FINANCE",
-      "headline": "AI 칩을 담보로 빌린 돈, 2,320억 달러 규모로",
-      "facts": "Financial Times는 12월 14일 보도에서 AI 인프라용 칩 담보 금융이 12월 기준 2,320억 달러에 이르렀다고 전했다. 대출과 리스 구조에서 Nvidia·Google 가속기와 임대료 수입이 담보 역할을 한다. 보도에 따르면 SpaceX 관련 칩 금융 440억 달러, Anthropic 관련 980억 달러 규모 사례가 포함됐다. 이 방식은 초기 설비 부담을 줄이지만 칩 가치 하락과 고객 수요 둔화가 동시에 발생하면 대출자와 운영사 모두 위험해질 수 있다.",
-      "whyItMatters": "AI 인프라 투자가 기업 현금만이 아니라 반도체 자산을 담보로 한 금융 구조에 더 깊이 연결되고 있다.",
-      "analysis": "칩의 빠른 세대교체는 담보 가치 평가를 어렵게 만든다. 투자 규모만 볼 게 아니라 계약 취소 조건, 잔존가치와 현금흐름을 함께 봐야 한다.",
-      "outlook": "2027~2028년에는 대출 연체·재융자 조건, 담보 칩의 중고 가치, 데이터센터 가동률과 추가 발행 규모를 추적하자.",
+      "id": "ai-datacenter-gas-power-buildout",
+      "category": "AI INFRASTRUCTURE / ENERGY",
+      "headline": "AI 데이터센터 전용 가스발전소 계획 130곳",
+      "facts": "Environmental Integrity Project는 12월 16일 기준 미국에서 데이터센터 전용 가스발전소 계획 130건을 확인했다고 밝혔다. 이는 4월보다 76% 증가한 수치다. 제안된 설비의 합산 발전 용량은 191GW로, 단체 추산상 미국 전체 가정의 전력 수요를 웃돈다. 계획이 모두 건설될 경우 연간 온실가스 배출량이 최대 8억6400만 톤에 이를 수 있다고 보고서는 추산했다. 이는 승인·건설 완료된 발전소 수가 아니라 제안 단계 프로젝트를 포함한 수치다.",
+      "whyItMatters": "AI 인프라 확장은 GPU와 데이터센터 건물뿐 아니라 전력망, 가스 공급, 지역 대기질과 기후 정책까지 바꾼다.",
+      "analysis": "전력망 연결을 기다리기보다 자체 발전을 붙이는 선택은 데이터센터 증설을 앞당길 수 있지만, 환경 비용과 지역 주민 반발을 키울 수 있다.",
+      "outlook": "향후 6~24개월은 실제 허가·착공 전환율, 전력망 접속 대기, 원전·지열·재생에너지 대안의 경제성을 추적할 필요가 있다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7"
-        }
-      ]
-    },
-    {
-      "id": "valorant-tpm-secureboot-rollout",
-      "category": "GAMING / VALORANT SECURITY",
-      "headline": "발로란트, 상위 랭크부터 TPM·Secure Boot 요구",
-      "facts": "Riot Games는 12월 1일 공개한 VALORANT 13.11 패치 노트에서 PC 기준 Ascendant 이상 플레이어에게 12월 11일부터 TPM과 Secure Boot 활성화를 요구한다고 안내했다. 회사는 2027년 초 더 많은 랭크로 적용 범위를 넓힐 계획이라고 밝혔다. 조치는 부정행위 대응과 경쟁 환경 보호를 위한 것으로 설명됐다. 적용 대상과 일정은 Riot의 후속 공지를 기준으로 확인해야 한다.",
-      "whyItMatters": "안티치트가 게임 내부 탐지에서 운영체제·펌웨어 보안 설정까지 요구하는 방향으로 강화된다.",
-      "analysis": "치트 억제 효과와 함께 구형 PC·설정 미숙 사용자에게 진입 장벽이 생길 수 있다. 보안 효과와 이용자 불편을 함께 평가해야 한다.",
-      "outlook": "2027년 적용 랭크 확대 일정, 오류 대응 안내, TPM·Secure Boot 호환성 문제와 경쟁전 부정행위 지표를 살펴보자.",
-      "status": "confirmed",
-      "sources": [
+          "name": "Environmental Integrity Project 보고서",
+          "url": "https://environmentalintegrity.org/news/ai-boom-drives-76-increase-in-proposed-gas-power-plants-for-data-centers-since-april/"
+        },
         {
-          "name": "VALORANT 공식 패치 노트 13.11",
-          "url": "https://playvalorant.com/en-US/news/game-updates/valorant-patch-notes-13-11/"
+          "name": "EIP 원문 보고서 PDF",
+          "url": "https://environmentalintegrity.org/wp-content/uploads/2026/12/EIP_Data_Center_Power_Plants_Update-12.16.26.pdf"
         }
       ]
     },
     {
-      "id": "lenovo-rtx-spark-legion-rumor",
-      "category": "PC HARDWARE / GAMING LAPTOPS",
-      "headline": "Lenovo 게이밍 노트북에 RTX Spark? CES 공개설",
-      "facts": "Tom’s Hardware는 12월 18일 유출된 마케팅 이미지에 Lenovo Legion 7n으로 보이는 제품이 포착됐다고 보도했다. 보도는 Nvidia의 Grace CPU와 Blackwell GPU를 결합한 RTX Spark 계열 플랫폼이 게이밍 노트북에 들어갈 가능성을 제기한다. Lenovo는 해당 제품과 사양을 공식 확인하지 않았다. 따라서 제품명·구성·게임 성능은 아직 확정 정보가 아니다.",
-      "whyItMatters": "Arm 기반 통합 AI·GPU 플랫폼이 실제 게이밍 노트북으로 확장될 경우 x86 중심 시장에 새로운 선택지가 생긴다.",
-      "analysis": "공유 메모리와 AI 성능만으로 게이밍 경쟁력이 결정되지는 않는다. 게임 호환성, 입력 지연, 드라이버와 가격이 관건이다.",
-      "outlook": "2027년 1월 CES 전후 공식 발표 여부와 실제 게임 테스트, 전력·발열·가격을 확인해야 한다.",
+      "id": "nvidia-cloud-server-revenue-share",
+      "category": "AI BUSINESS / GPU CLOUD",
+      "headline": "NVIDIA, 해외 GPU 서버 소유권 유지하는 클라우드 모델 제안",
+      "facts": "Bloomberg 보도에 따르면 NVIDIA는 미국 밖 데이터센터에 설치하는 차세대 Vera Rubin 200 서버를 직접 보유하고 클라우드 사업자와 매출을 나누는 모델을 제안했다. 보도에 인용된 관계자들은 NVIDIA가 GPU 임대료에서 시간당 약 5달러를 먼저 가져가는 방안을 제시했다고 전했다. 클라우드 사업자는 그보다 높은 임대료 구간의 수익을 나누는 구조로 논의되고 있다. 아직 협상 중인 제안으로 확정된 계약이나 전 세계 공통 정책은 아니다.",
+      "whyItMatters": "GPU 제조사가 칩 판매를 넘어 서버 자산과 클라우드 임대 수익까지 직접 통제하면 GPU 클라우드 사업자의 수익 구조가 달라질 수 있다.",
+      "analysis": "NVIDIA가 하드웨어 공급자에서 AI 컴퓨팅 서비스의 자본·운영 구조까지 영향력을 넓히려는 신호로 읽힌다. 반대로 클라우드 업체의 투자 부담과 수익성이 악화될 가능성도 있다.",
+      "outlook": "2027년 실제 계약 체결 여부, 시간당 과금 구조, 미국 내 적용 여부, CoreWeave·Nebius 등 사업자의 대응을 확인해야 한다.",
       "status": "unconfirmed",
       "sources": [
         {
-          "name": "Tom’s Hardware",
-          "url": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut"
+          "name": "Bloomberg 보도 재전재 — Yahoo Finance",
+          "url": "https://uk.finance.yahoo.com/news/nvidia-proposes-revenue-sharing-terms-184055921.html"
+        }
+      ]
+    },
+    {
+      "id": "openai-bsd-conjecture-preprint",
+      "category": "AI RESEARCH / MATHEMATICS",
+      "headline": "OpenAI, 밀레니엄 난제 BSD 추측 증명 원고 공개",
+      "facts": "OpenAI는 12월 19일 Birch–Swinnerton-Dyer 추측의 유리수체 위 타원곡선에 대한 랭크 등식 부분을 증명한다고 주장하는 원고를 공개했다. 원고는 모든 타원곡선 E/Q에 대해 유리수점의 랭크가 L-함수의 s=1에서의 영점 차수와 같다고 서술한다. 자료는 OpenAI의 GitHub 수학 프리프린트 저장소에 게시돼 있다. 공개 원고가 있다는 사실과 수학계가 증명을 검증·수용했다는 것은 별개다.",
+      "whyItMatters": "주장이 독립 검증을 통과한다면 수학 연구에서 AI가 보조 도구를 넘어 난제 해결에 기여하는 방식에 큰 전환점이 될 수 있다.",
+      "analysis": "이 정도 규모의 수학적 주장은 저명한 전문가의 세부 검토와 재현 가능한 증명 검증이 핵심이다. 발표 직후의 홍보 문구나 저장소 공개만으로 해결을 확정해서는 안 된다.",
+      "outlook": "향후 6~24개월은 전문가 검증, 오류 수정, 정식 논문 심사와 독립적인 수학자들의 평가를 확인해야 한다.",
+      "status": "unconfirmed",
+      "sources": [
+        {
+          "name": "OpenAI GitHub — 원문 프리프린트",
+          "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026"
+        }
+      ]
+    },
+    {
+      "id": "codex-intel-mac-support-end",
+      "category": "DEVELOPER TOOLS / APPLE HARDWARE",
+      "headline": "Codex CLI·ChatGPT, 인텔 맥 공식 지원 종료 예고",
+      "facts": "OpenAI는 2027년 1월 15일부터 Intel 기반 Mac에서 ChatGPT 데스크톱 앱, Codex CLI( codex exec 포함), Codex IDE 확장의 공식 지원을 종료한다고 안내했다. 기존 설치를 원격으로 비활성화하지는 않지만 이후 업데이트·호환성 수정은 보장하지 않는다. Apple Silicon Mac에서는 Intel 버전 대신 네이티브 버전을 설치할 수 있다. Intel Mac에서 자동화 작업을 돌리는 사용자는 Apple Silicon Mac이나 호환 Linux 러너로 작업을 옮겨 테스트하라고 권고한다.",
+      "whyItMatters": "Codex를 로컬 개발 환경이나 CI 비슷한 작업에 쓰는 개발자는 단순 앱 업데이트가 아니라 실행 머신과 자동화 경로를 점검해야 한다.",
+      "analysis": "앱 하나의 지원 종료보다 개발 도구 생태계가 Apple Silicon 중심으로 재편되는 신호다. 기존 Intel 장비는 당장 멈추지 않지만 장기 유지보수 리스크가 커진다.",
+      "outlook": "2027년 1월 15일 전 CLI·IDE 확장·자동화 작업을 각각 점검하고, 프로젝트 파일과 로컬 작업 환경 이전 여부를 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "OpenAI 도움말 센터",
+          "url": "https://help.openai.com/ko-kr/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+        }
+      ]
+    },
+    {
+      "id": "valorant-v27-ranked-flex",
+      "category": "GAMING / VALORANT",
+      "headline": "발로란트 V27, 경쟁전·레이디언트 개선 예고",
+      "facts": "VALORANT 개발팀은 12월 17일 연말 개발자 메시지에서 2027년 V27의 핵심 우선순위로 경쟁전을 꼽았다. 개발팀은 경쟁전 플렉스 개선을 시작으로 랭크와 매치메이킹에 영향을 주는 시스템을 손보겠다고 밝혔다. 특히 레이디언트 플레이어를 위한 업데이트를 1월에 예고했다. 네온 하향 조정도 새해 Act 1 동안 순차 적용할 계획이며, 당분간 신규 무기 추가에는 속도를 늦추겠다고 설명했다.",
+      "whyItMatters": "신규 콘텐츠보다 랭크 상승·매치 품질·경쟁 공정성을 먼저 손보겠다는 방향은 고랭크 유저와 장기 이용자에게 직접 영향을 준다.",
+      "analysis": "경쟁전 만족도는 보상만이 아니라 매치메이킹의 일관성, 랭크 변동의 납득 가능성, 부정행위 대응이 함께 결정한다. 구체적인 수치와 변경안을 봐야 실제 개선인지 판단할 수 있다.",
+      "outlook": "2027년 1월 V27 세부 패치에서 레이디언트 변경, 경쟁전 플렉스의 규칙, MMR·매치메이킹 조정 내용을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "VALORANT 개발팀 공식 메시지",
+          "url": "https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/"
+        }
+      ]
+    },
+    {
+      "id": "unitcom-refurbished-ram-gaming-pcs",
+      "category": "PC HARDWARE / MEMORY MARKET",
+      "headline": "새 게이밍 PC에 중고 RAM…메모리 부족의 이례적 신호",
+      "facts": "일본 PC 제조·유통사 Unitcom은 신품 게이밍 데스크톱에 검사·정비한 중고 DDR4 메모리를 넣은 구성을 판매하기 시작했다. Tom's Hardware에 따르면 해당 구성은 16GB DDR4-3200 단일 모듈을 사용하며 CPU·그래픽카드·SSD 등 다른 주요 부품은 신품이다. 업체는 메모리를 자체 기준으로 검사했다고 설명했지만 중고 모듈에 일반 부품 보증이 동일하게 적용되는지는 명확하지 않다. 이 사례는 메모리 가격과 공급 압박이 완제품 PC 구성 방식까지 바꾸고 있음을 보여준다.",
+      "whyItMatters": "메모리 가격 상승은 DIY 부품 구매뿐 아니라 완제품 PC의 사양·보증·가격 정책에도 영향을 미친다.",
+      "analysis": "검수된 RAM은 반드시 불량이라는 뜻은 아니지만, 신품으로 광고되는 PC에서 부품별 신품·중고 여부와 보증 범위를 더 꼼꼼히 확인해야 한다.",
+      "outlook": "2027년 DRAM 공급 정상화 속도, 완제품 업체의 재생 메모리 확대 여부, 소비자 가격에 실제 절감분이 반영되는지 지켜보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112"
+        },
+        {
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/memory-shortage-new-gaming-pcs-used-ram/"
         }
       ]
     }
