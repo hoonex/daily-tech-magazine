@@ -40,14 +40,6 @@
         "why": "에이전트의 반복 호출 비용과 응답 지연을 함께 낮출 가능성이 있다.",
         "next": "독립 코딩 평가와 실제 API 비용에서 절감 효과가 재현되는지 확인해야 한다.",
         "hook": "AI 성능 경쟁, 이제는 토큰 효율 싸움"
-      },
-      "visual": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/White_Google_logo.png",
-        "credit": "shrikenat / Wikimedia Commons",
-        "license": "CC0 1.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Google_logo.png",
-        "reuseAllowed": true,
-        "modified": "cropped and darkened"
       }
     },
     {
