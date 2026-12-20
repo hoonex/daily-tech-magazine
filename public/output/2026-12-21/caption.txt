@@ -1,0 +1,40 @@
+[2026-12-21] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 더 적게 말하고 더 많이 처리
+무슨 일? Gemini Helium은 이전 모델 수준의 기본 성능을 유지하면서 출력 토큰을 40% 넘게 줄였다고 Google이 밝혔다.
+왜 중요? 에이전트의 반복 호출 비용과 응답 지연을 함께 낮출 가능성이 있다.
+다음엔? 독립 코딩 평가와 실제 API 비용에서 절감 효과가 재현되는지 확인해야 한다.
+
+2. 초대형 AI가 PC 안으로
+무슨 일? AMD는 192GB 통합 메모리와 SSD 오프로딩으로 DeepSeek V4.1 Flash를 로컬 구동했다고 발표했다.
+왜 중요? 클라우드 밖에서 대형 모델을 돌릴 선택지가 넓어진다.
+다음엔? 32토큰/초 결과의 재현성·비용·전력 소모가 핵심이다.
+
+3. AI 칩에도 위치 추적?
+무슨 일? 미 상원이 첨단 칩 추적과 대중국 수출 통제를 강화하는 법안 패키지를 통과시켰다.
+왜 중요? AI 반도체 공급망의 규칙과 비용을 바꿀 수 있다.
+다음엔? 하원 처리와 실제 추적·동맹국 공조 조항을 지켜봐야 한다.
+
+오늘 한 줄: AI는 더 싸게 가까이서 돌고, 칩의 국경은 더 높아진다.
+
+출처
+- Google DeepMind 공식 발표: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- AMD 공식 기술 블로그: https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html
+- Tom's Hardware 독립 보도: https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter
+- Reuters: https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/
+- Associated Press: https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac
+- 연합뉴스: https://www.yna.co.kr/view/AKR20261220018100003
+- Environmental Integrity Project 보고서: https://environmentalintegrity.org/news/ai-boom-drives-76-increase-in-proposed-gas-power-plants-for-data-centers-since-april/
+- EIP 원문 보고서 PDF: https://environmentalintegrity.org/wp-content/uploads/2026/12/EIP_Data_Center_Power_Plants_Update-12.16.26.pdf
+- Bloomberg 보도 재전재 — Yahoo Finance: https://uk.finance.yahoo.com/news/nvidia-proposes-revenue-sharing-terms-184055921.html
+- OpenAI GitHub — 원문 프리프린트: https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026
+- OpenAI 도움말 센터: https://help.openai.com/ko-kr/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex
+- VALORANT 개발팀 공식 메시지: https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/
+- Tom's Hardware: https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112
+- Digital Trends: https://www.digitaltrends.com/computing/memory-shortage-new-gaming-pcs-used-ram/
+
+이미지 출처
+- Slide 1/2: BugWarp / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:AMD_Ryzen_9_5900X_by_BugWarp_03.jpg · cropped and darkened
+- Slide 2/3: Antny08 / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:The_US_Capitol_Building_10-23-2026.jpg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
