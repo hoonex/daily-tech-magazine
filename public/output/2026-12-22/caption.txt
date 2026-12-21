@@ -1,0 +1,39 @@
+[2026-12-22] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. OpenAI 내부 모델, 외부로
+무슨 일? OpenAI가 고성능 내부 모델을 일부 기업·연구자에게 제한 공개하는 Voyager를 시작했다.
+왜 중요? 최첨단 AI의 연구 접근성과 오남용 통제를 함께 시험한다.
+다음엔? 파트너 확대와 실제 환경의 안전성 평가 결과를 주목하자.
+
+2. AI 시대의 병목은 열
+무슨 일? Trane이 데이터센터 냉각 기술을 보유한 Baltimore Aircoil을 67억5천만 달러에 인수한다.
+왜 중요? AI 서버가 늘수록 냉각과 전력 효율이 인프라 경쟁력이 된다.
+다음엔? 2027년 거래 종결과 냉각 사업의 성장·효율 지표를 확인하자.
+
+3. 기지국 밖에서도 연결
+무슨 일? 미 통신 3사의 합작사가 AST 위성을 첫 직접연결 파트너로 선정했다.
+왜 중요? 별도 단말 없이 휴대폰 음영지역을 줄일 가능성이 있다.
+다음엔? 2027년 상용화와 위성·지상망 전환 품질을 지켜보자.
+
+오늘 한 줄: AI는 실험실을 나와 전력·냉각·연결 인프라와 만난다.
+
+출처
+- Reuters: https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/
+- Trane Technologies / SEC 공시: https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm
+- Reuters: https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/
+- T-Mobile 공식 발표: https://www.t-mobile.com/news/business/att-t-mobile-and-verizon-jv-selects-ast-spacemobile
+- Reuters: https://www.reuters.com/business/media-telecom/us-wireless-carriers-jv-names-ast-first-satellite-partner-2026-12-21/
+- Reuters: https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/
+- Reuters: https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714
+- Reuters: https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/
+- Reuters: https://www.reuters.com/world/asia-pacific/prm-technology-youibot-launch-hong-kong-ipos-worth-up-126-million-2026-12-21/
+- University of Illinois Urbana-Champaign: https://matse.illinois.edu/news/93849
+- Anthropic 공식 GitHub 저장소: https://github.com/anthropics/rattle
+- arXiv 원문: https://arxiv.org/abs/2612.21739
+
+이미지 출처
+- Slide 1/2: Coolcaesar / Wikimedia Commons · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg · cropped and darkened
+- Slide 2/3: Rsparks3 / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg · cropped and darkened
+- Slide 3/4: Gwendolyn Kurzen / U.S. Space Force · Public Domain (U.S. federal government work) · https://commons.wikimedia.org/wiki/File:BlueBird_11-13_Launches_from_Cape_Canaveral_Space_Force_Station_(9862283).jpg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
