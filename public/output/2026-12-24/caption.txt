@@ -1,0 +1,41 @@
+[2026-12-24] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. AI의 행동을 실행 전에 감시
+무슨 일? Google은 코딩 에이전트의 도구 호출을 검사하는 감시 시스템을 실제 내부 환경에 적용했다.
+왜 중요? 위험한 명령과 데이터 유출을 실행 단계에서 막는 방어층이다.
+다음엔? Antigravity 적용 후 차단 정확도와 오탐률을 확인하자.
+
+2. AI 개발 도구까지 노린 공급망 공격
+무슨 일? 정상 SDK 릴리스에 import만으로 실행되는 클라우드·Git·AI 도구 인증정보 수집 코드가 들어갔다.
+왜 중요? 개발자의 Codex·Claude·OpenCode 토큰도 공격 표면이 됐다.
+다음엔? 3.0.6 설치 여부와 캐시·컨테이너를 확인하고 자격증명을 교체하자.
+
+3. 로봇끼리 경험을 공유한다
+무슨 일? Figure는 400대의 휴머노이드가 집안일을 반복하며 5분마다 성공·실패 데이터를 공유하는 시설을 열었다.
+왜 중요? 실제 환경 학습 데이터를 집단으로 축적해 로봇 개선 속도를 높이려는 시도다.
+다음엔? 작업 성공률과 낯선 환경으로의 일반화 성능을 지켜보자.
+
+오늘 한 줄: AI가 현실에서 일할수록 보안·학습·인프라가 함께 진화한다.
+
+출처
+- Google DeepMind: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+- Google DeepMind 기술 논문: https://deepmind.google/documents/63/SecurityOversightAgent.pdf
+- OX Security: https://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/
+- Milvus GitHub 보안 이슈: https://github.com/milvus-io/pymilvus/issues/4037
+- Socket: https://www.socket.dev/blog/pymilvus-compromise
+- Figure 공식 발표: https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale
+- Mistral AI: https://mistral.ai/news/mistral-discovery/
+- GitHub Blog: https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
+- AWS Machine Learning Blog: https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/
+- Intel Newsroom: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/neurips-2026-scalable-physical-ai.html
+- Kioxia 공식 발표: https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html
+- NoExcuse 개발자 저장소: https://github.com/versodv/noexcuse-fg
+- Tom's Hardware: https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too
+- Valve Steam Deck News: https://www.steamdeck.com/en/news
+- Tom's Hardware: https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process
+
+이미지 출처
+- Slide 1/2: Google / Wikimedia Commons · Public Domain (simple logo) · https://commons.wikimedia.org/wiki/File:Google_DeepMind_2026.svg · cropped and darkened
+- Slide 2/3: Wikideas1 / Wikimedia Commons · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Humanoid_Robot.webp · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
