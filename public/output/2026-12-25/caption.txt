@@ -1,0 +1,42 @@
+[2026-12-25] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. AI가 게임과 칩도 설계한다
+무슨 일? OpenAI GPT-Ada는 코드·게임·로봇·CPU 설계까지 다루는 초기 사례를 공개했다.
+왜 중요? AI 개발 도구가 코드 작성에서 복합 엔지니어링으로 확장될 수 있다.
+다음엔? 실제 파트너 성과와 일반 개발자에게 열릴 시점을 보자.
+
+2. AI 팀이 분자 구조를 푼다
+무슨 일? Google의 에이전트 팀은 NMR 데이터와 화학 규칙·시뮬레이션을 결합해 20문제 중 19개를 첫 답으로 맞혔다.
+왜 중요? AI가 실험 데이터에서 과학적 가설을 검증하는 단계로 나아간다.
+다음엔? 더 큰 데이터셋과 실제 실험실 재현성을 확인하자.
+
+3. AI가 컴퓨터를 더 잘 다룬다
+무슨 일? Tencent Hy4.1 Flash는 OSWorld 2.1에서 74.9% 작업 성공률을 기록했다고 밝혔다.
+왜 중요? 에이전트 경쟁이 실제 업무 완수 능력으로 옮겨간다.
+다음엔? 다중 앱 작업과 오류 복구 성능을 지켜보자.
+
+오늘 한 줄: AI가 코드를 넘어 과학과 현실 세계로 들어간다.
+
+출처
+- OpenAI: https://openai.com/index/voyager/
+- OpenAI – 게임 개발: https://openai.com/index/next-generation-game-development/
+- Google Research: https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
+- The Next Web: https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini
+- Tencent Hunyuan 공식 업데이트 로그: https://hunyuan.tencent.com/model/hy-model/update-log
+- ToolStack 릴리스 추적: https://usetoolstack.com/releases
+- Reuters: https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/
+- 암스테르담 지방법원: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden
+- Reuters: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
+- Weill Cornell Medicine: https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
+- Science: https://www.science.org/
+- Cloudflare Blog: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks
+- Reuters: https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/
+- Reuters – 산업 영향: https://www.reuters.com/world/china/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies-2026-12-22/
+- OpenAI Developers: https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review
+- OpenAI Sound System Card: https://deploymentsafety.openai.com/sound
+- OpenAI ChatGPT Release Notes: https://help.openai.com/am-et/articles/6825453-chatgpt-release-notes
+
+이미지 출처
+- Slide 1/2: Alfred Edward Chalon / Wikimedia Commons · Public Domain · https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
