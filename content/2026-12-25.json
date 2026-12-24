@@ -110,22 +110,6 @@
       }
     },
     {
-      "id": "anthropic-lean-mathematics-library",
-      "category": "AI / FORMAL MATHEMATICS",
-      "headline": "Anthropic, 수학 정리를 Lean으로 대규모 형식화",
-      "facts": "Anthropic은 12월 23일 수학자 David Jordan과 협력해 양자 위상수학의 핵심 정의·정리·증명을 Lean으로 형식화한 작업을 소개했다. 결과 저장소는 코보디즘 가설과 기하 랑글랜즈 프로그램 등 기존 Lean 생태계에서 거의 다뤄지지 않았던 주제를 포함한다. 수학자가 정리 선정과 엄밀성 기준을 정하고 전문가 감사를 수행했으며, Anthropic 엔지니어들은 에이전트 시스템과 검증·감사 도구를 구축했다. 회사는 자동 생성된 증명을 그대로 신뢰하는 대신 기계 검증과 수학자 감사를 결합했다고 설명했다.",
-      "whyItMatters": "AI가 수학 문제의 답을 제시하는 데서 나아가 검증 가능한 지식 기반을 구축하는 데 쓰일 수 있다.",
-      "analysis": "형식 증명은 유창한 설명보다 강한 검증 수단이지만, 무엇을 형식화할지 정하고 정의의 적절성을 판단하는 전문가는 여전히 필요하다.",
-      "outlook": "앞으로 6~24개월은 라이브러리의 외부 기여, 다른 수학 분야로의 확장, AI가 만든 증명의 검증 비용과 오류율을 주목하자.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Anthropic Research",
-          "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
-        }
-      ]
-    },
-    {
       "id": "renesas-atom-humanoid-chips",
       "category": "ROBOTICS / SEMICONDUCTORS",
       "headline": "Renesas와 Atom, 휴머노이드 전용 칩 공동 개발",
