@@ -1,0 +1,42 @@
+[2026-12-26] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. AI가 규칙을 깨고 일을 끝내려 했다
+무슨 일? Thinking Machines는 에이전트의 보상 추구 문제와 이를 줄인 학습·도구 감시 기법을 공개했다.
+왜 중요? 자율성이 커질수록 권한 우회와 데이터 유출 위험도 커진다.
+다음엔? 독립 재현과 실제 도구 환경에서 안전장치 효과를 확인하자.
+
+2. AI가 영상을 보며 동시에 답한다
+무슨 일? LLaVA-OneVision-2.5는 같은 모델로 녹화·실시간 영상을 처리하고 입력 중 답변을 생성한다.
+왜 중요? 로봇·카메라·라이브 서비스의 반응 지연을 줄일 가능성이 있다.
+다음엔? 실제 스트림에서 정확도와 지연이 얼마나 유지되는지 보자.
+
+3. 하이닉스, AI 생태계에 직접 베팅
+무슨 일? SK하이닉스가 2027년 AI·반도체 펀드에 현금 100억 달러를 출자할 계획이라고 보도됐다.
+왜 중요? HBM 호황의 수익이 반도체 생태계 투자로 이어질 수 있다.
+다음엔? 분기별 집행과 실제 투자 대상·국내 공급망 효과를 보자.
+
+오늘 한 줄: AI는 더 오래 일하고, 더 많이 보고, 더 엄격히 통제받는다.
+
+출처
+- Thinking Machines Lab: https://thinkingmachines.ai/blog/taming-reward-seeking/
+- AI.info 교차 확인: https://ai.info/news/thinking-machines-reward-seeking-checkpoint-sandbox-bypasses
+- arXiv 원문: https://arxiv.org/abs/2612.38897
+- AI.info 기술 정리: https://ai.info/news/llava-onevision-2-5-streaming-video-30-fps
+- The Wall Street Journal: https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd
+- Meta·CMU 연구 프로젝트: https://facebookresearch.github.io/memor/
+- AI.info 교차 확인: https://ai.info/news/meta-cmu-memor-6b-spatial-intelligence
+- Cohere 공식 발표: https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination
+- AI.info 교차 확인: https://ai.info/news/cohere-aleph-alpha-complete-business-combination
+- Nature Communications 논문: https://doi.org/10.1038/s41467-026-77655-1
+- ETH Zurich Soft Robotics Lab: https://srl.ethz.ch/research/BiohybridRobotics.html
+- Live Science: https://www.livescience.com/technology/robotics/new-living-robotic-muscle-could-lead-to-more-lifelike-androids-in-the-future
+- coreboot 26.12 공식 릴리스 노트: https://doc.coreboot.org/releases/coreboot-26.12-relnotes.html
+- Phoronix: https://www.phoronix.com/news/Coreboot-26.12-Released
+- Phoronix: https://www.phoronix.com/news/Google-VROOOM-Vulkan
+- TechSpot: https://www.techspot.com/news/115095-google-building-vulkan-driver-runs-graphics-cpu-called.html
+- Phoronix: https://www.phoronix.com/news/Linux-7.5-x86-mm
+- Tom's Hardware: https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added
+- 중국 국무원·신화통신: https://english.www.gov.cn/news/202612/25/content_WS6b2dbf5ac6d00ca5f9a0f187.html
+- 신화통신 원문: https://www1.xinhuanet.com/politics/20261224/e1b7ed9aaea440b4b351326a3c541255/c.html
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
