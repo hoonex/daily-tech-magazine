@@ -1,0 +1,39 @@
+[2026-12-28] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. AI 메모리 세대교체 시작
+무슨 일? SK하이닉스가 32GB 용량의 8단 HBM4E 양산을 시작했다. 핀당 16Gbps 초과와 전력 효율 20% 개선을 제시했다.
+왜 중요? 차세대 AI 가속기의 메모리 병목과 전력 부담을 함께 겨냥한다.
+다음엔? 고객 인증·실제 출하량·삼성의 추격 속도가 관건이다.
+
+2. 에이전트가 앱을 만들고 배포한다
+무슨 일? Antigravity Remote Agents가 Cloud Run·Firestore·Google 로그인을 설정하고 라이브 HTTPS 앱을 배포한다.
+왜 중요? AI 코딩 도구가 코드 작성에서 서비스 출시까지 영역을 넓힌다.
+다음엔? 실제 운영 비용·권한 관리·배포 안정성을 확인하자.
+
+3. AI 인프라의 돈줄에 경고등
+무슨 일? AI 관련 부채 발행은 2027년 9,400억 달러로 늘 수 있고, 일부 기업의 CDS 비용은 급등했다.
+왜 중요? AI 투자 경쟁은 이제 수익화와 부채 상환 능력까지 시험받는다.
+다음엔? 2027년 빅테크 설비투자·현금흐름·차입 비용을 보자.
+
+오늘 한 줄: AI는 더 쉽게 배포되고, 더 많은 메모리를 먹고, 더 엄격히 수익을 증명해야 한다.
+
+출처
+- SK하이닉스 공식 발표: https://news.skhynix.com/en/mass-production-hbm4e/
+- Reuters: https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/
+- 연합뉴스: https://www.yna.co.kr/view/AKR20261227012100003
+- Google Antigravity 공식 문서: https://antigravity.google/docs/apps/
+- Google Antigravity 블로그: https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/
+- Financial Times: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de
+- Vercel 공식 변경 기록: https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway
+- Vercel 공식 문서: https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing
+- The Decoder: https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/
+- Artificial Analysis: https://artificialanalysis.ai/
+- arXiv 원문: https://arxiv.org/abs/2612.41434
+- ProDigi 기술 보고서: https://borowiecki.dev/pdf/2612.41434
+- LG전자 공식 보도자료: https://www.lg.co.kr/media/release/30910
+- 삼성전자 Exynos 2700 공식 페이지: https://semiconductor.samsung.com/kr/processor/mobile-processor/exynos-2700/
+- The Elec: https://www.thelec.net/news/articleView.html?idxno=16770
+- VALORANT 공식 개발자 메시지: https://playvalorant.com/en-us/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/
+- PC Gamer: https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
