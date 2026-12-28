@@ -1,232 +1,212 @@
 {
-  "date": "2026-12-28",
-  "edition": 88,
+  "date": "2026-12-29",
+  "edition": 89,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "AI의 다음 승부처는 실행·메모리·돈",
-  "deckSubtitle": "HBM4E 양산부터 원클릭 앱 배포, AI 인프라 신용 리스크까지",
+  "deckTitle": "AI 에이전트가 일하고, 로봇은 전략 자산이 된다",
+  "deckSubtitle": "Codex의 장기 작업 추적부터 로봇 수출 규제·바이오 근육까지",
   "top3": [
-    "sk-hynix-hbm4e-mass-production",
-    "google-antigravity-apps-cloud-deploy",
-    "ai-infrastructure-debt-risk"
+    "codex-cli-long-running-mcp-tasks",
+    "china-legged-robot-export-controls",
+    "fortinet-fortiagent-approved-actions"
   ],
-  "dailyAnalysis": "오늘의 흐름은 AI 경쟁이 모델 성능을 넘어 실제 시스템을 움직이는 실행 계층, 이를 뒷받침하는 메모리·반도체, 그리고 막대한 인프라 자본의 회수 가능성으로 확장된다는 점이다. SK하이닉스의 HBM4E 양산은 AI 가속기의 메모리 병목을 겨냥하고, Google Antigravity Apps와 Vercel의 자동 라우팅은 에이전트가 앱을 배포하고 요청마다 적합한 모델을 선택하는 개발 환경을 만든다. 반면 AI 관련 차입의 신용보험 비용 상승은 인프라 투자 규모가 커질수록 수익화와 현금흐름 검증도 중요해짐을 보여준다. 모델·도구·칩·자본이 하나의 경쟁 구조로 묶이고 있다.",
-  "recap": "AI는 더 쉽게 배포되고, 더 많은 메모리를 먹고, 더 엄격히 수익을 증명해야 한다.",
+  "dailyAnalysis": "오늘의 기술 흐름은 AI가 답변을 넘어 장시간 작업을 수행하는 실행 계층으로 이동하고, 그 실행력이 보안·물리적 로봇·산업 정책과 맞물리는 모습이다. Codex CLI는 MCP 작업을 끝까지 추적하고 진행 상황을 보여주며, Fortinet은 네트워크 운영 변경에 사람의 승인을 끼워 넣은 에이전트를 내놨다. 동시에 중국은 고성능 다리형 로봇뿐 아니라 관련 소프트웨어와 기술까지 수출 허가 대상으로 묶었다. 로봇의 경쟁력이 하드웨어만이 아니라 제어칩·생체형 구동기·공급망 정책으로 확장되고 있다.",
+  "recap": "AI는 일을 끝까지 맡고, 로봇은 산업과 안보의 핵심 기술이 된다.",
   "cover": {
-    "stat": "실행·메모리·자본",
-    "title": "AI 경쟁, 모델 다음 단계로",
-    "subtitle": "HBM4E 양산·에이전트 원클릭 배포·AI 부채 경고"
+    "stat": "실행형 AI × 피지컬 AI",
+    "title": "AI가 일을 끝내고\n로봇이 전략이 된다",
+    "subtitle": "Codex 장기 작업·로봇 수출 규제·승인형 보안 에이전트"
   },
   "stories": [
     {
-      "id": "sk-hynix-hbm4e-mass-production",
-      "category": "SEMICONDUCTORS / AI HARDWARE",
-      "headline": "SK하이닉스, HBM4E 8단 양산 시작",
-      "facts": "SK하이닉스는 2026년 12월 27일 7세대 고대역폭메모리 HBM4E 개발을 완료하고 8단 제품 양산을 시작했다고 발표했다. 이 제품은 32Gb DRAM 다이 8개를 쌓아 32GB 용량을 구현하며, 핀당 16Gbps 초과 전송 속도를 목표로 한다. 회사는 HBM4 대비 전력 효율이 20% 이상 개선됐다고 밝혔다. 양산 제품은 글로벌 고객사의 제품 검증과 시스템 최적화에 투입되며, 회사는 12단 48GB 제품 샘플도 별도로 진행해 왔다. 고객사별 실제 공급 시점과 대량 출하 규모는 공개되지 않았다.",
-      "whyItMatters": "AI 가속기의 성능은 연산칩뿐 아니라 데이터를 공급하는 HBM의 대역폭·전력·수율에 좌우된다.",
-      "analysis": "이번 발표의 핵심은 단순한 최고 사양보다 고객 수요가 12단에서 8단 32GB 구성으로 이동하는 변화에 생산 일정을 맞췄다는 점이다. 양산 개시와 안정적인 대량 공급은 다른 단계이므로 검증 통과와 수율이 진짜 경쟁력을 가를 것이다.",
-      "outlook": "향후 6~24개월은 Nvidia 차세대 플랫폼의 채택 여부, 고객 인증, 실제 출하량, 삼성전자의 HBM4E 양산 진척과 가격 경쟁을 확인해야 한다.",
+      "id": "codex-cli-long-running-mcp-tasks",
+      "category": "AI CODING / DEVELOPER TOOLS",
+      "headline": "Codex, 오래 걸리는 MCP 작업도 끝까지 추적",
+      "facts": "OpenAI는 12월 23일 Codex CLI 0.180.0을 공개했다. `codex exec`와 `codex review`에서 `--effort`로 추론 강도를 지정할 수 있고, 로컬 실행에서는 출력 상세도와 추론 요약도 조절한다. 가장 눈에 띄는 변화는 Codex가 장시간 실행되는 MCP 작업을 완료될 때까지 추적하고 TUI와 `codex exec`에 실시간 진행 상황을 표시하는 기능이다. 서비스 티어·승인 검토자·웹 검색·메모리 읽기도 CLI 명령에서 제어할 수 있다.",
+      "whyItMatters": "코딩 에이전트가 짧은 질의응답을 넘어 여러 도구가 얽힌 장기 작업을 관리하는 방향으로 진화한다.",
+      "analysis": "개발자의 역할은 명령을 반복 입력하는 것에서 작업 범위·권한·완료 조건을 설계하고 결과를 검증하는 쪽으로 이동할 수 있다. 다만 장기 실행일수록 잘못된 도구 호출과 비용 누적을 감시하는 장치가 중요하다.",
+      "outlook": "앞으로 6~24개월은 MCP 작업 복구·취소·승인 UX, 장기 작업의 성공률, 비용 가시성, Claude Code·OpenCode와의 실제 저장소 작업 비교가 관전 포인트다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "SK하이닉스 공식 발표",
-          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+          "name": "OpenAI Codex 공식 변경 기록",
+          "url": "https://learn.chatgpt.com/docs/changelog"
+        }
+      ],
+      "card": {
+        "stat": "Codex CLI 0.180.0",
+        "headline": "Codex가 장기 작업을 추적한다",
+        "what": "MCP 작업을 완료까지 따라가고 CLI와 TUI에 실시간 진행 상황을 표시한다.",
+        "why": "코딩 에이전트가 단발성 답변에서 지속적인 업무 실행으로 이동한다.",
+        "next": "장기 작업 성공률·복구·비용 통제를 확인하자.",
+        "hook": "에이전트가 작업을 끝까지 책임지는 시대"
+      }
+    },
+    {
+      "id": "china-legged-robot-export-controls",
+      "category": "ROBOTICS / GLOBAL POLICY",
+      "headline": "중국, 고성능 다리형 로봇 수출 허가제 시행",
+      "facts": "중국 상무부와 해관총서의 2026년 제63호 공고가 12월 29일부터 시행됐다. 일정 기준을 넘는 사족·다리형 로봇, 고토크 일체형 관절, 로봇 운영체제·시뮬레이션·학습 관련 소프트웨어와 일부 설계·제어 기술이 이중용도 수출 통제 대상에 포함된다. 예를 들어 특정 사족 로봇은 배터리 포함 중량 80kg 이상, 속도 20km/h 이상, 점프 60cm 이상 등 열거된 기준 중 하나만 충족해도 대상이 될 수 있다. 해당 품목의 수출에는 중국 당국의 허가가 필요하다.",
+      "whyItMatters": "로봇 공급망 경쟁이 완제품 가격을 넘어 핵심 부품·제어 소프트웨어·기술 이전까지 국가 안보와 연결된다.",
+      "analysis": "모든 로봇 수출이 막히는 조치는 아니다. 다만 사양 판정과 허가 절차가 복잡해지면 글로벌 제조사와 연구기관의 조달·협력 일정에 불확실성이 커질 수 있다.",
+      "outlook": "향후 6~24개월은 실제 허가 처리 기간, 통제 대상 판정 사례, 부품 공급 다변화, 미국·일본·유럽의 대응 정책을 지켜봐야 한다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "중국 상무부·해관총서 공고 원문",
+          "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html"
         },
+        {
+          "name": "홍콩 무역산업부 안내",
+          "url": "https://www.tid.gov.hk/en/tradecircular/2026/ci10522026.html?categoryId=27"
+        }
+      ],
+      "card": {
+        "stat": "12월 29일 시행",
+        "headline": "로봇도 수출 허가 시대",
+        "what": "중국이 고성능 다리형 로봇과 핵심 관절·관련 소프트웨어·기술을 수출 통제 목록에 넣었다.",
+        "why": "피지컬 AI의 핵심 공급망이 지정학 변수에 직접 노출된다.",
+        "next": "실제 허가 사례와 부품 조달 경로 변화를 보자.",
+        "hook": "휴머노이드 경쟁에 규제가 들어왔다"
+      }
+    },
+    {
+      "id": "fortinet-fortiagent-approved-actions",
+      "category": "AI AGENTS / CYBERSECURITY",
+      "headline": "Fortinet, 승인받고 움직이는 보안 에이전트 출시",
+      "facts": "Fortinet은 12월 17일 FortiAgent를 공개했다. FortiAgent는 Fortinet 보안 제품군의 데이터를 한 작업 공간으로 모아 네트워크·보안 문제를 조사하고 원인을 찾으며 해결 변경안을 제안한다. 관리자가 변경을 승인하면 지원 제품의 API 또는 MCP 경로를 통해 작업을 실행하고 기록을 남기는 구조다. FortiGate·FortiSwitch·FortiExtender·FortiAP·FortiAnalyzer 등 FortiOS 7.4 이상 환경을 대상으로 한다.",
+      "whyItMatters": "기업용 AI 에이전트가 보안 인프라에 접근할 때 자율 실행보다 승인·감사 로그를 포함한 통제형 자동화가 중요해진다.",
+      "analysis": "보안 운영은 반복 조사와 조치 준비를 자동화하기 좋은 분야지만, 잘못된 변경의 피해도 크다. 사람의 승인 단계가 실제로 얼마나 빠르고 명확하게 설계됐는지가 도입 성패를 가를 것이다.",
+      "outlook": "6~24개월 동안 지원 장비 확대, 사고 대응 시간 단축, 승인 누락 방지, MCP/API 권한 분리와 감사 가능성을 확인해야 한다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Fortinet 공식 발표",
+          "url": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-introduces-fortiagent-unify-network-and-security"
+        }
+      ],
+      "card": {
+        "stat": "Human approval",
+        "headline": "보안 AI는 승인받고 실행한다",
+        "what": "FortiAgent가 네트워크 문제를 조사하고 관리자가 승인한 변경만 API·MCP로 실행한다.",
+        "why": "기업은 자동화 속도와 운영 통제를 함께 확보하려 한다.",
+        "next": "실제 대응 시간과 권한·감사 체계를 확인하자.",
+        "hook": "AI에게 방화벽을 맡길 수 있을까?"
+      }
+    },
+    {
+      "id": "baidu-xiaoda-workplace-agent",
+      "category": "AI AGENTS / PRODUCTIVITY",
+      "headline": "바이두, 목표를 기억하며 일하는 PC 에이전트 시험",
+      "facts": "바이두는 12월 28일 업무 맥락을 추적하고 사용자의 목표에 맞춰 후속 작업을 이어가는 Xiaoda PC 에이전트의 비공개 테스트 신청을 받기 시작했다. 에이전트는 사용자가 매번 새 명령을 입력하지 않아도 작업 맥락의 변화를 감지하고 다음 단계를 이어가는 형태로 소개됐다. 바이두는 기업용 Dazi 에이전트 플랫폼과 Miaoda를 연결해 반복 업무를 데스크톱·웹·모바일에서 재사용 가능한 도구로 만드는 방향도 제시했다. 현재는 제한된 테스트 단계로 일반 사용자에게 널리 배포된 제품은 아니다.",
+      "whyItMatters": "AI 비서가 질문에 답하는 방식에서 사용자의 장기 목표와 작업 흐름을 이어가는 상시형 에이전트로 이동한다.",
+      "analysis": "맥락을 계속 추적하는 기능은 편리하지만 과도한 권한·잘못된 추론·백그라운드 실행을 관리해야 한다. 실제 업무 도입에서는 무엇을 기억하고 언제 행동하는지 사용자가 통제할 수 있어야 한다.",
+      "outlook": "정식 출시 여부, 앱 간 권한 범위, 작업 성공률, 개인정보 보존 정책과 기업용 감사 기능이 다음 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "AI Agent Store 12월 28일 동향",
+          "url": "https://aiagentstore.ai/ai-agent-news/2026-december"
+        }
+      ]
+    },
+    {
+      "id": "renesas-atom-humanoid-chips",
+      "category": "ROBOTICS / SEMICONDUCTORS",
+      "headline": "르네사스, 휴머노이드 전용 칩 공동 개발",
+      "facts": "일본 르네사스와 휴머노이드 로봇 스타트업 Atom은 12월 24일 휴머노이드용 반도체 공동 개발에 합의했다. 협력 범위에는 AI 처리, 모터 제어, 센서, 전력 관리 칩이 포함된다. Atom은 로봇 기술 요구사항과 시험 피드백을 제공하고 르네사스는 반도체 설계 역량을 결합한다. 양사는 반도체 공장에서 자재 운반과 설비 점검 등에 휴머노이드를 투입하는 가능성도 검토한다.",
+      "whyItMatters": "휴머노이드의 상용화에는 범용 AI뿐 아니라 모터·센서·전력 제어를 묶는 전용 반도체 생태계가 필요하다.",
+      "analysis": "로봇 제조사와 반도체 업체의 공동 설계는 부품 최적화에 유리하지만, 협약 자체가 양산 제품이나 대규모 도입을 뜻하지는 않는다.",
+      "outlook": "향후 6~24개월은 실제 칩 샘플, 로봇 실증 공정, 전력 효율 개선과 Atom의 생산 목표 달성 여부를 확인해야 한다.",
+      "status": "confirmed",
+      "sources": [
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
-        },
-        {
-          "name": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261227012100003"
-        }
-      ],
-      "card": {
-        "stat": "HBM4E 양산",
-        "headline": "AI 메모리 세대교체 시작",
-        "what": "SK하이닉스가 32GB 용량의 8단 HBM4E 양산을 시작했다. 핀당 16Gbps 초과와 전력 효율 20% 개선을 제시했다.",
-        "why": "차세대 AI 가속기의 메모리 병목과 전력 부담을 함께 겨냥한다.",
-        "next": "고객 인증·실제 출하량·삼성의 추격 속도가 관건이다.",
-        "hook": "AI 칩의 다음 병목은 메모리"
-      }
-    },
-    {
-      "id": "google-antigravity-apps-cloud-deploy",
-      "category": "AI AGENTS / DEVELOPER TOOLS",
-      "headline": "Antigravity, 에이전트가 만든 앱을 바로 배포",
-      "facts": "Google Antigravity는 12월 26일 Remote Agents가 만든 웹 앱·사이트·API를 Google Cloud Run에 배포하는 Antigravity Apps를 공개했다. 에이전트가 Cloud Run 호스팅, 공유 가능한 HTTPS 도메인, Firestore 데이터베이스와 Google 로그인을 구성한다. 공식 문서는 적격 개인 계정에 Google Cloud Starter Tier 프로젝트와 최대 10개 라이브 앱을 제공하며, 이 무료 티어에는 신용카드가 필요 없다고 설명한다. 이 기능은 로컬 세션이 아니라 Remote Agents에서 작동하고, 무료 제공 대상·쿼터는 계정과 프로젝트 조건을 따른다.",
-      "whyItMatters": "코드 생성에서 끝나지 않고 백엔드·인증·호스팅까지 에이전트가 연결하면 프로토타입을 실제 서비스로 옮기는 마찰이 크게 줄어든다.",
-      "analysis": "개발자 도구의 경쟁 단위가 IDE 안의 코드 작성에서 배포·운영까지 이어지는 전체 작업 흐름으로 이동하고 있다. 다만 무료 앱 개수는 무제한 운영을 뜻하지 않으며, 보안 규칙·비용 한도·운영 권한을 사람이 검토해야 한다.",
-      "outlook": "향후 6~24개월은 배포된 앱의 업데이트·롤백·관측성, 데이터 접근 제어, 무료 한도 초과 비용, 로컬 프로젝트와 원격 에이전트의 연결성이 관전 포인트다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Google Antigravity 공식 문서",
-          "url": "https://antigravity.google/docs/apps/"
-        },
-        {
-          "name": "Google Antigravity 블로그",
-          "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/"
-        }
-      ],
-      "card": {
-        "stat": "최대 10개 앱",
-        "headline": "에이전트가 앱을 만들고 배포한다",
-        "what": "Antigravity Remote Agents가 Cloud Run·Firestore·Google 로그인을 설정하고 라이브 HTTPS 앱을 배포한다.",
-        "why": "AI 코딩 도구가 코드 작성에서 서비스 출시까지 영역을 넓힌다.",
-        "next": "실제 운영 비용·권한 관리·배포 안정성을 확인하자.",
-        "hook": "프롬프트에서 라이브 서비스까지"
-      }
-    },
-    {
-      "id": "ai-infrastructure-debt-risk",
-      "category": "AI BUSINESS / FINANCE",
-      "headline": "AI 인프라 부채, 신용보험 비용도 사상 최고",
-      "facts": "Financial Times는 12월 28일 AI 붐에 자금을 대는 기업들의 신용부도스와프(CDS) 비용이 2026년 기록적인 수준으로 상승했다고 보도했다. Morgan Stanley는 AI 관련 채권 발행 규모가 2026년 약 6,500억 달러에서 2027년 9,400억 달러로 늘어날 수 있다고 추산했다. 보도에 따르면 Oracle의 5년물 CDS는 420bp를 넘었고 CoreWeave 관련 보호 비용은 1,400bp를 웃돌았다. 투자자들은 데이터센터 투자 확대와 함께 높은 차입, 마이너스 잉여현금흐름, 빠르게 감가상각되는 장비, 불확실한 AI 수익화를 우려하고 있다.",
-      "whyItMatters": "AI 인프라 투자가 커질수록 GPU 수요뿐 아니라 차입 비용과 현금흐름이 업계 확장 속도를 결정할 수 있다.",
-      "analysis": "이는 AI 수요가 사라졌다는 신호가 아니라, 모든 사업자가 같은 조건으로 자본을 조달할 수 없게 될 가능성을 보여준다. 모델·클라우드 매출이 설비투자와 이자 비용을 얼마나 빠르게 상쇄하는지가 다음 시장 구분선이다.",
-      "outlook": "2027년에는 하이퍼스케일러의 설비투자 계획, 데이터센터 가동률, 장기 고객 계약, 현금흐름과 차환 비용을 함께 봐야 한다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
-        }
-      ],
-      "card": {
-        "stat": "$940B 전망",
-        "headline": "AI 인프라의 돈줄에 경고등",
-        "what": "AI 관련 부채 발행은 2027년 9,400억 달러로 늘 수 있고, 일부 기업의 CDS 비용은 급등했다.",
-        "why": "AI 투자 경쟁은 이제 수익화와 부채 상환 능력까지 시험받는다.",
-        "next": "2027년 빅테크 설비투자·현금흐름·차입 비용을 보자.",
-        "hook": "AI 붐의 다음 시험은 수익"
-      }
-    },
-    {
-      "id": "vercel-ai-gateway-auto-routing",
-      "category": "AI AGENTS / MODEL ROUTING",
-      "headline": "Vercel, 요청 난도에 따라 AI 모델 자동 선택",
-      "facts": "Vercel은 12월 26일 AI Gateway의 Auto Routing을 공개 베타로 전환했다. 개발자는 `vercel/auto`라는 단일 모델 ID를 호출하면 결정 모델이 요청을 Light·Standard·Advanced·Frontier 네 단계로 분류하고 적절한 모델로 전달한다. 라우터는 모델 능력과 추정 비용을 함께 고려하며, 에이전트의 도구 호출 루프에서는 같은 모델·공급자를 유지해 프롬프트 캐시 손실을 줄인다. AI SDK 6 이상과 OpenAI·Anthropic API 형식을 지원하며 라우팅 추가 요금은 없지만 실제 응답 모델 사용료와 결정 호출 비용은 발생한다.",
-      "whyItMatters": "개발자가 모든 요청에 최고가 모델을 쓰거나 직접 복잡한 라우팅 규칙을 관리할 필요가 줄어든다.",
-      "analysis": "모델 자체의 성능 경쟁에 더해 모델 선택·캐시 유지·비용 최적화가 제품 품질의 일부가 되고 있다. 다만 자동 라우팅의 판단 기준이 서비스별 요구와 맞는지는 실제 워크로드로 검증해야 한다.",
-      "outlook": "향후 6~24개월은 라우팅 정확도, 공급자 장애 시 전환, 비용 절감률, 민감 데이터 처리와 모델 선택의 투명성이 핵심이다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "Vercel 공식 변경 기록",
-          "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
-        },
-        {
-          "name": "Vercel 공식 문서",
-          "url": "https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing"
+          "url": "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/"
         }
       ]
     },
     {
-      "id": "mistral-vibe-harness-benchmark",
-      "category": "AI CODING / DEVELOPER TOOLS",
-      "headline": "Mistral, 모델은 그대로 두고 코딩 점수를 끌어올렸다",
-      "facts": "Mistral의 코딩 에이전트 Vibe가 12월 24일 공개한 하네스 업데이트 뒤 Artificial Analysis Coding Agent Index에서 Mistral 5 Nano 점수가 31에서 42로, Mistral 5 Flash는 43에서 47로 상승했다고 보도됐다. 모델 가중치는 바꾸지 않고 에이전트 실행 환경을 개선한 것이 핵심이다. The Decoder는 Nano의 작업당 API 비용이 0.35달러에서 0.42달러로 늘었지만 작업 시간은 약 20% 줄었다고 전했다. 이는 특정 벤치마크와 평가 조건의 결과이며 모든 코드베이스에서 같은 향상이 보장되지는 않는다.",
-      "whyItMatters": "코딩 에이전트 성능은 모델 점수뿐 아니라 도구 사용·계획·검증을 묶는 하네스 설계에 크게 좌우될 수 있다.",
-      "analysis": "작은 모델을 더 잘 설계된 실행 환경에 넣는 방식은 추론 비용을 낮추는 현실적인 전략이 될 수 있다. 반대로 토큰 사용량이나 작업당 비용이 늘 수 있어 점수만으로 효율을 판단하면 안 된다.",
-      "outlook": "독립 벤치마크 재현, 실제 저장소에서의 수정 성공률, 작업당 비용·시간, 하네스 공개 범위가 다음 관전 포인트다.",
+      "id": "biohybrid-living-robot-muscle",
+      "category": "ROBOTICS / SCIENCE",
+      "headline": "살아 있는 근육으로 움직이는 바이오 로봇",
+      "facts": "ETH 취리히 연구진은 실험실에서 배양한 쥐 골격근과 하이드로젤 골격을 함께 설계한 바이오하이브리드 구동기를 개발했다. 컴퓨터 시뮬레이션으로 근육 배치와 구조를 공동 최적화하고, xolography 방식의 3D 프린팅으로 약 1.5cm 크기의 골격을 제작했다. 연구진은 이전 모델보다 최대 11배 큰 움직임 범위를 관찰했다고 보고했다. 다만 큰 구조로 확장하려면 산소·영양 공급과 노폐물 제거를 위한 인공 혈관계가 필요하고, 배양 조직의 반응 편차도 해결해야 한다.",
+      "whyItMatters": "로봇의 구동 방식이 모터와 기어를 넘어 생체 조직의 유연한 변형을 활용하는 방향으로 넓어진다.",
+      "analysis": "이 결과는 사람형 로봇의 근육을 곧바로 대체할 기술이라기보다 소프트 로보틱스와 생체재료 설계의 기초 연구다. 크기 확장과 장기 생존성이 가장 큰 장벽이다.",
+      "outlook": "6~24개월 동안 더 큰 구동기의 반복성, 수명, 전기 자극 제어, 혈관화 기술과 의료 연구용 응용 가능성을 지켜볼 만하다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+          "name": "Nature Communications 논문",
+          "url": "https://doi.org/10.1038/s41467-026-77655-1"
         },
         {
-          "name": "Artificial Analysis",
-          "url": "https://artificialanalysis.ai/"
+          "name": "ETH Zurich 연구 설명",
+          "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/12/"
         }
       ]
     },
     {
-      "id": "prodigi-dexterous-robot-agent",
-      "category": "ROBOTICS / EMBODIED AI",
-      "headline": "AI 에이전트가 양손 로봇의 57개 관절을 조율",
-      "facts": "Proception AI 연구진은 12월 24일 ProDigi 기술 보고서를 공개했다. 시스템은 작업을 받기 전에 로봇 모델·카메라 보정·동작 검사 도구를 이용해 지각·경로 계획·그립 코드를 작성하고 시험한다. 실제 작업 중에는 카메라와 관절 측정값을 바탕으로 Proception 1 로봇의 57개 관절 움직임을 매초 계획하고 결과를 다시 관찰한다. 시뮬레이션 120개 작업 중 110개를 해결했고, 실물 로봇에서는 분리수거와 그릇 쌓기 등을 포함한 15회 시험 중 12회 성공했다고 보고했다.",
-      "whyItMatters": "언어 모델 기반 에이전트가 단순 그리퍼를 넘어 손가락·팔·몸통을 함께 제어하는 정교한 조작으로 확장될 가능성을 보여준다.",
-      "analysis": "시뮬레이션 점수와 소수의 실물 시험은 범용 가정용 로봇의 완성도를 의미하지 않는다. 하지만 작업 전에 코드를 준비하고 실제 피드백으로 수정하는 구조는 로봇용 에이전트 설계의 중요한 방향이다.",
-      "outlook": "다양한 물체·조명·실패 복구 상황에서 성공률이 유지되는지, 준비 단계의 코드가 다른 로봇으로 이식되는지, 장시간 안전성이 검증되는지 지켜봐야 한다.",
+      "id": "japan-ai-semiconductor-budget-fy2027",
+      "category": "AI BUSINESS / SEMICONDUCTORS",
+      "headline": "일본, AI·반도체·로봇에 1.98조 엔 예산안",
+      "facts": "일본 경제산업성의 2027회계연도 예산안 요약에는 AI·반도체·로봇 분야에 1조 9,815억 엔이 배정됐다. 지원 항목에는 차세대 반도체 연구개발, AI 로봇·피지컬 AI를 위한 멀티모달 기반 모델, 중요 부품의 연구개발과 양산화가 포함된다. 해당 금액은 정부 예산안의 수치로 최종 국회 심의와 사업별 집행 조건은 별도 절차를 거친다.",
+      "whyItMatters": "일본이 AI를 소프트웨어만의 산업이 아니라 반도체·로봇·제조 공급망을 묶는 국가 전략으로 밀고 있다.",
+      "analysis": "예산 규모만으로 산업 경쟁력이 보장되지는 않는다. 지원금이 실제 생산능력·인재·민간 투자와 연결되는지, 사업별 성과가 중요하다.",
+      "outlook": "2027년 예산 확정, 보조금 수혜 기업, Rapidus 등 반도체 사업의 일정, 로봇 부품 양산 성과를 추적할 필요가 있다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "arXiv 원문",
-          "url": "https://arxiv.org/abs/2612.41434"
-        },
-        {
-          "name": "ProDigi 기술 보고서",
-          "url": "https://borowiecki.dev/pdf/2612.41434"
+          "name": "일본 재무성 2027회계연도 예산안 자료",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf"
         }
       ]
     },
     {
-      "id": "lg-gram-pro-2027-990g",
-      "category": "PC HARDWARE / LAPTOPS",
-      "headline": "16인치 OLED 노트북이 990g",
-      "facts": "LG전자는 12월 21일 2027년형 LG 그램 프로를 공개하고 CES 2027에서 선보일 예정이라고 밝혔다. 16형 모델은 에어로카본 소재와 내부 부품 재설계를 적용해 990g 무게를 구현했으며, 전작보다 200g 이상 가벼워졌다고 회사는 설명했다. 인텔 Core Ultra 시리즈 3 프로세서와 OLED 패널을 탑재하고, 온디바이스 AI 문서 검색·회의 음성 변환·요약 기능을 제공한다. LG는 16형 모델에 71.34Wh 배터리를 탑재해 최대 26시간 사용을 제시했으며 국내 판매는 2027년 1월 5일부터 순차 시작한다고 밝혔다.",
-      "whyItMatters": "대형 OLED와 온디바이스 AI를 유지하면서 1kg 아래로 내려가면 휴대용 고성능 노트북의 설계 기준이 달라질 수 있다.",
-      "analysis": "무게 수치는 매력적이지만 실제 구매 판단은 지속 성능·팬 소음·배터리 실사용·가격에 달려 있다. 990g이 장시간 고부하 작업에서도 발열과 성능을 잘 제어하는지는 별도 리뷰가 필요하다.",
-      "outlook": "CES 실물 공개와 국내 가격, 독립 배터리 테스트, Core Ultra 시리즈 3의 지속 성능, 14형 모델의 무게·배터리 사양을 확인하자.",
+      "id": "xpeng-xenith-external-chip-business",
+      "category": "AI HARDWARE / AUTOMOTIVE",
+      "headline": "샤오펑, 자율주행 AI 칩 외부 공급 확대",
+      "facts": "샤오펑의 반도체 사업 조직 Xenith는 12월 28일 Senior Intelligent Driving 및 Joyson Electronics 계열 Joynext와 협력 프레임워크를 체결했다고 발표했다. 세 회사는 샤오펑의 Turing AI 칩을 기반으로 고연산 도메인 컨트롤러를 공동 개발하고 대형 상용차용 L4 피지컬 AI 솔루션을 추진한다. 이번 협력은 자체 차량에 쓰던 칩을 외부 산업·차량 생태계로 확장하려는 움직임으로 해석된다. 구체적인 양산 일정과 공급 물량은 공개되지 않았다.",
+      "whyItMatters": "자동차 제조사가 자체 AI 칩을 외부 고객에게 판매하면 차량용 반도체 시장의 경쟁 구도가 달라질 수 있다.",
+      "analysis": "협력 발표는 제품 검증이나 대량 매출과 다르다. 실제 고객사 적용과 안전 인증, 칩의 성능·전력·개발 생태계가 관건이다.",
+      "outlook": "향후 6~24개월은 도메인 컨트롤러 시제품, L4 상용차 실증, 외부 고객 확보와 Xenith의 독립 사업화 진척을 살펴보자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "LG전자 공식 보도자료",
-          "url": "https://www.lg.co.kr/media/release/30910"
+          "name": "CnEVPost",
+          "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/"
         }
       ]
     },
     {
-      "id": "samsung-exynos-2700-side-by-side",
-      "category": "MOBILE HARDWARE / SEMICONDUCTORS",
-      "headline": "삼성 엑시노스 2700, AP와 메모리를 옆으로 배치",
-      "facts": "삼성전자는 Exynos 2700의 사양을 반도체 공식 사이트에 공개했으며, 2세대 2nm GAA 공정을 사용하고 현재 양산 중이라고 밝혔다. 가장 눈에 띄는 변화는 애플리케이션 프로세서와 DRAM을 수직으로 쌓는 대신 나란히 배치하는 Side-by-Side 패키징이다. 삼성은 이 구조가 전작 대비 열저항을 최대 20% 낮춘다고 주장하며, CPU 성능 최대 19%, GPU 성능 최대 33%, NPU 전력 효율 최대 50% 개선 수치도 제시했다. 이 수치는 삼성 내부 비교 결과이며 실제 탑재 스마트폰과 출시 지역은 아직 공식 확인되지 않았다.",
-      "whyItMatters": "스마트폰의 장시간 게임·영상 처리·온디바이스 AI 성능을 좌우하는 발열 문제를 칩 패키지 설계 단계에서 해결하려는 시도다.",
-      "analysis": "열저항 감소가 곧바로 기기 온도 20% 하락이나 게임 성능 20% 향상을 뜻하지는 않는다. 실제 제품의 냉각 구조와 전력 제한, 소프트웨어 최적화가 결과를 결정한다.",
-      "outlook": "2027년 갤럭시 제품 탑재 여부, 실기기 벤치마크, 장시간 게임 시 스로틀링, LPDDR5X 메모리 선택의 영향이 관전 포인트다.",
+      "id": "valorant-tpm-secureboot-anti-cheat",
+      "category": "GAMES / VALORANT / PC SECURITY",
+      "headline": "발로란트, 상위 랭크부터 TPM·Secure Boot 요구",
+      "facts": "Riot Games는 12월 1일 공개한 VALORANT 13.11 패치 노트에서 PC의 Ascendant 이상 랭크 이용자에게 12월 11일부터 TPM과 Secure Boot 활성화를 요구한다고 밝혔다. Riot은 2027년 초 더 많은 랭크로 확대할 계획이라고 설명했다. 이는 치트 방지와 경쟁 환경 보호를 위한 보안 기반 요구사항으로 안내됐다. 콘솔에는 적용되지 않는 PC 전용 변경이다.",
+      "whyItMatters": "경쟁 게임의 안티치트가 운영체제와 펌웨어 보안 설정까지 요구하면서 PC 게임 환경에 영향을 준다.",
+      "analysis": "보안 기준 강화는 치트 대응에 도움이 될 수 있지만 구형 PC·펌웨어 설정이 어려운 이용자에게 진입 장벽이 된다. 실제 차단 효과와 오탐·지원 품질을 함께 봐야 한다.",
+      "outlook": "2027년 초 적용 랭크 확대 범위, 지원 문서, 호환성 이슈와 치트 발생 추세가 관전 포인트다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "삼성전자 Exynos 2700 공식 페이지",
-          "url": "https://semiconductor.samsung.com/kr/processor/mobile-processor/exynos-2700/"
-        },
-        {
-          "name": "The Elec",
-          "url": "https://www.thelec.net/news/articleView.html?idxno=16770"
+          "name": "VALORANT 공식 패치 노트",
+          "url": "https://playvalorant.com/en-US/news/game-updates/valorant-patch-notes-13-11/"
         }
       ]
     },
     {
-      "id": "valorant-v27-2027-roadmap",
+      "id": "valorant-v27-teamplay-roadmap",
       "category": "GAMES / VALORANT",
-      "headline": "발로란트, 2027년은 경쟁전과 세계관 확장에 집중",
-      "facts": "VALORANT 게임 디렉터 Joe Lee는 12월 16일 연말 개발자 메시지에서 2027년 V27을 앞둔 방향을 공개했다. 개발팀은 경쟁 경험을 계속 강화하는 동시에 요원과 세계관, Mirrorverse 이야기를 확장하겠다고 밝혔다. 메시지에는 신규 스토리 방향을 보여주는 Operation Nightfall 티저가 포함됐다. 구체적인 패치 일정이나 신규 요원·맵의 출시 날짜는 공개하지 않았다.",
-      "whyItMatters": "장기 서비스 FPS에서 밸런스와 경쟁전 개선뿐 아니라 세계관·콘텐츠 업데이트가 이용자 유지 전략의 일부가 되고 있다.",
-      "analysis": "이번 글은 확정된 기능 목록이 아니라 개발팀의 방향성 예고다. 실제 평가는 랭크 시스템·매치 품질 변화와 티저가 게임 내 콘텐츠로 연결되는 시점에 가능하다.",
-      "outlook": "2027년 초 V27 로드맵, 경쟁전 매치메이킹·밸런스 변경, Operation Nightfall의 실제 스토리 콘텐츠 공개를 지켜보자.",
+      "headline": "발로란트 V27, 팀 조합 다양성에 초점",
+      "facts": "VALORANT 게임 디렉터 Joe Lee는 12월 16일 연말 개발자 메시지에서 2027년 V27의 방향을 간략히 밝혔다. 개발팀은 각 역할군의 픽 다양성을 높이고 맵·요원·무기 선택에 따라 팀 전략이 더 달라지도록 만들겠다고 했다. 특히 이니시에이터·센티널·컨트롤러 역할군의 일부 요원을 강화해 조합 선택지를 넓히겠다는 계획을 언급했다. 구체적인 패치 날짜와 대상 요원은 아직 공개되지 않았다.",
+      "whyItMatters": "경쟁전 메타가 특정 조합에 고착되는 문제를 Riot이 공식적으로 개선 과제로 보고 있다는 신호다.",
+      "analysis": "방향성 발표만으로 실제 메타 변화가 보장되지는 않는다. 역할군별 강화가 과도하면 새로운 고착 조합을 만들 수 있어 패치 후 통계가 중요하다.",
+      "outlook": "2027년 V27 초기 패치, 역할군별 픽률·승률 변화, 맵별 조합 다양성과 프로 경기 반영을 확인하자.",
       "status": "confirmed",
       "sources": [
         {
           "name": "VALORANT 공식 개발자 메시지",
           "url": "https://playvalorant.com/en-us/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/"
-        }
-      ]
-    },
-    {
-      "id": "gaming-laptop-razer-blade-16-award",
-      "category": "PC GAMING / LAPTOPS",
-      "headline": "PC Gamer가 뽑은 2026년 최고 게이밍 노트북",
-      "facts": "PC Gamer는 2026년 최고의 게이밍 노트북으로 Razer Blade 16을 선정했으며 2년 연속 같은 모델 계열이 수상했다고 보도했다. 올해 모델은 Intel Panther Lake Core Ultra 9 386H와 RTX 5090, 32GB LPDDR5x-9600, 2TB SSD, 16형 OLED를 조합했다. 리뷰는 얇은 알루미늄 섀시와 디스플레이, 균형 모드에서의 소음 제어를 장점으로 들었다. 반면 얇은 설계 때문에 RTX 5090의 최대 성능을 충분히 끌어내기 어렵고, 생산성·배터리 성능은 이전 AMD 모델보다 떨어졌으며 가격은 약 5,000달러 수준으로 올랐다고 평가했다.",
-      "whyItMatters": "최고급 노트북도 GPU 이름만으로 성능을 판단할 수 없고, 두께·전력 제한·냉각·가격 사이의 타협이 중요하다는 사례다.",
-      "analysis": "고가 게이밍 노트북의 핵심은 최고 사양 부품을 넣는 것보다 실제 지속 성능과 휴대성의 균형이다. 일반 구매자에게는 수상보다 가격 대비 프레임과 소음·온도 리뷰가 더 중요하다.",
-      "outlook": "2027년 CES 신제품과 Panther Lake 기반 노트북의 실측 성능, GPU 전력 설정, 가격 경쟁을 비교해 볼 만하다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/"
         }
       ]
     }
