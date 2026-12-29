@@ -1,0 +1,33 @@
+[2026-12-30] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 엔비디아 독주에 균열
+무슨 일? 구글 TPU가 외부 고객으로 확대되고 메타도 2027년 TPU 용량을 대거 확보한 것으로 보도됐다.
+왜 중요? AI 칩 가격과 공급 협상력이 빅테크 쪽으로 이동할 수 있다.
+다음엔? TPU의 외부 고객 실사용과 CUDA 대체 생태계를 보자.
+
+2. 새해부터 칩 규제 확대
+무슨 일? 미국의 새 통제가 중국향 반도체·제조 장비·관련 서비스까지 범위를 넓힌다.
+왜 중요? 칩 공급망과 장비 유지보수까지 지정학 리스크가 번진다.
+다음엔? 동맹국 이행과 중국의 보복·예외 허가를 확인하자.
+
+3. 달에도 통신망을 깐다
+무슨 일? SpaceX가 달 궤도 288기와 지구-달 사이 317기로 구성된 Lunarlink를 FCC에 신청했다.
+왜 중요? 달 탐사의 지속 운영을 뒷받침할 통신 인프라 경쟁이 시작된다.
+다음엔? FCC 승인·발사 일정·Artemis와의 연결을 보자.
+
+오늘 한 줄: AI 경쟁은 칩 독주를 넘어 공급망과 달·공장으로 확장된다.
+
+출처
+- Reuters: https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/
+- AP News: https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd
+- Reuters: https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/
+- SK hynix SEC filing: https://www.sec.gov/Archives/edgar/data/2120882/000119312526508936/d157104d6k.htm
+- Reuters: https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/
+- LG Global Newsroom: https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027/
+- 한화그룹 공식 보도자료: https://www.hanwha.co.kr/newsroom/media_center/news/news_view.do?seq=16545
+- 산업통상부 공식 보도자료: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172594/view?mno=&pageIndex=1
+- 뉴스와이어·Acer 보도자료: https://www.newswire.co.kr/newsRead.php?no=1050403
+- Reuters: https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/
+- MarketWatch: https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
