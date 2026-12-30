@@ -1,0 +1,35 @@
+[2026-12-31] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. AI 칩 한 개가 3kW
+무슨 일? Broadcom 차세대 AI 가속기에 맞춰 3차원 다단 액체 냉각판을 공동 설계한다.
+왜 중요? AI 데이터센터의 병목이 연산칩에서 전력·열 관리로 번진다.
+다음엔? 실제 랙에서 토큰/W와 냉각 효율이 얼마나 개선되는지 확인.
+
+2. 웹 인증도 양자내성으로
+무슨 일? Cloudflare Access가 앱별 양자내성 JWT 서명을 베타로 지원한다.
+왜 중요? 미래의 양자 공격에 대비해 서비스 인증 체계를 미리 바꾼다.
+다음엔? 베타 안정성과 실제 서비스 호환성, 적용 범위를 보자.
+
+3. 로봇도 작고 빠르게 생각한다
+무슨 일? Dexmal이 추론과 정밀 조작을 한 정책에 묶은 오픈 로봇 모델 DM1-Flash를 공개.
+왜 중요? 로봇 학습의 비용과 행동 지연을 낮출 가능성이 있다.
+다음엔? 가중치 재현과 여러 로봇에서의 실제 조작 성공률을 보자.
+
+오늘 한 줄: AI는 업무와 로봇을 움직이고, 인프라는 열과 보안을 다시 설계한다.
+
+출처
+- Frore Systems: https://www.froresystems.com/media-room/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus
+- Tom's Hardware: https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots
+- Cloudflare Changelog: https://developers.cloudflare.com/changelog/post/2026-12-30-access-post-quantum-jwt-signing/
+- arXiv 논문: https://arxiv.org/abs/2612.44337
+- Dexmal OpenDM GitHub: https://github.com/dexmal/opendm
+- 연합뉴스: https://www.yna.co.kr/view/AKR20261229151300003
+- 전자신문: https://www.etnews.com/20261229000361
+- Tencent Cloud via PR Newswire: https://www.prnewswire.com/news-releases/tencent-cloud-ai-gateway-unveils-new-version-to-govern-ai-calls-through-a-single-entry-point-302975787.html
+- Amap via PR Newswire: https://www.prnewswire.com/news-releases/alibabas-amap-unveils-abot-sim-0-embodied-simulation-platform-for-training-robots-to-tackle-real-world-tasks-302976359.html
+- TrendForce: https://www.trendforce.com/presscenter/news/20261229-13376.html
+- Google DeepMind: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/?hl=en-US
+- TechSpot: https://www.techspot.com/news/115168-intel-data-collection-app-caught-writing-115gb-laptop.html
+- Tom's Hardware: https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
