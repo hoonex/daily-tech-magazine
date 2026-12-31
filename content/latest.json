@@ -1,215 +1,236 @@
 {
-  "date": "2026-12-31",
-  "edition": 91,
+  "date": "2027-01-01",
+  "edition": 92,
   "brand": "DAILY TECH",
   "handle": "@daily_tech_magazine",
-  "deckTitle": "AI가 스스로 일하고, 칩은 3kW 열과 싸운다",
-  "deckSubtitle": "삼성 업무 에이전트·양자내성 인증·차세대 로봇 모델",
+  "deckTitle": "AI가 PC 안으로 들어오고, 로봇은 현실을 배운다",
+  "deckSubtitle": "로컬 생성형 스튜디오·추론형 로봇 모델·네이버 업무 에이전트",
   "top3": [
-    "broadcom-multi-kilowatt-ai-xpu-cooling",
-    "cloudflare-post-quantum-access-jwt",
-    "dexmal-dm1-flash-robot-foundation-model"
+    "unsloth-creative-studio-local-ai-media",
+    "worv-0-robot-memory-reasoning-model",
+    "naver-bird-smartplace-agent"
   ],
-  "dailyAnalysis": "오늘의 기술은 AI를 실제 업무와 물리적 행동에 연결하는 동시에 그 기반 인프라의 한계를 밀어붙인다. 삼성 SPICA와 Tencent AI Gateway는 에이전트의 업무 실행과 통제를 기업 시스템 안으로 가져오고, Dexmal의 5B 로봇 모델과 Alibaba의 시뮬레이션은 로봇 학습의 데이터 비용을 낮추려 한다. 한편 3kW급 AI 가속기 냉각과 Cloudflare의 양자내성 서명은 차세대 AI 인프라가 전력·열·보안 문제를 함께 풀어야 함을 보여준다.",
-  "recap": "AI는 업무와 로봇을 움직이고, 인프라는 열과 보안을 다시 설계한다.",
+  "dailyAnalysis": "새해 첫 기술 흐름은 AI를 클라우드 대화창에서 실제 작업 환경으로 옮기는 것이다. Unsloth는 이미지·영상·음성을 로컬 PC에서 다루는 통합 스튜디오를 열었고, 네이버 Bird는 소상공인의 매장 운영 API를 대화형 에이전트에 연결했다. 로봇 분야에서는 WoRV-0와 LingYu의 장시간 양팔 조작 데이터가 기억·추론·행동을 평가할 기반을 넓힌다. 동시에 1X의 제한적 NEO 배송과 중국 GPU 업체의 대형 클러스터 계획은 상용화의 현실과 검증 과제를 함께 드러낸다.",
+  "recap": "AI가 PC와 매장 업무에 들어오고, 로봇은 현실 데이터로 배운다.",
   "cover": {
-    "stat": "3,000W+",
-    "title": "AI의 다음 한계는\n칩 바깥에 있다",
-    "subtitle": "업무 에이전트·로봇 파운데이션 모델·초고전력 칩 냉각"
+    "stat": "로컬 AI + 피지컬 AI",
+    "title": "AI가 화면 밖으로\n움직이기 시작했다",
+    "subtitle": "내 PC의 생성 스튜디오·기억하는 로봇 모델·네이버 매장 에이전트"
   },
   "stories": [
     {
-      "id": "broadcom-multi-kilowatt-ai-xpu-cooling",
-      "category": "AI HARDWARE / DATA CENTERS",
-      "headline": "AI 칩 한 개가 3kW…냉각판도 새로 설계",
-      "facts": "Frore Systems는 12월 28일 Broadcom의 차세대 3.5D XDSiP AI 가속기를 위한 LiquidJet 직접 칩 냉각판 협력을 발표했다. 회사가 밝힌 대상 XPU의 소비전력은 3,000W를 넘고, 연산 다이의 국소 열유속은 400W/cm²를 넘는다. LiquidJet은 칩의 열 분포에 맞춘 3차원 다단 냉각 구조로, Frore는 AI 토큰/W 효율을 최대 25% 높일 수 있다고 주장한다. 해당 수치는 공급사 발표이며 실제 시스템 전체에서의 독립 검증 결과는 아직 공개되지 않았다.",
-      "whyItMatters": "AI 가속기 성능 경쟁이 칩 설계뿐 아니라 전력 공급·냉각·랙 인프라의 한계에 좌우되기 시작했다.",
-      "analysis": "가속기당 수 kW는 데이터센터의 전력 밀도와 냉각 설계를 바꾼다. 다만 공급사의 효율 개선 수치는 실제 고객 환경에서 확인해야 한다.",
-      "outlook": "2027년 CES 시연, 고객 시스템 적용, 실제 토큰/W·냉각수 사용량·장기 신뢰성 데이터가 관전 포인트다.",
+      "id": "unsloth-creative-studio-local-ai-media",
+      "category": "LOCAL AI / CREATIVE TOOLS",
+      "headline": "이미지·영상·음성을 PC 안에서…Unsloth 통합 스튜디오",
+      "facts": "Unsloth가 이미지·영상·음성 생성과 편집을 한데 묶은 Creative Studio를 공개했다. macOS, Windows, Linux에서 사용할 수 있고 모델을 내려받은 뒤 오프라인으로 작업할 수 있다고 회사는 설명한다. FLUX 계열 이미지 모델, LTX 영상 모델, MiniMax 계열과 Kokoro·Qwen TTS 등 여러 모델을 하나의 인터페이스에서 다루도록 구성했다. 로컬 모델을 쓰는 경우 프롬프트와 미디어가 기기 밖으로 전송되지 않는다고 안내하지만, 클라우드 모델을 선택하면 예외다.",
+      "whyItMatters": "로컬 LLM 도구가 텍스트를 넘어 이미지·영상·음성 제작까지 확장돼 개인 PC가 AI 제작 스튜디오가 될 수 있다.",
+      "analysis": "모델별 설치와 파이프라인 조립의 진입장벽을 낮추는 방향이다. 다만 실제 사용성은 GPU 메모리, 모델 라이선스, 생성 속도와 결과물 품질에 좌우된다.",
+      "outlook": "향후 6~24개월은 중급 GPU에서의 영상 생성 속도, 모델별 라이선스 표시, 로컬 에이전트와의 연동 및 프로젝트 관리 기능을 지켜볼 만하다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Frore Systems",
-          "url": "https://www.froresystems.com/media-room/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus"
+          "name": "Unsloth Creative Studio 공식 페이지",
+          "url": "https://www.unsloth.ai/creative"
         },
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots"
+          "name": "Unsloth GitHub Releases",
+          "url": "https://github.com/unslothai/unsloth/releases"
         }
       ],
       "card": {
-        "stat": "3,000W+",
-        "headline": "AI 칩 한 개가 3kW",
-        "what": "Broadcom 차세대 AI 가속기에 맞춰 3차원 다단 액체 냉각판을 공동 설계한다.",
-        "why": "AI 데이터센터의 병목이 연산칩에서 전력·열 관리로 번진다.",
-        "next": "실제 랙에서 토큰/W와 냉각 효율이 얼마나 개선되는지 확인.",
-        "hook": "AI의 다음 한계는 칩 바깥에 있다"
+        "stat": "이미지 · 영상 · 음성",
+        "headline": "AI 제작실이 PC 안으로",
+        "what": "Unsloth가 여러 생성 모델을 한 앱에 묶어 로컬 이미지·영상·음성 제작을 지원한다.",
+        "why": "클라우드 의존과 제작 파이프라인 진입장벽을 낮출 수 있다.",
+        "next": "중급 GPU 속도와 모델 호환성, 로컬 에이전트 연결을 확인하자.",
+        "hook": "내 PC가 AI 크리에이티브 스튜디오로"
       }
     },
     {
-      "id": "cloudflare-post-quantum-access-jwt",
-      "category": "CYBERSECURITY / POST-QUANTUM",
-      "headline": "Cloudflare Access, 양자내성 JWT 서명 베타",
-      "facts": "Cloudflare는 12월 30일 Cloudflare Access에서 양자내성 JWT 서명을 베타로 제공한다고 발표했다. 개별 Access 애플리케이션에 ML-DSA-44 서명을 선택 적용해 Cloudflare가 원본 서버로 보내는 토큰의 서명 보호를 강화한다. ML-DSA는 NIST가 표준화한 격자 기반 전자서명 계열이다. 현재는 베타이며 모든 앱에 자동 적용되는 기능은 아니다.",
-      "whyItMatters": "양자컴퓨터가 현실화되기 전부터 인증 토큰과 서비스 간 신뢰 체계를 양자내성 방식으로 옮기는 준비가 시작됐다.",
-      "analysis": "암호 알고리즘 전환은 키·인증서 크기, 성능, 상호운용성까지 바꾼다. 앱 단위 선택 적용은 점진적 마이그레이션을 시험하기 좋은 접근이다.",
-      "outlook": "베타 안정성, 브라우저·프록시 호환성, 다른 인증 계층으로의 ML-DSA 확대와 표준 전환 일정을 지켜볼 필요가 있다.",
+      "id": "worv-0-robot-memory-reasoning-model",
+      "category": "ROBOTICS / OPEN RESEARCH",
+      "headline": "9B 로봇 모델, 보이지 않는 물체도 기억하고 행동한다",
+      "facts": "WoRV-0는 시뮬레이션 시연으로 기억·추론·로봇 제어를 학습한 90억 파라미터 비전언어 모델이다. 연구진은 RoboMME에서 93.1% 성공률, Mind2Act World Clean 검증에서 33.8점, LIBERO-PRO에서 71.5% 성공률을 보고했다. 학습에는 2만6천 건의 시뮬레이션 시연과 H200 GPU 401시간이 사용됐다고 논문은 설명한다. 가중치·코드·데이터 공개를 예고한 연구 프로젝트이며, 수치는 저자들의 벤치마크 평가다.",
+      "whyItMatters": "로봇이 현재 카메라에 보이는 장면만 반응하는 수준을 넘어 과거 관찰과 행동 결과를 기억해 작업 규칙을 추론하는 방향을 보여준다.",
+      "analysis": "핵심은 파라미터 크기보다 기억이 필요한 작업에서의 일반화다. 시뮬레이션 벤치마크 성과가 실제 로봇과 낯선 환경에서도 유지되는지는 별도 검증이 필요하다.",
+      "outlook": "실제 로봇 재현, 공개 체크포인트의 독립 평가, 장시간 작업에서 기억 오류와 복구 능력이 다음 관전 포인트다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Cloudflare Changelog",
-          "url": "https://developers.cloudflare.com/changelog/post/2026-12-30-access-post-quantum-jwt-signing/"
-        }
-      ],
-      "card": {
-        "stat": "ML-DSA-44",
-        "headline": "웹 인증도 양자내성으로",
-        "what": "Cloudflare Access가 앱별 양자내성 JWT 서명을 베타로 지원한다.",
-        "why": "미래의 양자 공격에 대비해 서비스 인증 체계를 미리 바꾼다.",
-        "next": "베타 안정성과 실제 서비스 호환성, 적용 범위를 보자."
-      }
-    },
-    {
-      "id": "dexmal-dm1-flash-robot-foundation-model",
-      "category": "ROBOTICS / OPEN MODEL",
-      "headline": "5B 로봇 모델, 생각과 손동작을 한 번에",
-      "facts": "Dexmal은 12월 28일 DM1-Flash라는 50억 파라미터 로봇 파운데이션 모델의 가중치와 추론 코드를 공개했다. 모델은 장면의 글자를 읽고 다단계 작업을 추론한 뒤 정밀한 조작을 수행하며 시각 피드백으로 오류를 수정하도록 설계됐다. 논문은 178개 실제 조작 과제에서 제로샷 성공률 62.92%를 보고했고, 8개 로봇 구성으로 일반화를 시험했다. 개발팀은 Thinking과 저지연 Non-Thinking 모드를 제공하며 vLLM-Omni 지원도 공개했다. 성능 수치는 논문 저자들의 평가로, 독립 재현은 별도 확인이 필요하다.",
-      "whyItMatters": "로봇 AI가 거대 모델만이 아니라 비교적 작은 모델과 빠른 행동 루프를 통해 실제 조작에 접근할 수 있음을 보여준다.",
-      "analysis": "로봇에서는 답변의 유창함보다 지연시간·실패 복구·다른 몸체로의 전이가 중요하다. 5B라는 크기와 실제 조작 결과의 조합이 흥미롭지만 데이터셋 편향과 재현성이 관건이다.",
-      "outlook": "오픈 가중치 재현, 실제 공장 작업, 다양한 로봇 팔·휴머노이드로의 전이와 장시간 안정성을 확인해야 한다.",
-      "status": "confirmed",
-      "sources": [
-        {
-          "name": "arXiv 논문",
-          "url": "https://arxiv.org/abs/2612.44337"
+          "name": "arXiv 원문 논문",
+          "url": "https://arxiv.org/abs/2612.47164"
         },
         {
-          "name": "Dexmal OpenDM GitHub",
-          "url": "https://github.com/dexmal/opendm"
+          "name": "WoRV-0 프로젝트",
+          "url": "https://worv-ai.github.io/worv-0"
         }
       ],
       "card": {
-        "stat": "5B 파라미터",
-        "headline": "로봇도 작고 빠르게 생각한다",
-        "what": "Dexmal이 추론과 정밀 조작을 한 정책에 묶은 오픈 로봇 모델 DM1-Flash를 공개.",
-        "why": "로봇 학습의 비용과 행동 지연을 낮출 가능성이 있다.",
-        "next": "가중치 재현과 여러 로봇에서의 실제 조작 성공률을 보자.",
-        "hook": "생각하는 AI에서 움직이는 AI로"
+        "stat": "9B · 401 H200 GPU-hours",
+        "headline": "로봇이 과거를 기억한다",
+        "what": "WoRV-0는 시뮬레이션 시연으로 기억·추론·행동을 함께 학습한 9B 로봇 VLM이다.",
+        "why": "가려진 물체와 이전 행동 결과를 고려하는 로봇 제어에 도전한다.",
+        "next": "실제 로봇 재현과 긴 작업에서의 기억·복구 성능을 보자.",
+        "hook": "보이지 않아도 기억하고 움직이는 로봇"
       }
     },
     {
-      "id": "samsung-spica-workplace-agent",
-      "category": "AI AGENTS / ENTERPRISE",
-      "headline": "삼성전자, 사내 업무 에이전트 SPICA 도입",
-      "facts": "삼성전자 DX부문은 12월부터 사내 업무용 AI 에이전트 SPICA를 임직원에게 배포해 사용 중인 것으로 12월 29일 보도됐다. SPICA는 PC 파일 업무를 처리하는 데스크톱 앱과 웹 업무를 돕는 브라우저 확장으로 구성된다. 자연어 지시를 받아 자료 수집·분석과 반복 업무를 수행하는 형태다. 현재 DX부문이 우선 적용 대상이며 반도체 DS부문과 다른 계열사로의 확대는 검토 단계다.",
-      "whyItMatters": "국내 대기업이 생성형 AI 질의응답을 넘어 내부 업무 시스템에서 실제 작업을 수행하는 에이전트를 배치했다.",
-      "analysis": "기업용 에이전트의 핵심은 모델보다 사내 시스템 접근 권한, 감사 기록, 데이터 경계와 잘못된 실행을 되돌리는 장치다.",
-      "outlook": "DX부문 생산성 지표, DS부문 확대 여부, 권한 관리·보안 사고와 실제 자동화 가능한 업무 범위를 관찰할 만하다.",
+      "id": "naver-bird-smartplace-agent",
+      "category": "AI AGENTS / KOREA",
+      "headline": "네이버 Bird, 소상공인 매장 관리까지 대화로 처리",
+      "facts": "네이버는 2026년 12월 31일 AI 에이전트 Bird와 스마트플레이스 API 연동을 발표했다. 사업주는 별도 관리 페이지를 열지 않고 대화로 매장 정보 수정, 쿠폰 발급, 메뉴 등록·삭제와 영업시간 공지를 요청할 수 있다. 리뷰 반응 요약과 POS 연동 음식점의 요일별 매출·인기 메뉴 확인도 지원한다. 네이버는 스마트플레이스 주요 기능을 Bird 앱에 연결해 매장 운영 업무를 간소화한다고 밝혔다.",
+      "whyItMatters": "국내 AI 에이전트가 검색·답변을 넘어 실제 사업자용 서비스 API를 조작하는 업무 도구로 진입했다.",
+      "analysis": "플랫폼이 보유한 결제·예약·매장 데이터와 에이전트가 결합하면 사용성이 커진다. 반대로 쿠폰 발행이나 영업정보 변경처럼 외부에 영향을 주는 작업은 승인·실행 로그가 중요하다.",
+      "outlook": "연동 가능한 스마트플레이스 기능 확대, 실행 전 확인 절차, POS 지원 범위와 사업자들의 실제 반복 사용률을 지켜보자.",
       "status": "confirmed",
       "sources": [
+        {
+          "name": "네이버 공식 보도자료",
+          "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10035038"
+        },
+        {
+          "name": "네이버 스마트플레이스 공지",
+          "url": "https://smartplace.naver.com/notices/1196"
+        },
         {
           "name": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229151300003"
+          "url": "https://www.yna.co.kr/view/AKR20261231050700017"
+        }
+      ],
+      "card": {
+        "stat": "매장 운영 API 연동",
+        "headline": "네이버 AI가 가게를 관리한다",
+        "what": "Bird가 스마트플레이스와 연결돼 쿠폰·메뉴·영업정보·리뷰·매출 업무를 대화로 처리한다.",
+        "why": "AI 에이전트가 국내 소상공인의 실제 운영 흐름에 들어간다.",
+        "next": "실행 승인, POS 지원 확대와 반복 사용률을 확인하자.",
+        "hook": "말 한마디로 매장 운영"
+      }
+    },
+    {
+      "id": "hindsight-flywheel-outcome-agent-teams",
+      "category": "AI AGENTS / DEVELOPER TOOLS",
+      "headline": "Codex·Claude Code로 KPI를 맡는 장기 실행 에이전트 팀",
+      "facts": "Hindsight AI가 2026년 12월 29일 오픈소스 프로젝트 Flywheel을 공개했다. 사용자가 주간 영업 미팅 수나 고객 문의 응답시간처럼 측정 가능한 목표를 지정하면 에이전트 팀이 계획·실행·결과 측정·계획 수정을 반복하도록 설계됐다. 각 팀은 시도와 결과, 사용자의 수정 사항을 메모리에 남긴다. 로컬 환경에서 Claude Code 또는 Codex CLI를 실행 하네스로 사용하며 프로젝트는 MIT 라이선스로 공개됐다.",
+      "whyItMatters": "코딩 에이전트의 실행 하네스를 소프트웨어 개발 밖의 지속적인 업무 운영에 재활용하려는 시도다.",
+      "analysis": "목표 달성형 에이전트는 단발성 자동화보다 유용할 수 있지만 KPI 조작, 도구 권한, 비용 누적과 실패 책임을 관리해야 한다.",
+      "outlook": "실제 팀의 주간 KPI 개선 사례, 장기 실행 비용, 승인 정책과 에이전트 간 작업 충돌 처리 능력을 확인할 필요가 있다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Hindsight AI 공식 발표",
+          "url": "https://hindsight.ai/blog/introducing-flywheel"
         },
         {
-          "name": "전자신문",
-          "url": "https://www.etnews.com/20261229000361"
+          "name": "Hindsight AI 보도자료",
+          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html"
         }
       ]
     },
     {
-      "id": "tencent-ai-gateway-agent-governance",
-      "category": "AI AGENTS / DEVELOPER INFRA",
-      "headline": "Tencent, 모델·MCP·에이전트를 한 관문에서 통제",
-      "facts": "Tencent Cloud는 12월 30일 AI Gateway 새 버전을 발표했다. 하나의 진입점에서 Model Gateway, MCP Gateway, Agent Gateway를 제공하고 AI Registry로 사용 중인 모델·도구·에이전트를 기록하는 구상이다. 팀별 접근 제어와 사용량·비용 추적, 여러 모델 제공자와의 연결을 지원한다고 회사는 설명했다. 발표 내용은 공급사 자료이며 실제 대규모 운영 환경의 성능·보안 검증은 별도다.",
-      "whyItMatters": "기업이 여러 모델과 에이전트를 도입할수록 호출 주체·비용·권한·책임을 통합 관리하는 계층이 필요해진다.",
-      "analysis": "에이전트 수가 늘면 MCP 도구 목록과 자격 증명 관리가 새로운 운영 복잡성이 된다. 게이트웨이가 사실상 에이전트용 API 관리 플랫폼으로 진화할 수 있다.",
-      "outlook": "실제 고객 배포, OpenAI·Anthropic·Gemini 호환성, 감사 로그와 비용 통제의 세부 기능을 확인하자.",
+      "id": "deepin-27-agentos-desktop",
+      "category": "LINUX / LOCAL AI",
+      "headline": "Deepin 27, 데스크톱 AI를 작업형 에이전트로 바꾼다",
+      "facts": "Deepin 27 정식 이미지가 공개됐다. 배포판은 AMD64와 ARM64, LoongArch를 지원하며 RISC-V는 기술 프리뷰로 제공한다. 업데이트된 AI 비서는 웹 작업, 전역 메모리, 스킬 재사용을 지원하는 데스크톱 AgentOS 방향으로 확장됐다. 배포판은 데스크톱 상호작용과 커널·하드웨어 호환성 개선도 함께 내세웠다.",
+      "whyItMatters": "AI 에이전트가 브라우저 탭 안에 머무르지 않고 운영체제의 기본 작업 흐름에 통합되는 사례다.",
+      "analysis": "OS 통합은 편리하지만 파일·브라우저·계정 권한이 한데 모이므로 권한 범위와 실행 내역을 투명하게 보여주는 설계가 중요하다.",
+      "outlook": "지원 앱과 스킬 생태계, 권한 프롬프트, 오프라인 동작 및 ARM·RISC-V 하드웨어 지원이 관전 포인트다.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Tencent Cloud via PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/tencent-cloud-ai-gateway-unveils-new-version-to-govern-ai-calls-through-a-single-entry-point-302975787.html"
+          "name": "Deepin 공식 사이트",
+          "url": "https://www.deepin.org/index/en/assistant"
         }
       ]
     },
     {
-      "id": "alibaba-amap-abot-sim-robot-training",
-      "category": "ROBOTICS / SIMULATION",
-      "headline": "알리바바, 시뮬레이션만으로 로봇 선반 작업 훈련",
-      "facts": "알리바바의 지도 서비스 Amap은 12월 30일 로봇 학습용 체화 시뮬레이션 플랫폼 ABot-Sim 0을 공개했다. 플랫폼은 편집 가능한 3D 환경에서 대규모 훈련 데이터를 생성하고 가상 학습 결과를 실제 로봇에 적용하는 sim-to-real 흐름을 지원한다. 회사가 공개한 시험에서는 선반 보충과 물품 집기 작업에서 실제 시도 성공률이 90%를 넘었다고 밝혔다. 해당 수치는 회사 발표이며 독립 평가나 다양한 환경에서의 재현 여부는 확인이 필요하다.",
-      "whyItMatters": "로봇을 직접 조작해 시연 데이터를 수집하는 비용과 시간을 줄일 수 있다.",
-      "analysis": "시뮬레이션 데이터만으로 실제 작업에 성공했다는 주장은 중요하지만, 제한된 과제에서의 성공률이 범용 조작 능력을 의미하지는 않는다.",
-      "outlook": "공개 데이터·도구 접근성, 실제 물류 현장의 반복 성공률, 조명·물체·환경 변화에 대한 강건성을 지켜보자.",
+      "id": "lingyu-real-world-robotics-dataset-v110",
+      "category": "ROBOTICS / OPEN DATA",
+      "headline": "양팔 로봇 데이터 53시간…47개 실제 작업 공개",
+      "facts": "LingYu Robotics가 2026년 12월 30일 Real-World Robotics Dataset v1.1.0을 공개했다. 이번 릴리스는 양팔 원격조작 데이터 53.05시간, 2,683개 에피소드, 47개 작업을 포함한다. ROS 2 기반 MCAP 원본 기록과 나노초 단위 타임스탬프를 제공해 영상·조작 입력·관절 명령·실제 움직임을 더 정밀하게 맞출 수 있다. 데이터셋은 CC BY-NC-SA 4.0 라이선스로 제공돼 비상업적 공유 조건을 확인해야 한다.",
+      "whyItMatters": "로봇 학습에서 부족한 실제 양팔 조작과 여러 단계 작업의 데이터를 연구자가 재사용할 수 있다.",
+      "analysis": "데이터 양뿐 아니라 원본 주파수와 시간 정렬을 보존한 점이 유용하다. 다만 데이터 라이선스의 비상업 조건은 상용 모델 개발에 제약이 될 수 있다.",
+      "outlook": "LeRobot 변환 도구, 벤치마크 채택, 다른 로봇 플랫폼으로의 전이와 상업적 이용 조건을 살펴보자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Amap via PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/alibabas-amap-unveils-abot-sim-0-embodied-simulation-platform-for-training-robots-to-tackle-real-world-tasks-302976359.html"
+          "name": "Hugging Face 데이터셋 카드",
+          "url": "https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset"
+        },
+        {
+          "name": "LingYu Robotics 릴리스 설명",
+          "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks"
         }
       ]
     },
     {
-      "id": "trendforce-memory-market-q1-2027-split",
-      "category": "PC HARDWARE / MEMORY MARKET",
-      "headline": "2027년 1분기, DRAM은 오르고 NAND는 내린다",
-      "facts": "TrendForce는 12월 29일 2027년 1분기 일반 DRAM 계약가격이 전 분기 대비 3~8% 오르고 NAND 플래시 계약가격은 3~8% 하락할 것으로 전망했다. 서버용 DRAM 수요는 이어지지만 중국 클라우드 사업자의 서버 조달 둔화와 소비자 전자제품 수요 약세가 시장을 나누고 있다. 클라이언트 SSD와 UFS·eMMC는 가격 하락 압력을 받고, 엔터프라이즈 SSD는 보합이 예상된다. 이는 계약가격 전망이지 국내 소매가격의 즉각적인 변동을 뜻하지 않는다.",
-      "whyItMatters": "PC·노트북·스마트폰 업그레이드 비용과 SSD 구매 타이밍이 메모리 종류에 따라 달라질 수 있다.",
-      "analysis": "AI 수요가 모든 메모리 가격을 함께 끌어올리는 단순한 시장은 아니다. HBM·서버 DRAM과 소비자 NAND의 수급이 분리되는 흐름이다.",
-      "outlook": "2027년 1분기 실제 계약가, SSD 소매가 반영 시차, PC OEM의 재고 조정과 메모리 업체의 생산 배분을 보자.",
+      "id": "robosense-space-camera-sc1-physical-ai",
+      "category": "ROBOTICS / SENSORS",
+      "headline": "손바닥 크기 RGB-D 카메라, 로봇 학습용 센서로",
+      "facts": "RoboSense가 2026년 12월 30일 첫 Space Camera SC1을 발표했다. 손바닥 크기의 완전 고체형 RGB-D 카메라로, 회사는 30Hz 출력과 일반적인 깊이 정밀도 5mm, 시야각 120×90도를 제시했다. 로봇 학습용 데이터 수집과 공간 재구성, 실제 로봇의 주변 인식에 같은 센서 구조를 활용하는 것이 목표다. 성능 수치는 제조사 사양이며 독립 시험 결과는 별도로 확인해야 한다.",
+      "whyItMatters": "피지컬 AI의 병목인 현실 세계의 고품질 공간 데이터를 더 작고 일관된 센서로 수집하려는 움직임이다.",
+      "analysis": "센서 사양만큼 중요한 것은 반사·투명 물체, 야외 조명, 움직임 중 깊이 오차와 SDK 품질이다.",
+      "outlook": "개발자 SDK와 가격, 로봇 플랫폼 통합, 다양한 환경에서의 깊이 정확도와 데이터 수집 사례를 확인하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "TrendForce",
-          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+          "name": "RoboSense 공식 발표",
+          "url": "https://www.robosense.ai/en/news-show-2008"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://www.prnewswire.com/apac/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976352.html"
         }
       ]
     },
     {
-      "id": "google-gemini-cryptanalysis-safeguards",
-      "category": "AI SAFETY / CYBERSECURITY",
-      "headline": "구글, Gemini에 암호 해독 악용 방지 장치",
-      "facts": "Google DeepMind는 12월 27일 최신 Gemini 모델 Carbon과 Neon에 널리 쓰이는 암호 체계를 약화하거나 해독하는 데 악용되지 않도록 보호 장치를 배포하기 시작했다고 밝혔다. 회사는 방어적 보안 연구와 양자내성 암호 전환, 교육 목적의 사용은 계속 허용하도록 제한을 조정했다고 설명했다. 발표는 AI 기반 암호분석의 위험이 커지고 있다는 정부 권고와 업계 협의에 따른 것이다. 구체적인 차단 기준과 오탐률은 공개되지 않았다.",
-      "whyItMatters": "AI 모델의 사이버 안전 정책이 일반적인 악성코드 생성에서 금융·통신·소프트웨어 업데이트를 지키는 암호 체계까지 확대되고 있다.",
-      "analysis": "방어 연구를 막지 않으면서 공격에 유용한 요청만 구분하는 것이 어렵다. 모델 정책과 함께 암호 전환 자체를 서두르는 것이 중요하다.",
-      "outlook": "보안 연구자의 오탐 사례, 다른 모델로의 정책 확대, 양자내성 암호로의 실제 서비스 전환 속도를 지켜보자.",
+      "id": "1x-neo-limited-home-robot-deliveries",
+      "category": "ROBOTICS / CONSUMER",
+      "headline": "1X NEO 가정용 로봇 배송 시작…아직은 지인·초기 예약자",
+      "facts": "1X는 2026년 12월 29일 연말 업데이트에서 NEO의 첫 배송이 시작됐다고 밝혔다. 초기 물량은 회사 임직원의 지인·가족 중 사전예약자에게 전달됐으며, 2027년에는 승인된 개발자 프로그램으로 확대할 계획이다. 회사는 NEO가 온보드 연산으로 월드 모델과 내비게이션을 실행하며 원격조작을 핵심 방식에서 제외했다고 설명한다. 작업 성공률은 복잡도와 환경에 따라 달라지고 일반 가정 대상 배송 일정은 아직 제시되지 않았다.",
+      "whyItMatters": "휴머노이드가 전시 시제품을 넘어 제한적이나마 실제 소유자에게 전달되는 단계에 진입했다.",
+      "analysis": "첫 배송은 상용화의 시작이지 범용 가사노동이 가능하다는 증거는 아니다. 서비스망과 안전, 실패 시 원격 지원·수리 비용이 보급 속도를 좌우할 것이다.",
+      "outlook": "개발자 배송의 실제 일정, SDK와 앱 생태계, 가정 내 작업 성공률, 가격·서비스센터 확대를 관찰하자.",
       "status": "confirmed",
       "sources": [
         {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/?hl=en-US"
+          "name": "1X 2026 공식 업데이트",
+          "url": "https://www.1x.tech/discover/1x-2026-update"
+        },
+        {
+          "name": "1X 배송 단계 안내",
+          "url": "https://www.1x.tech/discover/1x-delivery-update"
         }
       ]
     },
     {
-      "id": "intel-telemetry-ssd-write-report",
-      "category": "PC HARDWARE / PRIVACY",
-      "headline": "인텔 선택형 진단 앱, 하루 11.5GB SSD 기록 논란",
-      "facts": "TechSpot은 12월 30일 한 사용자가 Intel Computing Improvement Program의 백그라운드 서비스가 하루 동안 SSD에 약 11.5GB를 기록했다고 보고했다고 전했다. 문제 제기자는 반복적으로 작은 파일을 기록하는 동작과 실행한 프로그램 목록이 저장되는 점을 지적했다. 해당 프로그램은 선택형 진단·사용 데이터 수집 도구로 Intel Driver & Support Assistant와 함께 설치될 수 있다. 인텔의 공식 확인이나 광범위한 재현 결과는 아직 확인되지 않아 개별 환경의 보고로 봐야 한다.",
-      "whyItMatters": "진단 도구의 저장장치 쓰기량과 앱 사용 기록은 SSD 수명뿐 아니라 개인정보·투명성 문제와 연결된다.",
-      "analysis": "단일 사용자 측정만으로 모든 PC에서 같은 현상이 발생한다고 단정할 수 없다. 재현 가능한 로그와 공식 해명이 필요하다.",
-      "outlook": "인텔의 조사·수정 공지, 다른 시스템에서의 재현, 수집 항목과 옵트아웃 방식이 관전 포인트다.",
-      "status": "unconfirmed",
+      "id": "moore-threads-mtt-s6000-gpu-cluster",
+      "category": "AI HARDWARE / CHINA",
+      "headline": "중국 Moore Threads, 10만 GPU 클러스터 설계 공개",
+      "facts": "Moore Threads가 2026년 12월 29일 MTT S6000 AI GPU와 최대 10만 GPU급 클러스터 설계를 발표했다. 회사는 S6000이 이전 S5000 대비 AI 컴퓨팅 성능을 세 배로 높였다고 주장했다. 다만 회사 공시상 신제품은 고객 기술 협의와 주문 논의 단계이며 아직 매출이 발생하지 않았다. 10만 GPU 규모 솔루션 역시 상용화 검증이 남아 있다고 회사가 위험 요인으로 명시했다.",
+      "whyItMatters": "중국의 자체 AI 가속기와 대규모 클러스터 구축 시도가 계속되며 공급망 다변화와 소프트웨어 생태계 경쟁이 이어진다.",
+      "analysis": "칩 성능 주장보다 실제 고객 주문, 전력 효율, 대규모 연결 안정성, CUDA 대체 소프트웨어가 중요하다. 발표된 클러스터 규모를 설치 완료 물량으로 오해하면 안 된다.",
+      "outlook": "첫 유료 고객, 실측 학습·추론 성능, 클러스터 가동률과 MUSA 생태계 호환성을 추적하자.",
+      "status": "confirmed",
       "sources": [
         {
-          "name": "TechSpot",
-          "url": "https://www.techspot.com/news/115168-intel-data-collection-app-caught-writing-115gb-laptop.html"
+          "name": "Moore Threads 공시",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82620734&gather=1&id=12788744"
         }
       ]
     },
     {
-      "id": "ally-npu-frame-generation-community-mod",
-      "category": "PC GAMING / NPU",
-      "headline": "휴대용 PC의 NPU로 게임 프레임 생성 실험",
-      "facts": "Tom's Hardware는 12월 30일 ROG Xbox Ally X의 Ryzen AI Z2 Extreme 내장 NPU를 활용하는 비공식 Ally FrameGen 프로젝트를 소개했다. 개발자는 13~17W 전력 범위에서 게임 프레임 생성을 시도했으며, 한 게임 테스트에서 기존 GPU 기반 방식보다 약 10FPS 높은 결과를 보고했다. 이는 커뮤니티 모드와 제한된 게임 측정에 해당하며 ASUS나 AMD의 공식 기능은 아니다. 게임별 화질·지연·호환성 차이가 남아 있다.",
-      "whyItMatters": "게임에서 거의 활용되지 않던 NPU를 프레임 생성에 쓰면 휴대용 PC의 전력 효율 선택지가 넓어질 수 있다.",
-      "analysis": "NPU 활용 자체는 흥미롭지만 FPS만으로 성공을 판단하면 안 된다. 입력 지연, 프레임 일관성, 화질과 드라이버 호환성이 실제 체감에 더 중요하다.",
-      "outlook": "지원 게임 확대, 지연시간 측정, 배터리 지속시간, 공식 드라이버·프레임 생성 지원 가능성을 살펴보자.",
-      "status": "unconfirmed",
+      "id": "korea-agentic-ai-privacy-guidance",
+      "category": "AI POLICY / PRIVACY",
+      "headline": "한국 개인정보위, 에이전트 AI 개인정보 안내서 발간",
+      "facts": "개인정보보호위원회가 2026년 12월 28일 「에이전틱 AI 개인정보 처리 안내서」를 발간하고 AI 프라이버시 리스크 관리모델을 개정했다. 안내서는 에이전트 개발사와 운영사 등 참여 사업자의 개인정보 보호 역할과 책임을 구체화한다. 목적에 필요한 최소 권한 부여, 실행 기록, 메모리의 열람·수정·삭제, 영향이 크거나 되돌리기 어려운 작업의 사람 승인 등을 다룬다. 정부는 국내외 16개 기업·기관 인터뷰와 정책 협의를 바탕으로 안내서를 마련했다고 밝혔다.",
+      "whyItMatters": "예약·쇼핑·문의 등 실제 행동을 대신하는 에이전트가 늘면서 국내 서비스 운영자가 고려해야 할 개인정보 보호 기준이 구체화된다.",
+      "analysis": "에이전트 사고는 모델 제공자만의 문제가 아니라 서비스를 설계하고 데이터를 처리하는 사업자의 책임으로 연결된다. 제품 설계 초기부터 최소 권한과 사용자 통제 기능을 넣는 편이 비용이 적다.",
+      "outlook": "기업의 동의·메모리 관리 UI, 감사 로그, 고위험 작업 승인 방식과 후속 법·가이드 정비를 살펴보자.",
+      "status": "confirmed",
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme"
+          "name": "개인정보보호위원회 공식 안내",
+          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12762"
         }
       ]
     }
