@@ -1,0 +1,40 @@
+[2027-01-01] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. AI 제작실이 PC 안으로
+무슨 일? Unsloth가 여러 생성 모델을 한 앱에 묶어 로컬 이미지·영상·음성 제작을 지원한다.
+왜 중요? 클라우드 의존과 제작 파이프라인 진입장벽을 낮출 수 있다.
+다음엔? 중급 GPU 속도와 모델 호환성, 로컬 에이전트 연결을 확인하자.
+
+2. 로봇이 과거를 기억한다
+무슨 일? WoRV-0는 시뮬레이션 시연으로 기억·추론·행동을 함께 학습한 9B 로봇 VLM이다.
+왜 중요? 가려진 물체와 이전 행동 결과를 고려하는 로봇 제어에 도전한다.
+다음엔? 실제 로봇 재현과 긴 작업에서의 기억·복구 성능을 보자.
+
+3. 네이버 AI가 가게를 관리한다
+무슨 일? Bird가 스마트플레이스와 연결돼 쿠폰·메뉴·영업정보·리뷰·매출 업무를 대화로 처리한다.
+왜 중요? AI 에이전트가 국내 소상공인의 실제 운영 흐름에 들어간다.
+다음엔? 실행 승인, POS 지원 확대와 반복 사용률을 확인하자.
+
+오늘 한 줄: AI가 PC와 매장 업무에 들어오고, 로봇은 현실 데이터로 배운다.
+
+출처
+- Unsloth Creative Studio 공식 페이지: https://www.unsloth.ai/creative
+- Unsloth GitHub Releases: https://github.com/unslothai/unsloth/releases
+- arXiv 원문 논문: https://arxiv.org/abs/2612.47164
+- WoRV-0 프로젝트: https://worv-ai.github.io/worv-0
+- 네이버 공식 보도자료: https://www.navercorp.com/media/pressReleasesDetail?seq=10035038
+- 네이버 스마트플레이스 공지: https://smartplace.naver.com/notices/1196
+- 연합뉴스: https://www.yna.co.kr/view/AKR20261231050700017
+- Hindsight AI 공식 발표: https://hindsight.ai/blog/introducing-flywheel
+- Hindsight AI 보도자료: https://www.globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html
+- Deepin 공식 사이트: https://www.deepin.org/index/en/assistant
+- Hugging Face 데이터셋 카드: https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset
+- LingYu Robotics 릴리스 설명: https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks
+- RoboSense 공식 발표: https://www.robosense.ai/en/news-show-2008
+- PR Newswire: https://www.prnewswire.com/apac/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976352.html
+- 1X 2026 공식 업데이트: https://www.1x.tech/discover/1x-2026-update
+- 1X 배송 단계 안내: https://www.1x.tech/discover/1x-delivery-update
+- Moore Threads 공시: https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82620734&gather=1&id=12788744
+- 개인정보보호위원회 공식 안내: https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12762
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
