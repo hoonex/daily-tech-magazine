@@ -1,0 +1,238 @@
+{
+  "date": "2027-01-01",
+  "edition": 92,
+  "brand": "DAILY TECH",
+  "handle": "@daily_tech_magazine",
+  "deckTitle": "AI가 PC 안으로 들어오고, 로봇은 현실을 배운다",
+  "deckSubtitle": "로컬 생성형 스튜디오·추론형 로봇 모델·네이버 업무 에이전트",
+  "top3": [
+    "unsloth-creative-studio-local-ai-media",
+    "worv-0-robot-memory-reasoning-model",
+    "naver-bird-smartplace-agent"
+  ],
+  "dailyAnalysis": "새해 첫 기술 흐름은 AI를 클라우드 대화창에서 실제 작업 환경으로 옮기는 것이다. Unsloth는 이미지·영상·음성을 로컬 PC에서 다루는 통합 스튜디오를 열었고, 네이버 Bird는 소상공인의 매장 운영 API를 대화형 에이전트에 연결했다. 로봇 분야에서는 WoRV-0와 LingYu의 장시간 양팔 조작 데이터가 기억·추론·행동을 평가할 기반을 넓힌다. 동시에 1X의 제한적 NEO 배송과 중국 GPU 업체의 대형 클러스터 계획은 상용화의 현실과 검증 과제를 함께 드러낸다.",
+  "recap": "AI가 PC와 매장 업무에 들어오고, 로봇은 현실 데이터로 배운다.",
+  "cover": {
+    "stat": "로컬 AI + 피지컬 AI",
+    "title": "AI가 화면 밖으로\n움직이기 시작했다",
+    "subtitle": "내 PC의 생성 스튜디오·기억하는 로봇 모델·네이버 매장 에이전트"
+  },
+  "stories": [
+    {
+      "id": "unsloth-creative-studio-local-ai-media",
+      "category": "LOCAL AI / CREATIVE TOOLS",
+      "headline": "이미지·영상·음성을 PC 안에서…Unsloth 통합 스튜디오",
+      "facts": "Unsloth가 이미지·영상·음성 생성과 편집을 한데 묶은 Creative Studio를 공개했다. macOS, Windows, Linux에서 사용할 수 있고 모델을 내려받은 뒤 오프라인으로 작업할 수 있다고 회사는 설명한다. FLUX 계열 이미지 모델, LTX 영상 모델, MiniMax 계열과 Kokoro·Qwen TTS 등 여러 모델을 하나의 인터페이스에서 다루도록 구성했다. 로컬 모델을 쓰는 경우 프롬프트와 미디어가 기기 밖으로 전송되지 않는다고 안내하지만, 클라우드 모델을 선택하면 예외다.",
+      "whyItMatters": "로컬 LLM 도구가 텍스트를 넘어 이미지·영상·음성 제작까지 확장돼 개인 PC가 AI 제작 스튜디오가 될 수 있다.",
+      "analysis": "모델별 설치와 파이프라인 조립의 진입장벽을 낮추는 방향이다. 다만 실제 사용성은 GPU 메모리, 모델 라이선스, 생성 속도와 결과물 품질에 좌우된다.",
+      "outlook": "향후 6~24개월은 중급 GPU에서의 영상 생성 속도, 모델별 라이선스 표시, 로컬 에이전트와의 연동 및 프로젝트 관리 기능을 지켜볼 만하다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Unsloth Creative Studio 공식 페이지",
+          "url": "https://www.unsloth.ai/creative"
+        },
+        {
+          "name": "Unsloth GitHub Releases",
+          "url": "https://github.com/unslothai/unsloth/releases"
+        }
+      ],
+      "card": {
+        "stat": "이미지 · 영상 · 음성",
+        "headline": "AI 제작실이 PC 안으로",
+        "what": "Unsloth가 여러 생성 모델을 한 앱에 묶어 로컬 이미지·영상·음성 제작을 지원한다.",
+        "why": "클라우드 의존과 제작 파이프라인 진입장벽을 낮출 수 있다.",
+        "next": "중급 GPU 속도와 모델 호환성, 로컬 에이전트 연결을 확인하자.",
+        "hook": "내 PC가 AI 크리에이티브 스튜디오로"
+      }
+    },
+    {
+      "id": "worv-0-robot-memory-reasoning-model",
+      "category": "ROBOTICS / OPEN RESEARCH",
+      "headline": "9B 로봇 모델, 보이지 않는 물체도 기억하고 행동한다",
+      "facts": "WoRV-0는 시뮬레이션 시연으로 기억·추론·로봇 제어를 학습한 90억 파라미터 비전언어 모델이다. 연구진은 RoboMME에서 93.1% 성공률, Mind2Act World Clean 검증에서 33.8점, LIBERO-PRO에서 71.5% 성공률을 보고했다. 학습에는 2만6천 건의 시뮬레이션 시연과 H200 GPU 401시간이 사용됐다고 논문은 설명한다. 가중치·코드·데이터 공개를 예고한 연구 프로젝트이며, 수치는 저자들의 벤치마크 평가다.",
+      "whyItMatters": "로봇이 현재 카메라에 보이는 장면만 반응하는 수준을 넘어 과거 관찰과 행동 결과를 기억해 작업 규칙을 추론하는 방향을 보여준다.",
+      "analysis": "핵심은 파라미터 크기보다 기억이 필요한 작업에서의 일반화다. 시뮬레이션 벤치마크 성과가 실제 로봇과 낯선 환경에서도 유지되는지는 별도 검증이 필요하다.",
+      "outlook": "실제 로봇 재현, 공개 체크포인트의 독립 평가, 장시간 작업에서 기억 오류와 복구 능력이 다음 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "arXiv 원문 논문",
+          "url": "https://arxiv.org/abs/2612.47164"
+        },
+        {
+          "name": "WoRV-0 프로젝트",
+          "url": "https://worv-ai.github.io/worv-0"
+        }
+      ],
+      "card": {
+        "stat": "9B · 401 H200 GPU-hours",
+        "headline": "로봇이 과거를 기억한다",
+        "what": "WoRV-0는 시뮬레이션 시연으로 기억·추론·행동을 함께 학습한 9B 로봇 VLM이다.",
+        "why": "가려진 물체와 이전 행동 결과를 고려하는 로봇 제어에 도전한다.",
+        "next": "실제 로봇 재현과 긴 작업에서의 기억·복구 성능을 보자.",
+        "hook": "보이지 않아도 기억하고 움직이는 로봇"
+      }
+    },
+    {
+      "id": "naver-bird-smartplace-agent",
+      "category": "AI AGENTS / KOREA",
+      "headline": "네이버 Bird, 소상공인 매장 관리까지 대화로 처리",
+      "facts": "네이버는 2026년 12월 31일 AI 에이전트 Bird와 스마트플레이스 API 연동을 발표했다. 사업주는 별도 관리 페이지를 열지 않고 대화로 매장 정보 수정, 쿠폰 발급, 메뉴 등록·삭제와 영업시간 공지를 요청할 수 있다. 리뷰 반응 요약과 POS 연동 음식점의 요일별 매출·인기 메뉴 확인도 지원한다. 네이버는 스마트플레이스 주요 기능을 Bird 앱에 연결해 매장 운영 업무를 간소화한다고 밝혔다.",
+      "whyItMatters": "국내 AI 에이전트가 검색·답변을 넘어 실제 사업자용 서비스 API를 조작하는 업무 도구로 진입했다.",
+      "analysis": "플랫폼이 보유한 결제·예약·매장 데이터와 에이전트가 결합하면 사용성이 커진다. 반대로 쿠폰 발행이나 영업정보 변경처럼 외부에 영향을 주는 작업은 승인·실행 로그가 중요하다.",
+      "outlook": "연동 가능한 스마트플레이스 기능 확대, 실행 전 확인 절차, POS 지원 범위와 사업자들의 실제 반복 사용률을 지켜보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "네이버 공식 보도자료",
+          "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10035038"
+        },
+        {
+          "name": "네이버 스마트플레이스 공지",
+          "url": "https://smartplace.naver.com/notices/1196"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231050700017"
+        }
+      ],
+      "card": {
+        "stat": "매장 운영 API 연동",
+        "headline": "네이버 AI가 가게를 관리한다",
+        "what": "Bird가 스마트플레이스와 연결돼 쿠폰·메뉴·영업정보·리뷰·매출 업무를 대화로 처리한다.",
+        "why": "AI 에이전트가 국내 소상공인의 실제 운영 흐름에 들어간다.",
+        "next": "실행 승인, POS 지원 확대와 반복 사용률을 확인하자.",
+        "hook": "말 한마디로 매장 운영"
+      }
+    },
+    {
+      "id": "hindsight-flywheel-outcome-agent-teams",
+      "category": "AI AGENTS / DEVELOPER TOOLS",
+      "headline": "Codex·Claude Code로 KPI를 맡는 장기 실행 에이전트 팀",
+      "facts": "Hindsight AI가 2026년 12월 29일 오픈소스 프로젝트 Flywheel을 공개했다. 사용자가 주간 영업 미팅 수나 고객 문의 응답시간처럼 측정 가능한 목표를 지정하면 에이전트 팀이 계획·실행·결과 측정·계획 수정을 반복하도록 설계됐다. 각 팀은 시도와 결과, 사용자의 수정 사항을 메모리에 남긴다. 로컬 환경에서 Claude Code 또는 Codex CLI를 실행 하네스로 사용하며 프로젝트는 MIT 라이선스로 공개됐다.",
+      "whyItMatters": "코딩 에이전트의 실행 하네스를 소프트웨어 개발 밖의 지속적인 업무 운영에 재활용하려는 시도다.",
+      "analysis": "목표 달성형 에이전트는 단발성 자동화보다 유용할 수 있지만 KPI 조작, 도구 권한, 비용 누적과 실패 책임을 관리해야 한다.",
+      "outlook": "실제 팀의 주간 KPI 개선 사례, 장기 실행 비용, 승인 정책과 에이전트 간 작업 충돌 처리 능력을 확인할 필요가 있다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Hindsight AI 공식 발표",
+          "url": "https://hindsight.ai/blog/introducing-flywheel"
+        },
+        {
+          "name": "Hindsight AI 보도자료",
+          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html"
+        }
+      ]
+    },
+    {
+      "id": "deepin-27-agentos-desktop",
+      "category": "LINUX / LOCAL AI",
+      "headline": "Deepin 27, 데스크톱 AI를 작업형 에이전트로 바꾼다",
+      "facts": "Deepin 27 정식 이미지가 공개됐다. 배포판은 AMD64와 ARM64, LoongArch를 지원하며 RISC-V는 기술 프리뷰로 제공한다. 업데이트된 AI 비서는 웹 작업, 전역 메모리, 스킬 재사용을 지원하는 데스크톱 AgentOS 방향으로 확장됐다. 배포판은 데스크톱 상호작용과 커널·하드웨어 호환성 개선도 함께 내세웠다.",
+      "whyItMatters": "AI 에이전트가 브라우저 탭 안에 머무르지 않고 운영체제의 기본 작업 흐름에 통합되는 사례다.",
+      "analysis": "OS 통합은 편리하지만 파일·브라우저·계정 권한이 한데 모이므로 권한 범위와 실행 내역을 투명하게 보여주는 설계가 중요하다.",
+      "outlook": "지원 앱과 스킬 생태계, 권한 프롬프트, 오프라인 동작 및 ARM·RISC-V 하드웨어 지원이 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Deepin 공식 사이트",
+          "url": "https://www.deepin.org/index/en/assistant"
+        }
+      ]
+    },
+    {
+      "id": "lingyu-real-world-robotics-dataset-v110",
+      "category": "ROBOTICS / OPEN DATA",
+      "headline": "양팔 로봇 데이터 53시간…47개 실제 작업 공개",
+      "facts": "LingYu Robotics가 2026년 12월 30일 Real-World Robotics Dataset v1.1.0을 공개했다. 이번 릴리스는 양팔 원격조작 데이터 53.05시간, 2,683개 에피소드, 47개 작업을 포함한다. ROS 2 기반 MCAP 원본 기록과 나노초 단위 타임스탬프를 제공해 영상·조작 입력·관절 명령·실제 움직임을 더 정밀하게 맞출 수 있다. 데이터셋은 CC BY-NC-SA 4.0 라이선스로 제공돼 비상업적 공유 조건을 확인해야 한다.",
+      "whyItMatters": "로봇 학습에서 부족한 실제 양팔 조작과 여러 단계 작업의 데이터를 연구자가 재사용할 수 있다.",
+      "analysis": "데이터 양뿐 아니라 원본 주파수와 시간 정렬을 보존한 점이 유용하다. 다만 데이터 라이선스의 비상업 조건은 상용 모델 개발에 제약이 될 수 있다.",
+      "outlook": "LeRobot 변환 도구, 벤치마크 채택, 다른 로봇 플랫폼으로의 전이와 상업적 이용 조건을 살펴보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Hugging Face 데이터셋 카드",
+          "url": "https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset"
+        },
+        {
+          "name": "LingYu Robotics 릴리스 설명",
+          "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks"
+        }
+      ]
+    },
+    {
+      "id": "robosense-space-camera-sc1-physical-ai",
+      "category": "ROBOTICS / SENSORS",
+      "headline": "손바닥 크기 RGB-D 카메라, 로봇 학습용 센서로",
+      "facts": "RoboSense가 2026년 12월 30일 첫 Space Camera SC1을 발표했다. 손바닥 크기의 완전 고체형 RGB-D 카메라로, 회사는 30Hz 출력과 일반적인 깊이 정밀도 5mm, 시야각 120×90도를 제시했다. 로봇 학습용 데이터 수집과 공간 재구성, 실제 로봇의 주변 인식에 같은 센서 구조를 활용하는 것이 목표다. 성능 수치는 제조사 사양이며 독립 시험 결과는 별도로 확인해야 한다.",
+      "whyItMatters": "피지컬 AI의 병목인 현실 세계의 고품질 공간 데이터를 더 작고 일관된 센서로 수집하려는 움직임이다.",
+      "analysis": "센서 사양만큼 중요한 것은 반사·투명 물체, 야외 조명, 움직임 중 깊이 오차와 SDK 품질이다.",
+      "outlook": "개발자 SDK와 가격, 로봇 플랫폼 통합, 다양한 환경에서의 깊이 정확도와 데이터 수집 사례를 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "RoboSense 공식 발표",
+          "url": "https://www.robosense.ai/en/news-show-2008"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://www.prnewswire.com/apac/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976352.html"
+        }
+      ]
+    },
+    {
+      "id": "1x-neo-limited-home-robot-deliveries",
+      "category": "ROBOTICS / CONSUMER",
+      "headline": "1X NEO 가정용 로봇 배송 시작…아직은 지인·초기 예약자",
+      "facts": "1X는 2026년 12월 29일 연말 업데이트에서 NEO의 첫 배송이 시작됐다고 밝혔다. 초기 물량은 회사 임직원의 지인·가족 중 사전예약자에게 전달됐으며, 2027년에는 승인된 개발자 프로그램으로 확대할 계획이다. 회사는 NEO가 온보드 연산으로 월드 모델과 내비게이션을 실행하며 원격조작을 핵심 방식에서 제외했다고 설명한다. 작업 성공률은 복잡도와 환경에 따라 달라지고 일반 가정 대상 배송 일정은 아직 제시되지 않았다.",
+      "whyItMatters": "휴머노이드가 전시 시제품을 넘어 제한적이나마 실제 소유자에게 전달되는 단계에 진입했다.",
+      "analysis": "첫 배송은 상용화의 시작이지 범용 가사노동이 가능하다는 증거는 아니다. 서비스망과 안전, 실패 시 원격 지원·수리 비용이 보급 속도를 좌우할 것이다.",
+      "outlook": "개발자 배송의 실제 일정, SDK와 앱 생태계, 가정 내 작업 성공률, 가격·서비스센터 확대를 관찰하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "1X 2026 공식 업데이트",
+          "url": "https://www.1x.tech/discover/1x-2026-update"
+        },
+        {
+          "name": "1X 배송 단계 안내",
+          "url": "https://www.1x.tech/discover/1x-delivery-update"
+        }
+      ]
+    },
+    {
+      "id": "moore-threads-mtt-s6000-gpu-cluster",
+      "category": "AI HARDWARE / CHINA",
+      "headline": "중국 Moore Threads, 10만 GPU 클러스터 설계 공개",
+      "facts": "Moore Threads가 2026년 12월 29일 MTT S6000 AI GPU와 최대 10만 GPU급 클러스터 설계를 발표했다. 회사는 S6000이 이전 S5000 대비 AI 컴퓨팅 성능을 세 배로 높였다고 주장했다. 다만 회사 공시상 신제품은 고객 기술 협의와 주문 논의 단계이며 아직 매출이 발생하지 않았다. 10만 GPU 규모 솔루션 역시 상용화 검증이 남아 있다고 회사가 위험 요인으로 명시했다.",
+      "whyItMatters": "중국의 자체 AI 가속기와 대규모 클러스터 구축 시도가 계속되며 공급망 다변화와 소프트웨어 생태계 경쟁이 이어진다.",
+      "analysis": "칩 성능 주장보다 실제 고객 주문, 전력 효율, 대규모 연결 안정성, CUDA 대체 소프트웨어가 중요하다. 발표된 클러스터 규모를 설치 완료 물량으로 오해하면 안 된다.",
+      "outlook": "첫 유료 고객, 실측 학습·추론 성능, 클러스터 가동률과 MUSA 생태계 호환성을 추적하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Moore Threads 공시",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82620734&gather=1&id=12788744"
+        }
+      ]
+    },
+    {
+      "id": "korea-agentic-ai-privacy-guidance",
+      "category": "AI POLICY / PRIVACY",
+      "headline": "한국 개인정보위, 에이전트 AI 개인정보 안내서 발간",
+      "facts": "개인정보보호위원회가 2026년 12월 28일 「에이전틱 AI 개인정보 처리 안내서」를 발간하고 AI 프라이버시 리스크 관리모델을 개정했다. 안내서는 에이전트 개발사와 운영사 등 참여 사업자의 개인정보 보호 역할과 책임을 구체화한다. 목적에 필요한 최소 권한 부여, 실행 기록, 메모리의 열람·수정·삭제, 영향이 크거나 되돌리기 어려운 작업의 사람 승인 등을 다룬다. 정부는 국내외 16개 기업·기관 인터뷰와 정책 협의를 바탕으로 안내서를 마련했다고 밝혔다.",
+      "whyItMatters": "예약·쇼핑·문의 등 실제 행동을 대신하는 에이전트가 늘면서 국내 서비스 운영자가 고려해야 할 개인정보 보호 기준이 구체화된다.",
+      "analysis": "에이전트 사고는 모델 제공자만의 문제가 아니라 서비스를 설계하고 데이터를 처리하는 사업자의 책임으로 연결된다. 제품 설계 초기부터 최소 권한과 사용자 통제 기능을 넣는 편이 비용이 적다.",
+      "outlook": "기업의 동의·메모리 관리 UI, 감사 로그, 고위험 작업 승인 방식과 후속 법·가이드 정비를 살펴보자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "개인정보보호위원회 공식 안내",
+          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12762"
+        }
+      ]
+    }
+  ]
+}
