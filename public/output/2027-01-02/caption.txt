@@ -1,0 +1,43 @@
+[2027-01-02] 오늘 볼 만한 AI·테크 뉴스 TOP 3
+
+1. 로봇이 작업을 조합한다
+무슨 일? Xiaomi-Robotics-2는 추가 미세조정 없이 200개 이상 작업 수행을 목표로 한다.
+왜 중요? 한 가지 동작을 넘어 여러 기술을 조합하는 범용 로봇에 가까워진다.
+다음엔? 모델 공개와 외부 재현, 실제 현장 성공률을 확인하자.
+
+2. AI가 3D 월드를 고친다
+무슨 일? Hy-World 3는 텍스트·이미지로 탐험형 3D 환경을 만들고 개별 오브젝트 수정도 지원한다.
+왜 중요? 게임·VR 제작의 반복 작업을 줄일 가능성이 있다.
+다음엔? Unity·Unreal 연동과 실제 제작 파이프라인 적용을 보자.
+
+3. Claude Code, 보조 AI를 끈다
+무슨 일? 실험적 Advisor가 기본 비활성화되고 필요하면 환경 변수로 다시 켤 수 있다.
+왜 중요? 코딩 에이전트의 성능뿐 아니라 호출 비용도 제품 경쟁력이 된다.
+다음엔? 단일 모델과 subagent 방식의 품질·비용을 비교하자.
+
+오늘 한 줄: AI가 더 많이 움직일수록 통제·검증·책임의 기준도 커진다.
+
+출처
+- Xiaomi Robotics: https://robotics.xiaomi.com/
+- Digital Tales 보도 요약: https://www.dijitalmasallar.com/?limit=114
+- Tencent Hunyuan 3D: https://3d-models.hunyuan.tencent.com/
+- Digital Tales 보도 요약: https://www.dijitalmasallar.com/?limit=114
+- Anthropic 공식 변경 로그: https://claude.com/changelog/claude-code-advisor-turns-off-by-default
+- Financial Times: https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d
+- Times of India: https://timesofindia.indiatimes.com/technology/tech-news/new-york-states-raise-act-goes-into-effect-january-1-what-it-means-for-openai-anthropic-google-meta-and-other-ai-companies/articleshow/137228190.cms
+- 중국 법무부 법률정보 포털: https://legalinfo.moj.gov.cn/
+- Digital Tales 보도 요약: https://www.dijitalmasallar.com/?limit=114
+- Notebookcheck: https://www.notebookcheck.net/News.152.0.html?page=92
+- VALORANT 한국 공식 개발자 블로그: https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/
+- River AI: https://river.ai/
+- Digital Tales 보도 요약: https://www.dijitalmasallar.com/?limit=114
+- Qwen 공식 사이트: https://qwen.ai/
+- Digital Tales 보도 요약: https://www.dijitalmasallar.com/?limit=114
+- MIT News 원문: https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231
+- Newton 연구 논문 소개: https://www.mtl.mit.edu/sites/default/files/media/documents/2026/2026AnnualReport_final.pdf
+
+이미지 출처
+- Slide 1/2: Wikideas1 · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Humanoid_Robot.webp · cropped and darkened
+- Slide 2/3: Elsie esq. · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Computer-generated_planet.jpg · cropped and darkened
+
+@daily_tech_magazine · 무단 재업로드/재배포 금지
