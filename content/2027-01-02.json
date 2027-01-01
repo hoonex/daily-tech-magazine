@@ -227,18 +227,22 @@
       ]
     },
     {
-      "id": "amd-am4-low-end-platform-refresh",
-      "category": "PC HARDWARE / MARKET",
-      "headline": "구형 PC 생명 연장 경쟁, 저가형 CPU가 변수",
-      "facts": "AMD Japan은 AM4 지원 연장과 저가형 제품군 확대 의사를 밝혔다고 1월 1일 보도됐다. 다만 신규 AM4 CPU가 실제로 출시된다는 공식 제품 목록이나 사양은 아직 확인되지 않았다. 이는 최신 플랫폼 교체 비용이 부담스러운 사용자층을 겨냥한 전략으로 해석될 수 있지만, 구체적인 제품 계획은 미확정이다.",
-      "whyItMatters": "보급형 PC 시장에서 플랫폼 교체 비용과 업그레이드 경로가 다시 경쟁 요소가 될 수 있다.",
-      "analysis": "앞선 AM4 지원 연장과 같은 발표에 딸린 시장 해석이므로 별도 신제품 뉴스로 과장하지 않는 것이 맞다. 실제 발표 전까지는 전망으로만 봐야 한다.",
-      "outlook": "CES 기간 AMD의 공식 제품 발표와 메인보드 지원 공지를 확인해야 한다.",
-      "status": "unconfirmed",
+      "id": "mit-ai-superconductor-defect-design",
+      "category": "SCIENCE / AI MATERIALS",
+      "headline": "AI가 초전도 자석의 미세 결함을 설계한다",
+      "facts": "MIT 연구진은 강화학습으로 초전도 박막 내부의 미세 결함 위치와 밀도를 탐색하는 시뮬레이션 방법을 발표했다. 물리 시뮬레이터가 전류 밀도를 평가하고 에이전트가 배치를 반복 조정하는 방식이다. 연구진은 무작위 결함 배열보다 최대 임계 전류 밀도가 15배 높아지는 구성을 시뮬레이션에서 찾았다고 보고했다. 실제 소재를 제작해 성능을 측정한 결과는 아직 아니며, 연구진은 후속 실험을 계획하고 있다.",
+      "whyItMatters": "핵융합 자석뿐 아니라 입자가속기·의료영상 장비에 쓰이는 초전도 소재 설계를 AI가 가속할 가능성을 보여준다.",
+      "analysis": "이번 성과는 실험적 돌파구가 아니라 계산 기반 재료 역설계의 진전이다. 제조 공정과 방사선 환경에서 결과가 재현되는지가 상용화의 관건이다.",
+      "outlook": "향후 6~24개월은 실제 박막 제작·측정 결과, 다른 소재로의 확장, 연구팀 외부의 재현 여부를 확인해야 한다.",
+      "status": "confirmed",
       "sources": [
         {
-          "name": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/News.152.0.html?page=92"
+          "name": "MIT News 원문",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        },
+        {
+          "name": "Newton 연구 논문 소개",
+          "url": "https://www.mtl.mit.edu/sites/default/files/media/documents/2026/2026AnnualReport_final.pdf"
         }
       ]
     }
