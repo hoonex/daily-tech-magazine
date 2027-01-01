@@ -1,0 +1,246 @@
+{
+  "date": "2027-01-02",
+  "edition": 93,
+  "brand": "DAILY TECH",
+  "handle": "@daily_tech_magazine",
+  "deckTitle": "AI 에이전트의 자율성, 이제 규칙과 검증이 따라붙는다",
+  "deckSubtitle": "로봇의 범용 작업·생성형 3D 월드·개발 에이전트의 변화",
+  "top3": [
+    "xiaomi-robotics-2-generalist-model",
+    "tencent-hy-world-3-editable-worlds",
+    "claude-code-advisor-default-off"
+  ],
+  "dailyAnalysis": "오늘의 기술 흐름은 AI가 더 많은 실제 작업을 맡는 동시에 그 자율성을 어떻게 통제하고 검증할지로 이동한다. Xiaomi의 로봇 모델은 다양한 작업을 하나의 정책으로 묶으려 하고, Tencent는 게임·시뮬레이션용 3D 환경을 생성·수정하는 방향을 제시했다. 개발 도구에서는 Claude Code의 보조 모델 기능이 기본 비활성화되며 단일 에이전트의 성능과 비용 효율을 다시 조정한다. 미국 주정부의 안전사고 보고 의무와 중국의 AI 법안 초안은 기술 경쟁과 함께 규제 경쟁도 본격화했음을 보여준다.",
+  "recap": "AI가 더 많이 움직일수록 통제·검증·책임의 기준도 커진다.",
+  "cover": {
+    "stat": "AI AGENTS → REAL WORLD",
+    "title": "AI가 실제 세계를 움직인다",
+    "subtitle": "로봇·3D 월드·코딩 에이전트의 다음 변화"
+  },
+  "stories": [
+    {
+      "id": "xiaomi-robotics-2-generalist-model",
+      "category": "ROBOTICS / PHYSICAL AI",
+      "headline": "로봇 한 대가 200가지 작업을 배운다",
+      "facts": "Xiaomi가 Xiaomi-Robotics-2라는 로봇용 AI 모델을 공개했다. 회사가 소개한 모델은 추가 미세조정 없이 자연어 지시를 따르고 200개가 넘는 작업을 수행하도록 설계됐다. 수도꼭지 조작, 바닥 청소, 3D 프린터에서 물체 꺼내기처럼 서로 다른 기술을 조합하는 사례가 제시됐다. Xiaomi는 자동차 공장에서 로봇 두 대가 20시간 동안 상자 3,294개를 접었다고 설명했으며, 모델 공개와 API 제공도 예고했다.",
+      "whyItMatters": "작업마다 별도 프로그램을 만드는 대신 여러 기술을 조합하는 범용 로봇 정책으로 이어질 수 있다.",
+      "analysis": "가장 중요한 검증은 시연 영상보다 낯선 환경에서의 성공률과 실패 후 복구 능력이다. 제조사 자체 테스트 수치를 실제 현장 전체의 성능으로 일반화하면 안 된다.",
+      "outlook": "향후 6~24개월에는 가중치 공개 여부, 외부 연구자의 재현, 실제 공장 도입 비용과 작업 안전성이 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Xiaomi Robotics",
+          "url": "https://robotics.xiaomi.com/"
+        },
+        {
+          "name": "Digital Tales 보도 요약",
+          "url": "https://www.dijitalmasallar.com/?limit=114"
+        }
+      ],
+      "card": {
+        "stat": "200+ 작업",
+        "headline": "로봇이 작업을 조합한다",
+        "what": "Xiaomi-Robotics-2는 추가 미세조정 없이 200개 이상 작업 수행을 목표로 한다.",
+        "why": "한 가지 동작을 넘어 여러 기술을 조합하는 범용 로봇에 가까워진다.",
+        "next": "모델 공개와 외부 재현, 실제 현장 성공률을 확인하자.",
+        "hook": "로봇에게 작업을 새로 가르치는 방식이 바뀐다"
+      },
+      "visual": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Humanoid_Robot.webp",
+        "credit": "Wikideas1",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humanoid_Robot.webp",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "tencent-hy-world-3-editable-worlds",
+      "category": "GAME DEVELOPMENT / GENERATIVE 3D",
+      "headline": "텍스트로 만든 3D 세계, 오브젝트만 따로 고친다",
+      "facts": "Tencent가 Hy-World 3를 공개했다. 텍스트와 이미지를 바탕으로 탐험 가능한 3차원 환경을 생성하는 모델이다. 파노라마 이미지와 여러 시점의 고해상도 뷰를 결합하고, 에이전트가 장면 전체를 다시 생성하지 않고 개별 오브젝트를 이동·교체·수정하도록 하는 기능을 내세웠다. Tencent는 게임 개발, VR, 시뮬레이션을 주요 활용 분야로 제시했다.",
+      "whyItMatters": "게임 제작에서 배경 생성뿐 아니라 장면 편집까지 AI로 연결되면 프로토타이핑 비용과 반복 시간이 줄어들 수 있다.",
+      "analysis": "생성된 월드가 보기 좋은 데모를 넘어 충돌·내비게이션·물리 규칙을 갖춘 제작 가능한 에셋인지가 핵심이다.",
+      "outlook": "실제 엔진 내보내기, 편집 일관성, 프레임 단위 제어와 라이선스가 향후 6~24개월의 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Tencent Hunyuan 3D",
+          "url": "https://3d-models.hunyuan.tencent.com/"
+        },
+        {
+          "name": "Digital Tales 보도 요약",
+          "url": "https://www.dijitalmasallar.com/?limit=114"
+        }
+      ],
+      "card": {
+        "stat": "생성 + 개별 편집",
+        "headline": "AI가 3D 월드를 고친다",
+        "what": "Hy-World 3는 텍스트·이미지로 탐험형 3D 환경을 만들고 개별 오브젝트 수정도 지원한다.",
+        "why": "게임·VR 제작의 반복 작업을 줄일 가능성이 있다.",
+        "next": "Unity·Unreal 연동과 실제 제작 파이프라인 적용을 보자.",
+        "hook": "월드를 다시 만들지 않고 필요한 것만 바꾼다"
+      },
+      "visual": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Computer-generated_planet.jpg",
+        "credit": "Elsie esq.",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computer-generated_planet.jpg",
+        "reuseAllowed": true,
+        "modified": "cropped and darkened"
+      }
+    },
+    {
+      "id": "claude-code-advisor-default-off",
+      "category": "AI CODING TOOLS",
+      "headline": "Claude Code, 두 번째 AI 조언자를 기본으로 끈다",
+      "facts": "Anthropic은 2027년 1월 5일부터 Claude Code의 실험적 Advisor 기능을 기본 비활성화한다고 공지했다. 변경 대상은 Anthropic 자체 API와 앱을 통해 쓰는 CLI, Claude Desktop, VS Code이며 AWS Marketplace의 Claude Enterprise는 예외다. 회사는 모델 성능이 향상돼 대부분 작업에서 두 번째 모델의 의견이 필요하지 않다고 설명했다. 사용자는 환경 변수를 통해 기능을 다시 켤 수 있지만, 호출은 사용량 한도에 포함되거나 별도 과금될 수 있다.",
+      "whyItMatters": "코딩 에이전트가 여러 모델을 동원하는 구조에서 단일 모델 중심의 비용·속도 최적화로 이동하는 신호다.",
+      "analysis": "단순히 기능을 줄였다기보다 두 번째 모델의 추가 품질이 비용을 정당화하는지 제품 차원에서 재평가한 것으로 보인다.",
+      "outlook": "1월 5일 적용 이후 실제 응답 품질, 작업 성공률, 토큰 비용과 subagent 대체 흐름을 비교할 필요가 있다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Anthropic 공식 변경 로그",
+          "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+        }
+      ],
+      "card": {
+        "stat": "1월 5일 적용",
+        "headline": "Claude Code, 보조 AI를 끈다",
+        "what": "실험적 Advisor가 기본 비활성화되고 필요하면 환경 변수로 다시 켤 수 있다.",
+        "why": "코딩 에이전트의 성능뿐 아니라 호출 비용도 제품 경쟁력이 된다.",
+        "next": "단일 모델과 subagent 방식의 품질·비용을 비교하자.",
+        "hook": "AI를 더 붙이는 것이 항상 더 좋은 건 아니다"
+      }
+    },
+    {
+      "id": "us-state-frontier-ai-incident-reporting",
+      "category": "AI POLICY / SAFETY",
+      "headline": "미국 주정부, AI 안전사고 72시간 내 보고 의무",
+      "facts": "뉴욕과 일리노이의 AI 관련 주법이 2027년 1월 1일 발효됐다. Financial Times 보도에 따르면 주요 AI 개발사는 심각한 안전사고를 주 규제기관에 72시간 안에 보고해야 한다. 뉴욕 법은 정기 위험 평가를 요구하고, 일리노이는 2028년부터 안전 계획에 대한 독립 감사를 도입할 예정이다. 적용 대상과 세부 요건은 각 주 법령과 시행 지침에 따라 달라진다.",
+      "whyItMatters": "AI 안전이 자율적 기업 원칙을 넘어 사고 보고·위험 평가·감사 같은 운영 의무로 구체화된다.",
+      "analysis": "기업은 모델 평가뿐 아니라 사고 감지, 내부 에스컬레이션, 로그 보존 체계를 갖춰야 한다. 주별 규칙이 다르면 제품 출시와 컴플라이언스 비용이 늘어날 수 있다.",
+      "outlook": "향후 6~24개월은 실제 보고 사례, 규제기관 지침, 연방 차원의 통일 기준과 기업의 감사 체계가 관전 포인트다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/new-york-states-raise-act-goes-into-effect-january-1-what-it-means-for-openai-anthropic-google-meta-and-other-ai-companies/articleshow/137228190.cms"
+        }
+      ]
+    },
+    {
+      "id": "china-draft-ai-law-public-consultation",
+      "category": "AI POLICY / CHINA",
+      "headline": "중국, AI 통제·안전 의무 담은 기본법 초안 공개",
+      "facts": "중국이 2027년 1월 1일 AI 법률 초안을 공개하고 의견 수렴에 들어갔다고 보도됐다. 초안은 6개 장, 81개 조항으로 위험 기반 감독과 AI 개발사의 안전 의무를 제안한다. 모델이 인간 통제를 벗어나거나 이용자를 조작하지 않도록 예방하는 의무와 위반 시 벌금, 예외적 서비스 중단 가능성이 포함된 것으로 전해졌다. 의견 제출 기한은 2027년 1월 29일로 보도됐으며 아직 확정 법률은 아니다.",
+      "whyItMatters": "미국 주 단위 규제와 별개로 중국도 AI 개발·배포 전반을 포괄하는 법적 틀을 만들려는 움직임이다.",
+      "analysis": "초안 단계이므로 최종 조항과 집행 강도를 단정할 수 없다. 특히 해외 사업자 적용 범위와 기술 개발 지원 조항의 균형이 중요하다.",
+      "outlook": "1월 29일 의견 수렴 종료 이후 수정안, 시행 일정, 해외 서비스 적용 범위를 확인해야 한다.",
+      "status": "unconfirmed",
+      "sources": [
+        {
+          "name": "중국 법무부 법률정보 포털",
+          "url": "https://legalinfo.moj.gov.cn/"
+        },
+        {
+          "name": "Digital Tales 보도 요약",
+          "url": "https://www.dijitalmasallar.com/?limit=114"
+        }
+      ]
+    },
+    {
+      "id": "amd-am4-platform-support-2027",
+      "category": "PC HARDWARE / CPU",
+      "headline": "AMD, 10년 넘은 AM4 플랫폼 지원 연장 예고",
+      "facts": "AMD Japan이 AM4 소켓 지원을 2027년에도 이어가겠다고 발표한 것으로 Notebookcheck가 1월 1일 보도했다. AMD는 저가형 제품군 확대 의지도 언급했지만 신규 AM4 프로세서의 구체적인 모델이나 출시일은 확정하지 않았다. AM4는 2016년 도입된 플랫폼으로, 기존 메인보드와 메모리를 유지하려는 사용자에게 의미가 있다.",
+      "whyItMatters": "최신 플랫폼으로의 전체 교체 없이 기존 PC를 더 오래 활용할 여지가 생긴다.",
+      "analysis": "지원 연장과 새 CPU 출시를 같은 의미로 받아들이면 안 된다. 실제 가치는 BIOS 지원, 유통 물량과 가격에 달려 있다.",
+      "outlook": "CES 이후 AMD의 저가 CPU 발표, 보드 제조사의 BIOS 업데이트, 중고 AM4 부품 가격을 지켜볼 만하다.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/News.152.0.html?page=92"
+        }
+      ]
+    },
+    {
+      "id": "valorant-v27-competitive-flex",
+      "category": "GAMES / VALORANT",
+      "headline": "발로란트 V27, 경쟁전과 랭크 경험을 우선 손본다",
+      "facts": "라이엇은 2026년 12월 16일 개발자 연말 글에서 V27의 경쟁전 개선 방향을 공개했다. 2027년 우선순위는 승리와 랭크 상승 경험을 개선하는 것이며, Competitive Flex와 랭크·매치메이킹 시스템 개선을 예고했다. 1월에는 특히 레디언트 플레이어를 위한 업데이트가 예정돼 있다고 밝혔다. 요원 밸런스에서는 네온 하향을 예고했고 신규 무기 출시는 당분간 쉬어갈 계획이라고 설명했다.",
+      "whyItMatters": "신규 콘텐츠보다 랭크 공정성과 경쟁전 체감 품질을 우선하는 방향 전환이다.",
+      "analysis": "실제 체감은 랭크 분포, 매칭 편차, 솔로·파티 간 공정성 변화로 평가해야 한다. 개발자 예고만으로 개선 효과를 단정할 수는 없다.",
+      "outlook": "1월 패치 노트에서 Competitive Flex의 작동 방식, 레디언트 변경과 MMR 조정 내역을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "VALORANT 한국 공식 개발자 블로그",
+          "url": "https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team/"
+        }
+      ]
+    },
+    {
+      "id": "river-1-base-open-weight-model",
+      "category": "AI MODELS / OPEN WEIGHTS",
+      "headline": "4명이 만든 2.66조 파라미터 오픈 모델",
+      "facts": "River AI가 2027년 1월 1일 River-1-Base 가중치를 공개했다는 보도가 나왔다. 모델은 총 2.66조 파라미터 MoE 구조이며 토큰당 활성 파라미터는 528억 개로 소개됐다. 4명 규모 팀이 약 60일 동안 개발했고 2,304대의 NVIDIA GB300 GPU를 사용했으며 학습 비용은 약 750만 달러라고 회사가 밝혔다. 벤치마크 우위와 비용 수치는 회사 측 설명으로, 독립적인 재현 검증이 필요하다.",
+      "whyItMatters": "초대형 오픈 가중치 모델을 소규모 팀이 빠르게 개발했다는 점이 학습 인프라와 모델 효율 논쟁을 자극한다.",
+      "analysis": "총 파라미터 수만으로 실제 성능이나 운영 비용을 판단할 수 없다. 라이선스, 추론 메모리, 독립 평가와 재현 가능한 학습 보고서가 중요하다.",
+      "outlook": "기술 보고서, 독립 벤치마크, 실제 추론 하드웨어 요구량과 상업적 이용 조건을 추적하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "River AI",
+          "url": "https://river.ai/"
+        },
+        {
+          "name": "Digital Tales 보도 요약",
+          "url": "https://www.dijitalmasallar.com/?limit=114"
+        }
+      ]
+    },
+    {
+      "id": "qwen-image-35-edit-consistency",
+      "category": "GENERATIVE AI / IMAGE TOOLS",
+      "headline": "Qwen 이미지, 100회 넘는 연속 편집 일관성 주장",
+      "facts": "Alibaba의 Qwen이 Qwen-Image-3.5를 공개했다고 2027년 1월 1일 보도됐다. 동일 이미지에 100회가 넘는 연속 편집을 적용하면서 변경하지 않은 영역의 픽셀 일관성을 유지하는 기능을 내세운다. 한 번의 요청에 최대 10개 참조 이미지를 사용할 수 있고 투명 배경 생성과 다국어 텍스트 렌더링도 지원한다고 소개됐다. 현재는 Alibaba Cloud를 통해 제공되며 공개 가중치는 확인되지 않았다.",
+      "whyItMatters": "생성형 이미지가 매번 새 그림을 만드는 도구에서 기존 시안을 일관되게 수정하는 제작 도구로 진화할 수 있다.",
+      "analysis": "연속 편집 횟수보다 복잡한 수정에서 인물·제품·브랜드 요소가 얼마나 안정적으로 유지되는지가 실무 가치를 결정한다.",
+      "outlook": "실제 API 접근성, 편집 품질의 독립 평가, 가격과 상업적 사용 조건을 확인하자.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Qwen 공식 사이트",
+          "url": "https://qwen.ai/"
+        },
+        {
+          "name": "Digital Tales 보도 요약",
+          "url": "https://www.dijitalmasallar.com/?limit=114"
+        }
+      ]
+    },
+    {
+      "id": "amd-am4-low-end-platform-refresh",
+      "category": "PC HARDWARE / MARKET",
+      "headline": "구형 PC 생명 연장 경쟁, 저가형 CPU가 변수",
+      "facts": "AMD Japan은 AM4 지원 연장과 저가형 제품군 확대 의사를 밝혔다고 1월 1일 보도됐다. 다만 신규 AM4 CPU가 실제로 출시된다는 공식 제품 목록이나 사양은 아직 확인되지 않았다. 이는 최신 플랫폼 교체 비용이 부담스러운 사용자층을 겨냥한 전략으로 해석될 수 있지만, 구체적인 제품 계획은 미확정이다.",
+      "whyItMatters": "보급형 PC 시장에서 플랫폼 교체 비용과 업그레이드 경로가 다시 경쟁 요소가 될 수 있다.",
+      "analysis": "앞선 AM4 지원 연장과 같은 발표에 딸린 시장 해석이므로 별도 신제품 뉴스로 과장하지 않는 것이 맞다. 실제 발표 전까지는 전망으로만 봐야 한다.",
+      "outlook": "CES 기간 AMD의 공식 제품 발표와 메인보드 지원 공지를 확인해야 한다.",
+      "status": "unconfirmed",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/News.152.0.html?page=92"
+        }
+      ]
+    }
+  ]
+}
